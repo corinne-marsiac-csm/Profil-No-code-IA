@@ -153,11 +153,3 @@
 /* Compétences : savoir-être sur 4 colonnes seulement quand les libellés tiennent (>= 1280 px) */
 @media (min-width: 1280px) { #soft-skills .soft-skills-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
-/* Mon profil : accordéons des blocs « Mon socle » et « Adoption, relation client & numérique » */
-.acc-list { display: flex; flex-direction: column; gap: 1rem; max-width: 56rem; margin: 0 auto; }
-.acc-head { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.4rem; cursor: pointer; }
-.acc-head h4 { flex: 1; margin: 0; }
-.acc-head .chevron { color: #A1A5D6; }
-.acc-num { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 9999px; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 1.1rem; }
-.acc-body { padding: 0 1.4rem 1.25rem 4.9rem; line-height: 1.65; }
-@media (max-width: 640px) { .acc-body { padding-left: 1.4rem; } .acc-head h4 { font-size: 1.1rem; } }
