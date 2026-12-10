@@ -1,0 +1,135 @@
+    body {
+        font-family: 'Poppins', sans-serif;
+        /* Base sombre en CSS pur : reste lisible même si les utilitaires Tailwind ne sont pas chargés */
+        background-color: #0B0B2E;
+        color: #DADAF6;
+        /* Halos violet et bleu de la bannière LinkedIn */
+        background-image:
+            radial-gradient(900px 520px at 8% -6%, rgba(81, 19, 203, 0.42), transparent 70%),
+            radial-gradient(820px 480px at 98% 0%, rgba(9, 38, 181, 0.46), transparent 70%);
+        background-repeat: no-repeat;
+    }
+    /* Vignettes d'outils : fond lavande clair pour que les logos restent lisibles */
+    .tool-tile { background: #E8E6F8; border: 1px solid rgba(255, 255, 255, 0.25); }
+    .tool-tile .tool-name { color: #2E187D; }
+    /* Pastilles : lavande + texte violet foncé, comme sur la bannière */
+    .keyword-pill {
+        background: #CEC5E7 !important;
+        color: #2E187D !important;
+        font-weight: 600;
+    }
+    /* Icônes: état par défaut pour éviter le flash */
+    #theme-toggle-dark-icon, #theme-toggle-dark-icon-mobile { display: none; }
+    
+    .text-gradient {
+        background: linear-gradient(to right, #47C4ED, #B9A4F5);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+    .btn-primary {
+        background: linear-gradient(90deg, #4837B7 0%, #5113CB 45%, #0926B5 100%);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .btn-secondary {
+        background: rgba(44, 46, 110, 0.5);
+        border: 1px solid #4D5192;
+    }
+    .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    /* Styles pour la barre de défilement */
+    ::-webkit-scrollbar { width: 8px; }
+    .dark ::-webkit-scrollbar-track { background: #17174F; }
+    .dark ::-webkit-scrollbar-thumb { background: #5113CB; }
+    .dark ::-webkit-scrollbar-thumb:hover { background: #6A2FE6; }
+    
+    /* Styles pour les menus déroulants */
+    .details-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-in-out, opacity 0.3s ease-in-out;
+        opacity: 0;
+    }
+    .details-content.open {
+        max-height: 1200px; /* Hauteur suffisante pour le contenu */
+        opacity: 1;
+    }
+    .details-trigger .chevron {
+        transition: transform 0.3s ease-in-out;
+    }
+    .details-trigger.open .chevron {
+        transform: rotate(180deg);
+    }
+
+    /* Animation pour les pastilles de mots-clés */
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+        100% { transform: translateY(0px); }
+    }
+    .keyword-pill {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    /* Styles pour le graphique NPS */
+    .nps-circle-progress {
+        transition: stroke-dashoffset 2s ease-out;
+        stroke-linecap: round;
+    }
+    /* Hide scrollbar for carousel */
+    #book-carousel-container::-webkit-scrollbar, #portfolio-carousel-container::-webkit-scrollbar {
+        display: none;
+    }
+    #book-carousel-container, #portfolio-carousel-container {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+        scroll-snap-type: x mandatory; /* Ajout pour un défilement fluide */
+    }
+
+    #portfolio-carousel-container > * {
+        scroll-snap-align: center; /* Aligne chaque élément au centre */
+    }
+
+    /* Styles pour le template d'onboarding dans la modale */
+    #onboarding-modal-content {
+        font-family: 'Inter', sans-serif;
+    }
+    #onboarding-modal-content .card {
+        background-color: #0F0F3B; /* fond sombre des modales */
+        border-radius: 0.75rem;
+        border: 1px solid #2C2E6E;
+    }
+    #onboarding-modal-content h1, #onboarding-modal-content h2, #onboarding-modal-content h3 {
+        font-weight: 700;
+    }
+    #onboarding-modal-content .nav-link-active {
+        background-color: #2C2E6E;
+        color: #47C4ED; /* accent cyan */
+        font-weight: 600;
+    }
+
+    /* Styles pour les points de navigation du carrousel */
+    .carousel-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: #4D5192;
+        transition: background-color 0.3s, transform 0.3s;
+        cursor: pointer;
+    }
+    .carousel-dot:hover {
+        transform: scale(1.2);
+    }
+    .carousel-dot.active {
+        background-color: #47C4ED; /* accent cyan */
+        transform: scale(1.2);
+    }
+
+/* Multipages : entrée de menu de la page en cours */
+.nav-active { color: #47C4ED !important; font-weight: 600; }

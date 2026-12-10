@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ page.title | escape }}</title>
+
+    <!-- Balises META pour le SEO -->
+    <meta id="meta-description" name="description" content="{{ page.description | escape }}" />
+    <meta name="keywords" content="reconversion numérique, Product Builder no code, formatrice outils numériques, adoption des outils, conceptrice e-learning, IA générative, Salesforce, SaaS B2B, POEI, immersion professionnelle, PMSMP, recette UAT, conduite du changement, Customer Success" />
+    <meta name="author" content="Corinne Marsiac" />
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+
+    <!-- Open Graph (pour le partage sur les réseaux sociaux comme Facebook, LinkedIn) -->
+    <meta property="og:title" content="{{ page.title | escape }}" />
+    <meta id="og-description" property="og:description" content="{{ page.description | escape }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{ page.url | absolute_url }}" />
+    <meta property="og:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg" />
+
+    <!-- Twitter Card (pour le partage sur Twitter) -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="{{ page.title | escape }}" />
+    <meta id="twitter-description" name="twitter:description" content="{{ page.description | escape }}" />
+    <meta name="twitter:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg" />
+
+
+    <!-- 1) Configurer Tailwind AVANT le CDN -->
+    <script>
+        window.tailwind = window.tailwind || {};
+        tailwind.config = { darkMode: 'class' };
+    </script>
+    <link rel="stylesheet" href="{{ '/assets/css/tailwind-precompiled.css' | relative_url }}" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: { colors: {"ink":{"50":"#F4F4FF","100":"#E8E8FB","200":"#DADAF6","300":"#C4C6EA","400":"#A1A5D6","500":"#7A7FB8","600":"#4D5192","700":"#2C2E6E","800":"#17174F","900":"#0B0B2E","950":"#070722"},"accent":{"200":"#B6E9F8","300":"#8AD8F3","400":"#47C4ED","500":"#22AEDC","600":"#0A86B8","700":"#076A93"},"brand":{"300":"#B9A4F5","400":"#8B6CF5","500":"#6A2FE6","600":"#5113CB","700":"#3F0FA3"},"azure":{"400":"#5B83F2","500":"#2F5BEA","600":"#0926B5","700":"#071E8C"}} } }
+        };
+    </script>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- 2) Appliquer le thème le plus tôt possible pour éviter le FOUC -->
+    <script>
+        (function () {
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const saved = localStorage.getItem('theme');
+            const isDark = saved ? saved === 'dark' : prefersDark;
+            if (isDark) document.documentElement.classList.add('dark');
+            else document.documentElement.classList.remove('dark');
+        })();
+    </script>
+
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
+</head>
+<body data-page="{{ page.nav }}" class="bg-ink-900 text-ink-200 transition-colors duration-500">
+
+    <!-- Barre de Navigation -->
+    <nav class="bg-ink-900/70 backdrop-blur-md sticky top-0 z-50 border-b border-ink-700">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="{{ '/' | relative_url }}" class="text-2xl font-bold text-gradient">Corinne Marsiac</a>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="{{ '/qui-suis-je/' | relative_url }}" id="nav-qui" class="text-ink-300 hover:text-accent-400 transition duration-300">Qui suis-je ?</a>
+                    <a href="{{ '/a-propos/' | relative_url }}" id="nav-apropos" class="text-ink-300 hover:text-accent-400 transition duration-300">À Propos</a>
+                    <a href="{{ '/parcours/' | relative_url }}" id="nav-parcours" class="text-ink-300 hover:text-accent-400 transition duration-300">Parcours</a>
+                    <a href="{{ '/projet/' | relative_url }}" id="nav-projet" class="text-ink-300 hover:text-accent-400 transition duration-300">Projet</a>
+                    <a href="{{ '/competences/' | relative_url }}" id="nav-competences" class="text-ink-300 hover:text-accent-400 transition duration-300">Compétences</a>
+                    <a href="{{ '/personnalite/' | relative_url }}" id="nav-personnalite" class="text-ink-300 hover:text-accent-400 transition duration-300">Personnalité</a>
+                    <a href="{{ '/contact/' | relative_url }}" id="nav-contact" class="btn-primary text-white px-4 py-2 rounded-full hover:opacity-90 transition duration-300 shadow-lg shadow-brand-500/20">Contact</a>
+                    <button id="translate-button-desktop" aria-label="Changer de langue" class="w-8 h-8 rounded-full bg-gradient-to-r from-brand-600 to-azure-500 flex items-center justify-center hover:scale-105 transition hover:shadow-lg">
+                        <img id="translate-flag-desktop" src="https://flagcdn.com/w20/gb.png" alt="English Flag" class="w-5 h-auto rounded-sm">
+                    </button>
+                </div>
+                <div class="md:hidden flex items-center gap-4">
+                    <button id="translate-button-mobile" aria-label="Changer de langue" class="w-8 h-8 rounded-full bg-gradient-to-r from-brand-600 to-azure-500 flex items-center justify-center hover:scale-105 transition hover:shadow-lg">
+                        <img id="translate-flag-mobile" src="https://flagcdn.com/w20/gb.png" alt="English Flag" class="w-5 h-auto rounded-sm">
+                    </button>
+                    <button id="mobile-menu-button" class="focus:outline-none text-ink-200" aria-label="Ouvrir le menu" aria-controls="mobile-menu" aria-expanded="false">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-ink-800 border-t border-ink-700">
+            <a href="{{ '/qui-suis-je/' | relative_url }}" id="nav-qui-mobile" class="block py-3 px-4 hover:bg-ink-700">Qui suis-je ?</a>
+            <a href="{{ '/a-propos/' | relative_url }}" id="nav-apropos-mobile" class="block py-3 px-4 hover:bg-ink-700">À Propos</a>
+            <a href="{{ '/parcours/' | relative_url }}" id="nav-parcours-mobile" class="block py-3 px-4 hover:bg-ink-700">Parcours</a>
+            <a href="{{ '/projet/' | relative_url }}" id="nav-projet-mobile" class="block py-3 px-4 hover:bg-ink-700">Projet</a>
+            <a href="{{ '/competences/' | relative_url }}" id="nav-competences-mobile" class="block py-3 px-4 hover:bg-ink-700">Compétences</a>
+            <a href="{{ '/personnalite/' | relative_url }}" id="nav-personnalite-mobile" class="block py-3 px-4 hover:bg-ink-700">Personnalité</a>
+            <a href="{{ '/contact/' | relative_url }}" id="nav-contact-mobile" class="block py-3 px-4 hover:bg-ink-700">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+{{ content }}
+    </main>
+
+    <footer class="text-center py-8 text-ink-500 text-sm border-t border-ink-800">
+        <div class="flex justify-center items-center gap-4">
+            <p id="footer-text" class="text-accent-400">© 2026 Corinne MARSIAC. Tous droits réservés. Made with 🩷</p>
+            <a href="#" class="text-ink-400 hover:text-accent-400 transition duration-300 text-xl"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <a href="#" aria-label="Remonter en haut de la page" class="fixed bottom-6 right-6 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-brand-500 to-azure-500 shadow-lg hover:scale-110 transition opacity-0 pointer-events-none md:opacity-75 md:pointer-events-auto">
+        <i class="fas fa-arrow-up text-white"></i>
+    </a>
+
+    <!-- Modal pour la Réussite Clé -->
+    <div id="success-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto p-8 relative">
+            <button id="close-success-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <h3 id="modal-reussite-title" class="text-2xl font-bold mb-4 text-gradient">Un déploiement SaaS de bout en bout : 90% des projets livrés dans les délais</h3>
+            <div class="text-ink-300 space-y-4">
+                <div>
+                    <h4 id="modal-reussite-contexte-title" class="font-semibold text-lg mb-2 text-accent-400">Le Contexte</h4>
+                    <p id="modal-reussite-contexte-text">Chez ADP France, j'ai piloté des projets de déploiement de solutions SaaS RH &amp; paie pour des clients Mid-Market. Les besoins fonctionnels et réglementaires étaient exprimés par les DRH, DAF et responsables paie, avec parfois des intégrations tierces (GTA) à coordonner entre plusieurs équipes et prestataires.</p>
+                </div>
+                <div>
+                    <h4 id="modal-reussite-actions-title" class="font-semibold text-lg mb-2 text-accent-400">Mes Actions</h4>
+                    <ul id="modal-reussite-actions-list" class="list-disc list-inside space-y-2"><li><strong>Cadrage :</strong> analyse des besoins, descriptions fonctionnelles en lien avec les équipes Produit, animation du kick-off et des COPIL pour suivre les priorités et les risques.</li><li><strong>Paramétrage &amp; recette :</strong> paramétrage de l'environnement client, jeux d'essai (attendu vs obtenu), tests de non-régression et UAT avant la mise en production, anomalies suivies et escaladées via Jira.</li><li><strong>Mise en production &amp; adoption :</strong> validation de la première paie avant passation au support, formation à distance des utilisateurs et création de guides de bonnes pratiques pour les équipes internes.</li><li><strong>Gestion d'un client à risque :</strong> migration accélérée hors processus standard et prise en charge renforcée pour stabiliser la relation.</li></ul>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mt-6">
+                    <!-- Colonne 1: Résultats -->
+                    <div>
+                        <h4 id="modal-reussite-resultats-title" class="font-semibold text-lg mb-2 text-green-400">Les Résultats</h4>
+                        <ul id="modal-reussite-resultats-list" class="list-disc list-inside space-y-2 text-ink-300"><li><span class="font-bold text-green-400">Délais :</span> 90% des projets livrés dans les délais.</li><li><span class="font-bold text-green-400">Satisfaction :</span> CSAT de 70% (périmètre France).</li><li><span class="font-bold text-green-400">Rétention :</span> migration d'un client à risque menée sans perte de compte.</li><li><span class="font-bold text-green-400">Autonomie :</span> guides de bonnes pratiques partagés pour renforcer l'efficacité des équipes internes.</li></ul>
+                    </div>
+                    <!-- Colonne 2: Graphique NPS -->
+                    <div class="flex justify-center" id="nps-graph-container">
+                         <svg class="w-64 h-64" viewBox="0 0 200 200">
+                            <defs>
+                                <linearGradient id="npsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#47C4ED" />
+                                    <stop offset="100%" style="stop-color:#8B6CF5" />
+                                </linearGradient>
+                            </defs>
+                            <circle cx="100" cy="100" r="80" fill="none" class="stroke-ink-700" stroke-width="20"></circle>
+                            <circle cx="100" cy="100" r="80" fill="none" stroke="url(#npsGradient)" stroke-width="20" class="nps-circle-progress" style="transform: rotate(-90deg); transform-origin: 50% 50%;"></circle>
+                            <text x="50%" y="50%" text-anchor="middle" dy=".3em" class="text-5xl font-bold fill-ink-200" id="nps-score-text">0%</text>
+                            <text x="50%" y="71%" text-anchor="middle" class="text-lg font-semibold fill-ink-400" id="modal-nps-label">Livrés à temps</text>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal pour les Chiffres Clés -->
+    <div id="impact-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-lg p-8 relative">
+            <button id="close-impact-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <h3 id="impact-modal-title" class="text-2xl font-bold mb-4 text-gradient"></h3>
+            <p id="impact-modal-content" class="text-ink-300"></p>
+        </div>
+    </div>
+
+    <!-- Modal pour les Soft Skills -->
+    <div id="soft-skill-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-lg p-8 relative">
+            <button id="close-soft-skill-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <h3 id="soft-skill-modal-title" class="text-2xl font-bold mb-4 text-gradient"></h3>
+            <p id="soft-skill-modal-content" class="text-ink-300"></p>
+        </div>
+    </div>
+
+    <!-- Modal pour le Cycle de Succès Client -->
+    <div id="cycle-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto p-8 relative">
+            <button id="close-cycle-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+            <h3 id="cycle-modal-title" class="text-2xl font-bold mb-6 text-gradient text-center">Cycle d'un projet numérique : du besoin à l'adoption</h3>
+            <div class="space-y-4 text-ink-300">
+                <div>
+                    <h4 id="cycle-step1-title" class="font-semibold text-lg text-accent-400">1. Comprendre le besoin</h4>
+                    <p id="cycle-step1-desc" class="text-ink-400 ml-4">Recueillir et analyser les besoins métier et les règles de gestion auprès des utilisateurs et des décideurs. Identifier les irritants, les contraintes réglementaires et les objectifs à atteindre.</p>
+                </div>
+                <div>
+                    <h4 id="cycle-step2-title" class="font-semibold text-lg text-accent-400">2. Concevoir, cadrer & prototyper</h4>
+                    <p id="cycle-step2-desc" class="text-ink-400 ml-4">Formaliser le besoin dans des descriptions fonctionnelles, prioriser, planifier et aligner les parties prenantes (métiers, produit, équipes techniques). Valider une maquette ou un prototype avec les utilisateurs avant de construire, et prévoir dès maintenant la formation et la communication.</p>
+                </div>
+                <div>
+                    <h4 id="cycle-step3-title" class="font-semibold text-lg text-accent-400">3. Construire & paramétrer</h4>
+                    <p id="cycle-step3-desc" class="text-ink-400 ml-4">Paramétrer la solution selon les règles métier (SaaS, CRM Salesforce) et, demain, construire avec des outils no-code et d'automatisation que je découvre actuellement. Préparer en parallèle les supports de formation et la documentation (guides, tutoriels).</p>
+                </div>
+                <div>
+                    <h4 id="cycle-step4-title" class="font-semibold text-lg text-accent-400">4. Tester & recetter</h4>
+                    <p id="cycle-step4-desc" class="text-ink-400 ml-4">Préparer des jeux d'essai (attendu / obtenu), réaliser les tests fonctionnels, de non-régression et la recette utilisateur (UAT), qualifier et suivre les anomalies dans Jira.</p>
+                </div>
+                <div>
+                    <h4 id="cycle-step5-title" class="font-semibold text-lg text-accent-400">5. Former & déployer</h4>
+                    <p id="cycle-step5-desc" class="text-ink-400 ml-4">Former les utilisateurs avant le démarrage, planifier la mise en production, préparer le basculement et traiter les premières anomalies pour sécuriser le lancement.</p>
+                </div>
+                <div>
+                    <h4 id="cycle-step6-title" class="font-semibold text-lg text-accent-400">6. Accompagner l'adoption</h4>
+                    <p id="cycle-step6-desc" class="text-ink-400 ml-4">Soutenir les utilisateurs après le démarrage (support, documentation, réponses aux questions), recueillir leurs retours et renforcer l'usage pour atteindre rapidement la première valeur.</p>
+                </div>
+                <div>
+                    <h4 id="cycle-step7-title" class="font-semibold text-lg text-accent-400">7. Mesurer & améliorer</h4>
+                    <p id="cycle-step7-desc" class="text-ink-400 ml-4">Suivre les indicateurs (SLA, CSAT, NPS, usage), analyser les retours, corriger et faire évoluer la solution dans une logique d'amélioration continue.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour les Lectures -->
+    <div id="book-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto p-8 relative flex flex-col md:flex-row gap-8 items-center">
+            <button id="close-book-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre"><i class="fas fa-times text-2xl"></i></button>
+            <img id="book-modal-img" src="" alt="Book cover" class="w-full md:w-1/3 object-contain rounded-lg shadow-lg">
+            <div class="w-full md:w-2/3">
+                <h3 id="book-modal-title" class="text-2xl font-bold mb-4 text-gradient"></h3>
+                <p id="book-modal-description" class="text-ink-300"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour le Template d'E-mail de Bienvenue -->
+    <div id="welcome-email-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-900 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto flex flex-col">
+            <div class="flex-shrink-0 p-4 border-b border-ink-700 flex justify-between items-center">
+                 <h2 id="welcome-email-modal-title" class="text-xl font-bold text-gradient">Template d'E-mail de Bienvenue (Mid-touch)</h2>
+                 <button id="close-welcome-email-modal-button" class="text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                      <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="p-8 text-ink-300 font-sans">
+                <div class="bg-ink-800 p-6 rounded-lg border border-ink-700">
+                    <div class="mb-6">
+                        <p id="welcome-ab-test-title" class="font-semibold text-ink-400 mb-2">Options pour l'objet (A/B Test) :</p>
+                        <ul class="list-disc list-inside space-y-1 text-sm">
+                            <li id="welcome-ab-test-1"><span>Bienvenue chez [Nom du service], [Prénom] – Votre compte est prêt !</span></li>
+                            <li id="welcome-ab-test-2"><span>Bien démarrer avec [Nom du service] : vos 3 premières étapes</span></li>
+                            <li id="welcome-ab-test-3"><span>[Prénom], faisons connaissance et lançons votre projet</span></li>
+                        </ul>
+                    </div>
+
+                    <p id="welcome-greeting">Cher(e) [Prénom],</p>
+                    <p id="welcome-intro" class="mt-2">Bienvenue chez [Nom du service] ! 🎉</p>
+                    <p id="welcome-goal" class="mt-4">Vous avez franchi le premier pas pour <strong>[objectif du service, ex. créer un CV interactif qui se démarque]</strong>.</p>
+                    <p id="welcome-csm-intro" class="mt-4">Je suis [Votre nom], votre Customer Success Manager. Mon rôle est de vous garantir une expérience exceptionnelle et de vous aider à atteindre vos objectifs le plus rapidement possible.</p>
+                    
+                    <p id="welcome-options-intro" class="mt-6 font-semibold">👉 Pour bien commencer, vous avez deux options :</p>
+
+                    <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Option 1: Autonomie -->
+                        <div class="bg-ink-900/50 border border-ink-700 p-6 rounded-lg">
+                            <h3 id="welcome-option1-title" class="font-bold text-lg text-accent-400">🔹 1. Avancer en autonomie</h3>
+                            <p id="welcome-option1-desc" class="mt-3 text-ink-400">Connectez-vous et suivez ces 3 étapes simples :</p>
+                            <ol class="mt-3 space-y-1 list-decimal list-inside">
+                                <li id="welcome-option1-step1"><strong>Étape 1 :</strong> Choisissez un template</li>
+                                <li id="welcome-option1-step2"><strong>Étape 2 :</strong> Remplissez vos informations</li>
+                                <li id="welcome-option1-step3"><strong>Étape 3 :</strong> Partagez votre lien unique</li>
+                            </ol>
+                            <div class="mt-4 border-t border-ink-700 pt-3">
+                                <h4 id="welcome-option1-resources" class="font-semibold text-blue-400">Ressources utiles :</h4>
+                                <ul class="mt-2 text-sm">
+                                    <li><a href="#" id="welcome-option1-link1" class="text-blue-400 hover:underline">Guide de démarrage rapide →</a></li>
+                                    <li><a href="#" id="welcome-option1-link2" class="text-blue-400 hover:underline">Documentation en ligne →</a></li>
+                                    <li><a href="#" id="welcome-option1-link3" class="text-blue-400 hover:underline">Centre d'aide →</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Option 2: Accompagnement -->
+                        <div class="bg-ink-900/50 border border-ink-700 p-6 rounded-lg">
+                            <h3 id="welcome-option2-title" class="font-bold text-lg text-accent-400">🔹 2. Préférer un accompagnement</h3>
+                            <p id="welcome-option2-desc1" class="mt-3 text-ink-400">Je suis [Prénom Nom], votre Customer Success Manager dédié.</p>
+                            <p id="welcome-option2-desc2" class="mt-3 text-ink-400">Je vous propose un court appel (15-20 min) pour :</p>
+                            <ul class="mt-2 list-disc list-inside text-ink-400">
+                                <li id="welcome-option2-li1">Comprendre vos objectifs prioritaires</li>
+                                <li id="welcome-option2-li2">Vous guider sur les fonctionnalités clés</li>
+                                <li id="welcome-option2-li3">Répondre à vos questions en direct</li>
+                            </ul>
+                            <a href="#" class="mt-6 inline-block bg-blue-600 text-white font-bold py-2 px-5 rounded-lg hover:bg-blue-700 transition-colors">
+                                <i class="fas fa-star mr-2"></i><span id="welcome-option2-btn">Réservez votre créneau</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <p id="welcome-closing" class="mt-8">Quel que soit votre choix, nous avons hâte de vous voir réussir avec [Nom du service] ! 🚀</p>
+                    
+                    <div class="mt-8">
+                        <p id="welcome-signoff1">À très bientôt,</p>
+                        <p id="welcome-signoff2" class="font-semibold">[Prénom Nom]</p>
+                        <p class="text-sm text-ink-500">Customer Success Manager</p>
+                        <p class="text-sm text-ink-500">[Nom du service]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour le Template d'Onboarding -->
+    <div id="onboarding-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-900 border border-ink-700 rounded-2xl shadow-2xl w-full h-full max-w-6xl max-h-[95vh] overflow-hidden flex flex-col">
+            <div class="flex-shrink-0 p-4 border-b border-ink-700 flex justify-between items-center">
+                 <h2 id="onboarding-modal-title" class="text-xl font-bold text-gradient">Check-lists de l'onboarding</h2>
+                 <button id="close-onboarding-modal-button" class="text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                      <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div id="onboarding-modal-content" class="flex-grow overflow-y-auto p-8 text-ink-300">
+                <!-- Contenu du template d'onboarding injecté ici -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour la Timeline d'Onboarding -->
+    <div id="timeline-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-900 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto flex flex-col">
+            <div class="flex-shrink-0 p-4 border-b border-ink-700 flex justify-between items-center">
+                 <h2 id="timeline-modal-title" class="text-xl font-bold text-gradient">Timeline d'Onboarding</h2>
+                 <button id="close-timeline-modal-button" class="text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                      <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="p-8 text-ink-300">
+                <div class="relative pl-8 border-l-2 border-accent-400"> <div class="mb-8"> <div class="absolute w-6 h-6 bg-brand-500 rounded-full -left-3.5 border-4 border-ink-900"></div> <h3 id="timeline-week1-title" class="text-lg font-semibold text-accent-400">Semaine 1 : Accueil du client</h3> <ul class="mt-2 list-disc list-inside text-ink-400"> <li id="timeline-week1-li1">Envoyer l'e-mail de bienvenue</li> <li id="timeline-week1-li2">Planifier une réunion d'introduction</li> <li id="timeline-week1-li3">Collecter les informations du client</li> </ul> </div> <div class="mb-8"> <div class="absolute w-6 h-6 bg-brand-500 rounded-full -left-3.5 border-4 border-ink-900"></div> <h3 id="timeline-week2-title" class="text-lg font-semibold text-accent-400">Semaine 2 : Processus de setup</h3> <ul class="mt-2 list-disc list-inside text-ink-400"> <li id="timeline-week2-li1">Mener la réunion d'introduction</li> <li id="timeline-week2-li2">Aider avec le processus de setup</li> <li id="timeline-week2-li3">Partager les ressources d'onboarding</li> </ul> </div> <div class="mb-8"> <div class="absolute w-6 h-6 bg-brand-500 rounded-full -left-3.5 border-4 border-ink-900"></div> <h3 id="timeline-week3-title" class="text-lg font-semibold text-accent-400">Semaine 3 : Formation et exemples</h3> <ul class="mt-2 list-disc list-inside text-ink-400"> <li id="timeline-week3-li1">Organiser une session de formation en direct</li> <li id="timeline-week3-li2">Partager des études de cas</li> <li id="timeline-week3-li3">Permettre des sessions 1:1</li> </ul> </div> <div class="mb-8"> <div class="absolute w-6 h-6 bg-brand-500 rounded-full -left-3.5 border-4 border-ink-900"></div> <h3 id="timeline-week4-title" class="text-lg font-semibold text-accent-400">Semaine 4 : Intégration et support</h3> <ul class="mt-2 list-disc list-inside text-ink-400"> <li id="timeline-week4-li1">Fournir une assistance à l'intégration</li> <li id="timeline-week4-li2">Présenter les options de personnalisation</li> <li id="timeline-week4-li3">Prévoir du temps pour le support technique</li> </ul> </div> <div> <div class="absolute w-6 h-6 bg-brand-500 rounded-full -left-3.5 border-4 border-ink-900"></div> <h3 id="timeline-week5-title" class="text-lg font-semibold text-accent-400">Semaine 5 – Questions et feedback</h3> <ul class="mt-2 list-disc list-inside text-ink-400"> <li id="timeline-week5-li1">Faire un suivi pour répondre aux questions en suspens</li> <li id="timeline-week5-li2">Mettre en avant l'accès aux canaux de support</li> <li id="timeline-week5-li3">Collecter les retours sur le processus d'onboarding</li> </ul> </div> </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour les Étapes Essentielles de l'Onboarding -->
+    <div id="onboarding-steps-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-900 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto flex flex-col">
+            <div class="flex-shrink-0 p-4 border-b border-ink-700 flex justify-between items-center">
+                 <h2 id="steps-modal-title" class="text-xl font-bold text-gradient">Les étapes d'un onboarding Client (Mid-Touch/High Touch)</h2>
+                 <button id="close-onboarding-steps-modal-button" class="text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                      <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="p-8 text-ink-300">
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-brand-600 rounded-full text-white font-bold text-lg">1</div>
+                        <div>
+                            <h3 id="steps-step1-title" class="font-bold text-accent-300">PREMIÈRE PRISE DE CONTACT</h3>
+                            <p id="steps-step1-desc" class="text-ink-400">E-mail de bienvenue & planification du kick-off.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-brand-600 rounded-full text-white font-bold text-lg">2</div>
+                        <div>
+                            <h3 id="steps-step2-title" class="font-bold text-accent-300">RÉUNION DE KICK-OFF</h3>
+                            <p id="steps-step2-desc" class="text-ink-400">Aligner les attentes & définir les objectifs.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-brand-600 rounded-full text-white font-bold text-lg">3</div>
+                        <div>
+                            <h3 id="steps-step3-title" class="font-bold text-accent-300">FORMATION INITIALE</h3>
+                            <p id="steps-step3-desc" class="text-ink-400">Présenter les fonctionnalités clés & les bonnes pratiques.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-brand-600 rounded-full text-white font-bold text-lg">4</div>
+                        <div>
+                            <h3 id="steps-step4-title" class="font-bold text-accent-300">ACCOMPAGNEMENT PROACTIF</h3>
+                            <p id="steps-step4-desc" class="text-ink-400">Suivi régulier & partage de ressources.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-brand-600 rounded-full text-white font-bold text-lg">5</div>
+                        <div>
+                            <h3 id="steps-step5-title" class="font-bold text-accent-300">PREMIER BILAN</h3>
+                            <p id="steps-step5-desc" class="text-ink-400">Mesurer les premiers succès & identifier les blocages.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 flex items-center justify-center bg-brand-600 rounded-full text-white font-bold text-lg">6</div>
+                        <div>
+                            <h3 id="steps-step6-title" class="font-bold text-accent-300">VERS L'AUTONOMIE</h3>
+                            <p id="steps-step6-desc" class="text-ink-400">Encourager l'exploration & valoriser les réussites.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour l'Onboarding Low-Touch -->
+    <div id="onboarding-low-touch-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[60] flex justify-center items-center p-4 hidden">
+        <div class="bg-ink-900 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto flex flex-col">
+            <div class="flex-shrink-0 p-4 border-b border-ink-700 flex justify-between items-center">
+                 <h2 id="low-touch-modal-title" class="text-xl font-bold text-gradient">Les étapes essentielles de l'onboarding client (Low-Touch)</h2>
+                 <button id="close-onboarding-low-touch-modal-button" class="text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+                      <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            <div class="p-8 text-ink-300">
+                <p id="low-touch-modal-subtitle" class="text-center text-lg text-ink-400 mb-8">Aidez vos clients à tirer de la valeur de votre produit dès le premier jour grâce à un parcours simple et engageant.</p>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-ink-800 border border-brand-400/50 rounded-lg text-accent-400 font-bold text-2xl">01</div>
+                        <div>
+                            <h3 id="low-touch-step1-title" class="font-bold text-accent-300 text-lg">Inscription facile</h3>
+                            <p id="low-touch-step1-desc" class="text-ink-400">Le voyage commence dès l'inscription. Rendez cette étape rapide et intuitive pour que vos clients accèdent sans effort à votre solution.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-ink-800 border border-brand-400/50 rounded-lg text-accent-400 font-bold text-2xl">02</div>
+                        <div>
+                            <h3 id="low-touch-step2-title" class="font-bold text-accent-300 text-lg">Un email de bienvenue personnalisé</h3>
+                            <p id="low-touch-step2-desc" class="text-ink-400">Souhaitez la bienvenue à vos clients et guidez-les vers la prochaine étape. Montrez-leur que vous êtes là pour les accompagner dès le départ.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-ink-800 border border-brand-400/50 rounded-lg text-accent-400 font-bold text-2xl">03</div>
+                        <div>
+                            <h3 id="low-touch-step3-title" class="font-bold text-accent-300 text-lg">Première connexion réussie</h3>
+                            <p id="low-touch-step3-desc" class="text-ink-400">La première impression compte : proposez une visite guidée ou une démonstration interactive pour rassurer vos clients et leur donner envie d'aller plus loin.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-ink-800 border border-brand-400/50 rounded-lg text-accent-400 font-bold text-2xl">04</div>
+                        <div>
+                            <h3 id="low-touch-step4-title" class="font-bold text-accent-300 text-lg">Un apprentissage fluide</h3>
+                            <p id="low-touch-step4-desc" class="text-ink-400">Offrez des tutoriels simples et des ressources interactives qui permettent à vos clients de devenir rapidement autonomes et confiants dans l'usage de votre produit.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-ink-800 border border-brand-400/50 rounded-lg text-accent-400 font-bold text-2xl">05</div>
+                        <div>
+                            <h3 id="low-touch-step5-title" class="font-bold text-accent-300 text-lg">Engagement et support continus</h3>
+                            <p id="low-touch-step5-desc" class="text-ink-400">Aidez vos clients à tirer le meilleur parti de votre produit sur la durée. Envoyez des emails de suivi, partagez des conseils pratiques et des ressources utiles, et restez disponibles via votre support client pour les accompagner à chaque étape.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

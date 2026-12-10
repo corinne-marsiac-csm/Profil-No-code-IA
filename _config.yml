@@ -1,0 +1,4 @@
+# Configuration du site (GitHub Pages construit le site avec Jekyll)
+title: Corinne Marsiac
+url: "https://corinne-marsiac-csm.github.io"
+baseurl: "/Profil-No-code-IA"
