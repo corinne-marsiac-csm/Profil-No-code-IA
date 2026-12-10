@@ -184,3 +184,9 @@ html body #soft-skills .soft-skill-trigger h4 i {
     border: 1px solid rgba(71, 196, 237, 0.28);
 }
 html body #soft-skills .soft-skill-trigger:hover h4 i { background: rgba(71, 196, 237, 0.22); }
+
+/* Menu aligné exactement sur la zone de contenu (mêmes marges que main : 16 px, puis 32 px dès 768 px ; 1216 px max) */
+html body > nav { max-width: min(1216px, calc(100% - 32px)); }
+@media (min-width: 768px) {
+    html body > nav { max-width: min(1216px, calc(100% - 64px)); }
+}
