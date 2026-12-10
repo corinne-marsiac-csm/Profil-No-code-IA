@@ -74,15 +74,11 @@ nav: accueil
 
         <!-- Section Découvrir (accueil) -->
         <section id="decouvrir" class="py-16 fade-in">
-            <h2 id="home-discover-title" class="text-3xl font-bold text-center mb-10">Découvrir mon profil</h2>
+            <h2 id="home-discover-title" class="text-3xl font-bold text-center mb-10">Explorer</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <a href="{{ '/qui-suis-je/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-qui-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-user mr-2"></i>Qui suis-je ?</h3>
+                    <h3 id="home-card-qui-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-user mr-2"></i>Mon profil</h3>
                     <p id="home-card-qui-text" class="text-ink-300">Mon profil, mon socle projet et mes résultats chiffrés.</p>
-                </a>
-                <a href="{{ '/a-propos/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-apropos-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-lightbulb mr-2"></i>À propos</h3>
-                    <p id="home-card-apropos-text" class="text-ink-300">Ma vision du numérique au service des usages.</p>
                 </a>
                 <a href="{{ '/parcours/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
                     <h3 id="home-card-parcours-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-route mr-2"></i>Parcours</h3>
@@ -107,7 +103,7 @@ nav: accueil
             // Anciens liens partagés du type .../#parcours : redirection vers la nouvelle page
             (function () {
                 var map = { 'qui-suis-je': 'qui-suis-je/', 'expertise-care': 'qui-suis-je/', 'expertise': 'qui-suis-je/', 'impact': 'qui-suis-je/',
-                            'a-propos': 'a-propos/', 'parcours': 'parcours/', 'reussite': 'parcours/', 'cap-numerique': 'projet/',
+                            'a-propos': 'qui-suis-je/', 'parcours': 'parcours/', 'reussite': 'parcours/', 'cap-numerique': 'projet/',
                             'competences': 'competences/', 'soft-skills': 'personnalite/', 'plus-sur-moi': 'personnalite/', 'contact': 'contact/' };
                 var id = location.hash.slice(1);
                 if (map[id]) location.replace("{{ '/' | relative_url }}" + map[id] + location.hash);
