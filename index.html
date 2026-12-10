@@ -894,13 +894,14 @@
         <section id="cap-numerique" class="py-24 fade-in">
             <h2 class="text-3xl font-bold text-center mb-8"><span class="text-gradient" id="cap-title-1">Projet portfolio :</span> <span id="cap-title-2">BloomBird</span></h2>
             <div class="bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-8 md:p-12 rounded-2xl shadow-lg">
-                <div class="flex justify-center mb-6">
-                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold border border-brand-400/60 text-accent-300 bg-brand-500/10"><i class="fas fa-wand-magic-sparkles"></i><span id="cap-badge">Application conçue avec Lovable</span></span>
+                <div class="flex flex-wrap justify-center items-center gap-3 mb-8">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold border border-brand-400/60 text-accent-300 bg-brand-500/10"><i class="fas fa-wand-magic-sparkles"></i><span id="cap-badge">Démarré avec Claude, finalisé sur Lovable</span></span>
+                    <span class="inline-flex items-center gap-3 pl-4 pr-3 py-1.5 rounded-full bg-white shadow-lg"><span id="cap-shebuilds-label" class="text-sm font-semibold text-gray-700">Projet réalisé dans le cadre de</span><img src="shebuilds-logo.webp" width="400" height="102" alt="SheBuilds by Lovable" class="h-7 w-auto"></span>
                 </div>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
                     <div class="text-ink-300 leading-relaxed text-lg space-y-4">
                         <p id="cap-text-1"><strong>BloomBird</strong> aide les personnes en reconversion à explorer les métiers du numérique (data, web, cybersécurité, support, cloud, gestion de projet, no-code, médiation numérique...). On décrit son parcours ou on importe son CV, ou on échange avec un conseiller IA, et l'application propose des pistes de métiers à partir des compétences déjà acquises.</p>
-                        <p id="cap-text-2">Né de mon premier prototype <em>Cap vers le Numérique</em>, le projet est devenu une application en ligne : j'ai défini le besoin, le parcours utilisateur et les règles, puis j'ai piloté l'IA pour construire et faire évoluer l'application. Les données sont supprimées à chaque nouvelle recherche, et l'outil oriente vers un conseiller en évolution professionnelle pour aller plus loin.</p>
+                        <p id="cap-text-2">J'ai démarré le projet avec <strong>Claude</strong> sous le nom <em>Cap vers le Numérique</em>, puis je l'ai finalisé sur <strong>Lovable</strong> dans le cadre de <strong>SheBuilds by Lovable</strong> (Learning Edition). J'ai défini le besoin, le parcours utilisateur et les règles, puis piloté l'IA pour construire et faire évoluer l'application. Les données sont supprimées à chaque nouvelle recherche, et l'outil oriente vers un conseiller en évolution professionnelle pour aller plus loin.</p>
                         <p id="cap-text-3"><strong>Objectif :</strong> mettre en pratique le cycle d'un projet numérique, de la compréhension du besoin à l'adoption, avec une application utilisable par tous.</p>
                         <div class="pt-4">
                             <a id="cap-btn-access" href="https://bloombird.lovable.app" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex items-center text-white px-8 py-3 rounded-full hover:opacity-90 transition duration-300 shadow-lg shadow-brand-500/30"><i class="fas fa-arrow-up-right-from-square mr-2"></i><span id="cap-btn-access-label">Tester BloomBird</span></a>
@@ -908,33 +909,11 @@
                         </div>
                     </div>
                     <div>
-                        <a id="cap-video" href="https://bloombird.lovable.app" target="_blank" rel="noopener noreferrer" class="group relative w-full aspect-video rounded-xl overflow-hidden border border-ink-700/60 bg-ink-900/60 flex items-center justify-center hover:border-accent-400 transition duration-300">
-                            <div class="text-center text-ink-300 p-6">
-                                <i class="fas fa-dove text-5xl mb-3 text-accent-400 group-hover:scale-110 transition duration-300"></i>
-                                <p id="cap-video-soon" class="font-semibold">Ouvrir BloomBird</p>
-                                <p class="text-sm text-ink-400 mt-1">bloombird.lovable.app</p>
-                            </div>
-                        </a>
-                        <p id="cap-video-caption" class="text-sm text-ink-400 mt-3 text-center">Application en ligne, en accès libre</p>
+                        <a id="cap-visual" href="https://bloombird.lovable.app" target="_blank" rel="noopener noreferrer" class="group block rounded-xl overflow-hidden border border-ink-700/60 hover:border-accent-400 transition duration-300" aria-label="Ouvrir BloomBird dans un nouvel onglet"><span id="cap-visual-img" class="block"><img src="bloombird-shebuilds-fr.webp" width="720" height="720" loading="lazy" alt="Page d'accueil de BloomBird, visuel SheBuilds by Lovable Learning Edition" class="w-full h-auto rounded-xl group-hover:scale-[1.02] transition duration-300"></span></a>
+                        <p id="cap-video-caption" class="text-sm text-ink-400 mt-3 text-center">Cliquez pour ouvrir l'application, en accès libre</p>
                     </div>
                 </div>
             </div>
-            <script>
-                // ============ À PERSONNALISER : adresse de la vidéo de démonstration ============
-                // 1) Vidéo de démonstration : collez l'adresse « intégrée » (embed) de votre vidéo, entre les guillemets.
-                //    - YouTube : https://www.youtube.com/embed/IDENTIFIANT_DE_LA_VIDEO
-                //    - Google Drive : https://drive.google.com/file/d/IDENTIFIANT_DU_FICHIER/preview
-                //    - Loom : https://www.loom.com/embed/IDENTIFIANT_DE_LA_VIDEO
-                //    Laissez vide ('') pour afficher « Vidéo de démonstration à venir ».
-                const CAP_VIDEO_URL = '';
-                // ======================================================================
-                (function () {
-                    const box = document.getElementById('cap-video');
-                    if (box && CAP_VIDEO_URL) {
-                        box.innerHTML = '<iframe src="' + CAP_VIDEO_URL + '" title="BloomBird, démonstration de la première version" class="absolute inset-0 w-full h-full" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
-                    }
-                })();
-            </script>
         </section>
 
         <!-- Section Soft Skills -->
@@ -2360,14 +2339,15 @@
                 "tools-g4": "Design & analysis",
                 "cap-title-1": "Portfolio project:",
                 "cap-title-2": "BloomBird",
-                "cap-badge": "App built with Lovable",
+                "cap-badge": "Started with Claude, finished on Lovable",
                 "cap-text-1": "<strong>BloomBird</strong> helps people changing careers explore digital jobs (data, web, cybersecurity, support, cloud, project management, no-code, digital mediation...). Users describe their background or upload their CV, or chat with an AI advisor, and the app suggests job paths based on the skills they already have.",
-                "cap-text-2": "Born from my first prototype <em>Cap vers le Numérique</em>, the project became a live web app: I defined the need, the user journey and the rules, then guided AI to build and iterate on the application. Data is deleted with every new search, and the tool points users to a career guidance advisor to go further.",
+                "cap-text-2": "I started the project with <strong>Claude</strong> under the name <em>Cap vers le Numérique</em>, then finished it on <strong>Lovable</strong> as part of <strong>SheBuilds by Lovable</strong> (Learning Edition). I defined the need, the user journey and the rules, then guided AI to build and iterate on the application. Data is deleted with every new search, and the tool points users to a career guidance advisor to go further.",
                 "cap-text-3": "<strong>Goal:</strong> to put the digital project cycle into practice, from understanding the need to adoption, with an app anyone can use.",
                 "cap-btn-access-label": "Try BloomBird",
                 "cap-access-note": "Free access. Please anonymize your CV before uploading it.",
-                "cap-video-soon": "Open BloomBird",
-                "cap-video-caption": "Live app, free access"
+                "cap-shebuilds-label": "Project built as part of",
+                "cap-visual-img": "<img src=\"bloombird-shebuilds-en.webp\" width=\"720\" height=\"720\" loading=\"lazy\" alt=\"BloomBird home page, SheBuilds by Lovable Learning Edition visual\" class=\"w-full h-auto rounded-xl group-hover:scale-[1.02] transition duration-300\">",
+                "cap-video-caption": "Click to open the app, free access"
             },
             "fr": {
                 "meta-description": "Corinne Marsiac, professionnelle du SaaS B2B (10+ ans, HRTech) en reconversion vers les métiers du numérique : Product Builder no code, formatrice / chargée d'adoption des outils numériques et de l'IA, conceptrice e-learning. Certifiée Salesforce et Google AI. Ouverte aux immersions facilitées (PMSMP) et aux POEI.",
@@ -2743,14 +2723,15 @@
                 "tools-g4": "Création & analyse",
                 "cap-title-1": "Projet portfolio :",
                 "cap-title-2": "BloomBird",
-                "cap-badge": "Application conçue avec Lovable",
+                "cap-badge": "Démarré avec Claude, finalisé sur Lovable",
                 "cap-text-1": "<strong>BloomBird</strong> aide les personnes en reconversion à explorer les métiers du numérique (data, web, cybersécurité, support, cloud, gestion de projet, no-code, médiation numérique...). On décrit son parcours ou on importe son CV, ou on échange avec un conseiller IA, et l'application propose des pistes de métiers à partir des compétences déjà acquises.",
-                "cap-text-2": "Né de mon premier prototype <em>Cap vers le Numérique</em>, le projet est devenu une application en ligne : j'ai défini le besoin, le parcours utilisateur et les règles, puis j'ai piloté l'IA pour construire et faire évoluer l'application. Les données sont supprimées à chaque nouvelle recherche, et l'outil oriente vers un conseiller en évolution professionnelle pour aller plus loin.",
+                "cap-text-2": "J'ai démarré le projet avec <strong>Claude</strong> sous le nom <em>Cap vers le Numérique</em>, puis je l'ai finalisé sur <strong>Lovable</strong> dans le cadre de <strong>SheBuilds by Lovable</strong> (Learning Edition). J'ai défini le besoin, le parcours utilisateur et les règles, puis piloté l'IA pour construire et faire évoluer l'application. Les données sont supprimées à chaque nouvelle recherche, et l'outil oriente vers un conseiller en évolution professionnelle pour aller plus loin.",
                 "cap-text-3": "<strong>Objectif :</strong> mettre en pratique le cycle d'un projet numérique, de la compréhension du besoin à l'adoption, avec une application utilisable par tous.",
                 "cap-btn-access-label": "Tester BloomBird",
                 "cap-access-note": "Accès libre. Pensez à anonymiser votre CV avant de l'importer.",
-                "cap-video-soon": "Ouvrir BloomBird",
-                "cap-video-caption": "Application en ligne, en accès libre"
+                "cap-shebuilds-label": "Projet réalisé dans le cadre de",
+                "cap-visual-img": "<img src=\"bloombird-shebuilds-fr.webp\" width=\"720\" height=\"720\" loading=\"lazy\" alt=\"Page d'accueil de BloomBird, visuel SheBuilds by Lovable Learning Edition\" class=\"w-full h-auto rounded-xl group-hover:scale-[1.02] transition duration-300\">",
+                "cap-video-caption": "Cliquez pour ouvrir l'application, en accès libre"
             }
         };
 
