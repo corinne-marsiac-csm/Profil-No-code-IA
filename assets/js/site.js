@@ -73,13 +73,13 @@
     
     const impactData = {
       fr: {
-        nps: { title: "NPS de la BU : +35", content: "Contribution à l'amélioration du NPS via la reconquête d'un client détracteur en escalation." },
+        nps: { title: "NPS de la BU : 35", content: "Contribution à l'amélioration du NPS via la reconquête d'un client détracteur en escalation." },
         projects: { title: "Projets livrés à temps : 90%", content: "Respect des délais de go-live via un Réordonnancement des tâches et l'adaptation du planning pour sécuriser les jalons critiques." },
         csat: { title: "CSAT France : 70%", content: "Retour suite aux enquêtes de satisfaction déployées à chaque étape du processus de déploiement." },
         finance: { title: "Crédits URSSAF récupérés : +100k€", content: "Mission hors périmètre menée pour reconquérir une cliente détractrice : récupération de plusieurs crédits URSSAF sur différentes entités du groupe." }
       },
       en: {
-        nps: { title: "BU NPS: +35", content: "Contributed to improving the NPS by winning back a detractor client in escalation." },
+        nps: { title: "BU NPS: 35", content: "Contributed to improving the NPS by winning back a detractor client in escalation." },
         projects: { title: "Projects delivered on time: 90%", content: "Met go-live deadlines by rescheduling tasks and adapting the schedule to secure critical milestones." },
         csat: { title: "CSAT France: 70%", content: "Feedback from satisfaction surveys deployed at each stage of the deployment process." },
         finance: { title: "URSSAF credits recovered: +€100k", content: "Out-of-scope mission to win back a detractor client: recovered several URSSAF credits across group entities." }
