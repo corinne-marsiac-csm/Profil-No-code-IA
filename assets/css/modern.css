@@ -190,3 +190,15 @@ html body > nav { max-width: min(1216px, calc(100% - 32px)); }
 @media (min-width: 768px) {
     html body > nav { max-width: min(1216px, calc(100% - 64px)); }
 }
+
+/* Tuiles d'outils : léger mouvement au survol (la tuile se soulève, le logo grossit un peu) */
+html body .tool-tile { transition: transform .25s ease, box-shadow .25s ease; }
+html body .tool-tile img { transition: transform .25s ease; }
+html body main .tool-tile:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 10px 22px -12px rgba(106, 47, 230, 0.75);
+}
+html body main .tool-tile:hover img { transform: scale(1.1); }
+@media (prefers-reduced-motion: reduce) {
+    html body main .tool-tile:hover, html body main .tool-tile:hover img { transform: none !important; }
+}
