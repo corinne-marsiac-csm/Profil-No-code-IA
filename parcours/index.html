@@ -5,18 +5,103 @@ description: "Parcours professionnel, certifications (Salesforce, Google AI, Cus
 nav: parcours
 ---
         <!-- Section Parcours -->
-        <section id="parcours" class="py-24 fade-in">
+        <section id="parcours" class="py-24">
             <h2 class="text-3xl font-bold text-center mb-16"><span class="text-gradient" id="parcours-title-1">Mon Parcours</span></h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <!-- Colonne Expériences -->
-                <div>
-                    <h3 id="parcours-exp-title" class="text-2xl font-semibold mb-8 flex items-center gap-3 text-accent-400">
+            <nav class="parcours-tabs" aria-label="Sections du parcours">
+                <a href="#formations" class="parcours-tab"><i class="fas fa-graduation-cap"></i><span id="parcours-nav-formations">Formations</span></a>
+                <a href="#experiences" class="parcours-tab"><i class="fas fa-briefcase"></i><span id="parcours-nav-experiences">Expériences</span></a>
+                <a href="#certifications" class="parcours-tab"><i class="fas fa-certificate"></i><span id="parcours-nav-certifications">Certifications</span></a>
+            </nav>
+
+            <!-- Formations -->
+            <div id="formations" class="parcours-block">
+                <h3 id="parcours-education-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-brand-300">
+                        <i class="fas fa-graduation-cap"></i> Formations
+                    </h3>
+                <div class="relative parcours-card parcours-featured">
+                            <button class="details-trigger w-full text-left open">
+                                <p id="form-sjt-date" class="text-sm text-ink-400">2026–2027 · En cours</p>
+                                <div class="flex justify-between items-center">
+                                    <h4 id="form-sjt-title" class="text-xl font-bold text-white">Product Builder No Code</h4>
+                                    <i class="fas fa-chevron-down chevron"></i>
+                                </div>
+                                <p id="form-sjt-org" class="font-medium text-ink-300">SJT, Colombes</p>
+                            </button>
+                            <div class="details-content mt-4 open">
+                                <p id="form-sjt-text" class="text-ink-400">Formation préparant à une certification de niveau 6.<br><br>Conception d’applications no code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.</p>
+                            </div>
+                            <a href="https://www.sjt-formation.com/formations/product-builder-no-code#programme" target="_blank" rel="noopener noreferrer" class="inline-flex items-center mt-3 mb-1 px-3 py-1.5 rounded-lg bg-white shadow hover:scale-105 transition duration-300" aria-label="Voir le programme détaillé de la formation Product Builder No Code sur le site de SJT (nouvel onglet)"><img src="{{ '/sjt-logo.webp' | relative_url }}" width="240" height="122" alt="SJT" class="h-8 w-auto"></a>
+                        </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 items-start">
+                <div class="relative parcours-card">
+                            <button class="details-trigger w-full text-left">
+                                <p id="form-m2i-date" class="text-sm text-ink-400">2025</p>
+                                <div class="flex justify-between items-center">
+                                    <h4 id="form-m2i-title" class="text-xl font-bold text-white">Consultant Fonctionnel Salesforce</h4>
+                                    <i class="fas fa-chevron-down chevron"></i>
+                                </div>
+                                <p id="form-m2i-org" class="font-medium text-ink-300">M2i Formation</p>
+                            </button>
+                            <div class="details-content mt-4">
+                                <p id="form-m2i-text" class="text-ink-400">Formation de consultant fonctionnel Salesforce : analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.</p>
+                            </div>
+                        </div>
+                <div class="relative parcours-card">
+                             <button class="details-trigger w-full text-left">
+                                <p class="text-sm text-ink-400">2024</p>
+                                <div class="flex justify-between items-center">
+                                    <h4 id="form4-title" class="text-xl font-bold text-white">Stratégie digitale</h4>
+                                     <i class="fas fa-chevron-down chevron"></i>
+                                </div>
+                                <p class="font-medium text-ink-300">Online Sales Success</p>
+                            </button>
+                            <div class="details-content mt-4">
+                                <p id="form4-text" class="text-ink-400">
+                                    Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.
+                                </p>
+                            </div>
+                        </div>
+                <div class="relative parcours-card">
+                             <button class="details-trigger w-full text-left">
+                                <p class="text-sm text-ink-400">2013</p>
+                                <div class="flex justify-between items-center">
+                                    <h4 id="form6-title" class="text-xl font-bold text-white">Formation de Gestionnaire Paie</h4>
+                                     <i class="fas fa-chevron-down chevron"></i>
+                                </div>
+                                <p id="form6-school" class="font-medium text-ink-300">IFOCOP (Mention Très Bien)</p>
+                            </button>
+                            <div class="details-content mt-4">
+                                <p id="form6-text" class="text-ink-400">
+                                    Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.
+                                </p>
+                            </div>
+                        </div>
+                <div class="relative parcours-card">
+                             <button class="details-trigger w-full text-left">
+                                <p class="text-sm text-ink-400">2010</p>
+                                <div class="flex justify-between items-center">
+                                    <h4 id="form7-title" class="text-xl font-bold text-white">Master 2 Management</h4>
+                                     <i class="fas fa-chevron-down chevron"></i>
+                                </div>
+                                <p id="form7-school" class="font-medium text-ink-300">Université de Reims</p>
+                            </button>
+                            <div class="details-content mt-4">
+                                <p id="form7-text" class="text-ink-400">
+                                    Marketing, techniques de vente, outils qualité, amélioration continue, Supply chain management, analyse de données.
+                                </p>
+                            </div>
+                        </div>
+                </div>
+            </div>
+
+            <!-- Expériences -->
+            <div id="experiences" class="parcours-block">
+                <h3 id="parcours-exp-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-accent-400">
                         <i class="fas fa-briefcase"></i> Expériences
                     </h3>
-                    <div class="space-y-8 border-l-2 border-ink-700 pl-8">
-                                                <!-- exp-new1 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="space-y-6 border-l-2 border-ink-700 pl-8 ml-2">
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p id="exp-new1-date" class="text-sm text-ink-400">06/2026 - à ce jour</p>
                                 <div class="flex justify-between items-center">
@@ -34,9 +119,8 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- exp-new2 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p id="exp-new2-date" class="text-sm text-ink-400">01/2024 - 07/2026</p>
                                 <div class="flex justify-between items-center">
@@ -52,9 +136,8 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Expérience 1 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">02/2022 - 11/2023</p>
                                 <div class="flex justify-between items-center">
@@ -78,9 +161,8 @@ nav: parcours
                                 <button id="open-modal-button" class="mt-4 inline-flex items-center gap-2 text-accent-400 hover:text-white font-semibold transition duration-300"><i class="fas fa-circle-info"></i><span id="reussite-btn">Voir le cas détaillé : un déploiement SaaS de bout en bout</span></button>
                             </div>
                         </div>
-                        <!-- Expérience 2 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">09/2014 - 01/2022</p>
                                 <div class="flex justify-between items-center">
@@ -102,9 +184,8 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Expérience 3 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">09/2013 - 08/2014</p>
                                 <div class="flex justify-between items-center">
@@ -125,9 +206,8 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Expérience 4 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">04/2013 - 07/2013</p>
                                 <div class="flex justify-between items-center">
@@ -145,9 +225,8 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Expérience 5 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
+                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">09/2011 - 06/2012</p>
                                 <div class="flex justify-between items-center">
@@ -167,17 +246,16 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                    </div>
                 </div>
-                <!-- Colonne Formations & Certifications -->
-                <div>
-                    <h3 id="parcours-formation-title" class="text-2xl font-semibold mb-8 flex items-center gap-3 text-brand-300">
+            </div>
+
+            <!-- Certifications -->
+            <div id="certifications" class="parcours-block">
+                <h3 id="parcours-formation-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-brand-300">
                         <i class="fas fa-certificate"></i> Certifications
                     </h3>
-                    <div class="space-y-8 border-l-2 border-ink-300 dark:border-ink-700 pl-8 mb-12">
-                                                  <!-- cert-google -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p id="cert-google-date" class="text-sm text-ink-400">2026</p>
                                 <div class="flex justify-between items-center">
@@ -194,9 +272,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- cert-sf-admin -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p id="cert-sf-admin-date" class="text-sm text-ink-400">2025</p>
                                 <div class="flex justify-between items-center">
@@ -214,9 +290,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- cert-sf-agentforce -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p id="cert-sf-agentforce-date" class="text-sm text-ink-400">2025</p>
                                 <div class="flex justify-between items-center">
@@ -233,9 +307,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- cert-gf -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p id="cert-gf-date" class="text-sm text-ink-400">2026</p>
                                 <div class="flex justify-between items-center">
@@ -252,9 +324,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                          <!-- Formation 1 -->
-                          <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">2025</p>
                                 <div class="flex justify-between items-center">
@@ -273,9 +343,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Formation 3 -->
-                        <div class="relative">
-                          <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                           <button class="details-trigger w-full text-left">
                               <p class="text-sm text-ink-400">2025</p>
                               <div class="flex justify-between items-center">
@@ -293,9 +361,7 @@ nav: parcours
                               </ul>
                           </div>
                       </div>
-                        <!-- Formation Intercom -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">2025</p>
                                 <div class="flex justify-between items-center">
@@ -314,9 +380,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Formation Intercom Managers -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                             <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">2025</p>
                                 <div class="flex justify-between items-center">
@@ -336,9 +400,7 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                        <!-- Formation 5 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
+                <div class="relative parcours-card">
                              <button class="details-trigger w-full text-left">
                                 <p class="text-sm text-ink-400">2022</p>
                                 <div class="flex justify-between items-center">
@@ -358,95 +420,6 @@ nav: parcours
                                 </ul>
                             </div>
                         </div>
-                    </div>
-
-                    <h3 id="parcours-education-title" class="text-2xl font-semibold mb-4 flex items-center gap-3 text-brand-300">
-                        <i class="fas fa-graduation-cap"></i> Formations
-                    </h3>
-                    <div class="space-y-8 border-l-2 border-ink-300 dark:border-ink-700 pl-8">
-                        <!-- form-sjt -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p id="form-sjt-date" class="text-sm text-ink-400">2026–2027 · En cours</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form-sjt-title" class="text-xl font-bold text-white">Product Builder No Code</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form-sjt-org" class="font-medium text-ink-300">SJT, Colombes</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form-sjt-text" class="text-ink-400">Formation préparant à une certification de niveau 6.<br><br>Conception d’applications no code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.</p>
-                            </div>
-                            <a href="https://www.sjt-formation.com/formations/product-builder-no-code#programme" target="_blank" rel="noopener noreferrer" class="inline-flex items-center mt-3 mb-1 px-3 py-1.5 rounded-lg bg-white shadow hover:scale-105 transition duration-300" aria-label="Voir le programme détaillé de la formation Product Builder No Code sur le site de SJT (nouvel onglet)"><img src="{{ '/sjt-logo.webp' | relative_url }}" width="240" height="122" alt="SJT" class="h-8 w-auto"></a>
-                        </div>
-                                                <!-- form-m2i -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p id="form-m2i-date" class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form-m2i-title" class="text-xl font-bold text-white">Consultant Fonctionnel Salesforce</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form-m2i-org" class="font-medium text-ink-300">M2i Formation</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form-m2i-text" class="text-ink-400">Formation de consultant fonctionnel Salesforce : analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.</p>
-                            </div>
-                        </div>
-                        <!-- Formation 4 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2024</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form4-title" class="text-xl font-bold text-white">Stratégie digitale</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Online Sales Success</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form4-text" class="text-ink-400">
-                                    Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.
-                                </p>
-                            </div>
-                        </div>
-                        <!-- Formation 6 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2013</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form6-title" class="text-xl font-bold text-white">Formation de Gestionnaire Paie</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form6-school" class="font-medium text-ink-300">IFOCOP (Mention Très Bien)</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form6-text" class="text-ink-400">
-                                    Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.
-                                </p>
-                            </div>
-                        </div>
-                        <!-- Formation 7 -->
-                        <div class="relative">
-                            <div class="absolute -left-[38px] top-1 w-4 h-4 bg-azure-500 rounded-full border-4 border-ink-900"></div>
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2010</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form7-title" class="text-xl font-bold text-white">Master 2 Management</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form7-school" class="font-medium text-ink-300">Université de Reims</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form7-text" class="text-ink-400">
-                                    Marketing, techniques de vente, outils qualité, amélioration continue, Supply chain management, analyse de données.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>

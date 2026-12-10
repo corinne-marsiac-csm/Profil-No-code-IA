@@ -133,3 +133,16 @@
 
 /* Multipages : entrée de menu de la page en cours */
 .nav-active { color: #47C4ED !important; font-weight: 600; }
+
+/* Page Parcours : onglets, cartes et formation mise en avant */
+.parcours-tabs { position: static; z-index: 40; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin: -2rem 0 1rem; padding: .5rem 0; }
+.parcours-tab { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1.15rem; border-radius: 9999px; border: 1px solid #2C2E6E; background: rgba(11, 11, 46, .85); backdrop-filter: blur(8px); color: #C4C6EA; font-weight: 600; transition: color .3s, border-color .3s, transform .3s; }
+.parcours-tab:hover { color: #fff; border-color: #47C4ED; transform: translateY(-2px); }
+.parcours-block { margin-top: 3.5rem; scroll-margin-top: 9rem; }
+.parcours-card { background: rgba(23, 23, 79, .5); border: 1px solid rgba(44, 46, 110, .6); border-radius: 1rem; padding: 1.25rem 1.5rem; transition: transform .3s, border-color .3s, box-shadow .3s; }
+.parcours-card:hover { transform: translateY(-3px); border-color: rgba(71, 196, 237, .7); box-shadow: 0 12px 30px -12px rgba(71, 196, 237, .35); }
+.parcours-featured { border: 1px solid transparent; background: linear-gradient(#17174F, #17174F) padding-box, linear-gradient(90deg, #6A2FE6, #47C4ED) border-box; border-radius: 1.25rem; padding: 1.75rem 2rem; box-shadow: 0 20px 45px -20px rgba(106, 47, 230, .6); }
+.parcours-featured h4 { font-size: 1.6rem; }
+@media (min-width: 768px) { .parcours-tabs { position: sticky; top: 4.5rem; } }
+@media (max-width: 640px) { .parcours-tab { padding: .45rem .85rem; font-size: .9rem; } .parcours-featured { padding: 1.25rem 1.25rem; } }
+.parcours-card .details-content:not(.open) { margin-top: 0; }
