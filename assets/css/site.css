@@ -149,3 +149,6 @@
 .parcours-tab.is-active { color: #fff; border-color: transparent; background: linear-gradient(90deg, #6A2FE6, #2F5BEA); box-shadow: 0 8px 24px -10px rgba(106, 47, 230, .8); }
 .parcours-tab:focus-visible { outline: 2px solid #47C4ED; outline-offset: 3px; }
 .parcours-block[hidden] { display: none; }
+
+/* Compétences : savoir-être sur 4 colonnes seulement quand les libellés tiennent (>= 1280 px) */
+@media (min-width: 1280px) { #soft-skills .soft-skills-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
