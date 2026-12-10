@@ -1,0 +1,132 @@
+/* =====================================================================
+   Proposition de modernisation : mêmes couleurs, rendu plus actuel.
+   Chargé après site.css ; les sélecteurs sont renforcés (html body …)
+   pour passer devant les styles que Tailwind injecte au chargement.
+   ===================================================================== */
+:root {
+    --c-nuit: #0B0B2E;
+    --c-nuit-2: #17174F;
+    --c-violet: #6A2FE6;
+    --c-cyan: #47C4ED;
+    --c-bleu: #2F5BEA;
+    --c-lavande: #C4C6EA;
+    --c-trait: rgba(196, 198, 234, 0.10);
+    --f-titre: 'Bricolage Grotesque', 'Inter', sans-serif;
+    --f-texte: 'Inter', sans-serif;
+}
+
+/* ---------- Fond et typographie ---------- */
+html body {
+    font-family: var(--f-texte);
+    background-color: var(--c-nuit);
+    background-image:
+        radial-gradient(56rem 28rem at 12% -8%, rgba(106, 47, 230, 0.30), transparent 62%),
+        radial-gradient(40rem 22rem at 96% 2%, rgba(71, 196, 237, 0.14), transparent 60%);
+    background-repeat: no-repeat;
+}
+html body h1, html body h2, html body h3, html body h4, html body nav > div a.text-gradient {
+    font-family: var(--f-titre);
+    letter-spacing: -0.02em;
+}
+
+/* ---------- Menu flottant ---------- */
+html body > nav {
+    top: 12px;
+    margin: 12px auto 0;
+    max-width: min(1200px, calc(100% - 24px));
+    border: 1px solid var(--c-trait);
+    border-radius: 9999px;
+    background: rgba(11, 11, 46, 0.66);
+}
+html body > nav .md\:flex { gap: 0.25rem; }
+html body > nav .md\:flex > * + * { margin-left: 0 !important; }
+html body > nav .md\:flex a:not(.btn-primary) { padding: 0.45rem 0.85rem; border-radius: 9999px; }
+html body > nav .md\:flex a.nav-active { color: #fff !important; background: rgba(106, 47, 230, 0.28); font-weight: 600; }
+html body > nav .md\:flex a.btn-primary { margin-left: 0.5rem !important; }
+@media (max-width: 767px) {
+    html body > nav { border-radius: 20px; }
+    html body > nav #mobile-menu { background: transparent; border-top-color: var(--c-trait); border-radius: 0 0 20px 20px; }
+    html body > nav #mobile-menu a.nav-active { color: #fff; background: rgba(106, 47, 230, 0.28); }
+}
+
+/* ---------- Accueil : le titre comme élément marquant ---------- */
+html body #accueil h1 {
+    animation: none !important;
+    font-size: clamp(2.6rem, 5.6vw, 4.9rem);
+    line-height: 1.02;
+    font-weight: 800;
+    margin-top: 1.25rem;
+}
+html body #accueil-job-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.4rem 0.95rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    color: var(--c-cyan);
+    background: rgba(71, 196, 237, 0.08);
+    border: 1px solid rgba(71, 196, 237, 0.35);
+    border-radius: 9999px;
+}
+html body #accueil-job-title::before {
+    content: "";
+    width: 0.5rem; height: 0.5rem;
+    border-radius: 9999px;
+    background: var(--c-cyan);
+    box-shadow: 0 0 0 4px rgba(71, 196, 237, 0.18);
+}
+html body #accueil-subheadline { color: var(--c-lavande); }
+
+/* ---------- Titres de section alignés à gauche ---------- */
+html body main section > h2 {
+    text-align: left !important;
+    font-size: clamp(2rem, 3.6vw, 2.9rem);
+    line-height: 1.08;
+    margin-bottom: 2.25rem;
+}
+html body main section > h2 .text-gradient,
+html body main section > h2 span { display: inline; }
+html body .parcours-tabs { justify-content: flex-start; }
+
+/* ---------- Cartes : plus sobres, sans soulèvement ---------- */
+html body main .bg-ink-800\/50 {
+    background: linear-gradient(180deg, rgba(23, 23, 79, 0.55), rgba(11, 11, 46, 0.30));
+    border-color: var(--c-trait) !important;
+    border-radius: 20px;
+    box-shadow: none;
+}
+html body main .hover\:-translate-y-2:hover,
+html body main .hover\:-translate-y-1:hover { transform: none !important; }
+html body main a.bg-ink-800\/50:hover,
+html body main button.bg-ink-800\/50:hover { border-color: rgba(71, 196, 237, 0.45) !important; }
+html body .parcours-card { border-color: var(--c-trait); }
+html body .parcours-card:hover { transform: none; box-shadow: none; }
+
+/* Accueil « Explorer » : 2 × 2 plutôt que 3 + 1 */
+@media (min-width: 640px) {
+    html body #decouvrir .grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+html body #decouvrir a { padding: 1.75rem; }
+html body #decouvrir h3 { font-size: 1.35rem; }
+
+/* Tuiles d'outils : plus discrètes */
+html body .tool-tile { background: #F4F4FF; border-color: transparent; border-radius: 14px; box-shadow: none; }
+
+/* Boutons et focus */
+html body .btn-primary { box-shadow: 0 10px 30px -12px rgba(106, 47, 230, 0.8); }
+html body :focus-visible { outline: 2px solid var(--c-cyan); outline-offset: 3px; }
+
+/* Pied de page */
+html body > footer { border-top-color: var(--c-trait); }
+
+/* Mouvement réduit */
+@media (prefers-reduced-motion: reduce) {
+    html body *, html body *::before, html body *::after { animation: none !important; transition: none !important; }
+}
+
+/* Badge d'accueil sur petit écran : coins adaptés quand il passe sur deux lignes */
+@media (max-width: 640px) {
+    html body #accueil-job-title { border-radius: 14px; line-height: 1.45; }
+}
