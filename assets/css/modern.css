@@ -154,3 +154,9 @@ html.js-reveal body .reveal {
 html.js-reveal body .reveal.is-in { opacity: 1; transform: none; }
 /* Le cycle tourne via un attribut SVG : transition douce */
 #accueil svg g { transition: transform .2s linear; }
+
+/* Titre d'accueil : une ligne par partie sur ordinateur (colonne de texte élargie face au cycle) */
+@media (min-width: 1024px) {
+    html body #accueil > div { grid-template-columns: 3fr 2fr !important; }
+    html body #accueil h1 { white-space: nowrap; font-size: clamp(1.75rem, 3.35vw, 2.8rem); }
+}
