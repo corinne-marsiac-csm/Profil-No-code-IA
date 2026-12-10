@@ -104,7 +104,7 @@ nav: accueil
             (function () {
                 var map = { 'qui-suis-je': 'qui-suis-je/', 'expertise-care': 'qui-suis-je/', 'expertise': 'qui-suis-je/', 'impact': 'qui-suis-je/',
                             'a-propos': 'qui-suis-je/', 'parcours': 'parcours/', 'reussite': 'parcours/', 'cap-numerique': 'projet/',
-                            'competences': 'competences/', 'soft-skills': 'personnalite/', 'plus-sur-moi': 'personnalite/', 'contact': 'contact/' };
+                            'competences': 'competences/', 'soft-skills': 'personnalite/', 'plus-sur-moi': 'qui-suis-je/', 'contact': 'contact/' };
                 var id = location.hash.slice(1);
                 if (map[id]) location.replace("{{ '/' | relative_url }}" + map[id] + location.hash);
             })();
