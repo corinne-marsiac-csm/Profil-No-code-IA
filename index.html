@@ -89,8 +89,8 @@ nav: accueil
                     <p id="home-card-parcours-text" class="text-ink-300">Expériences, certifications et formations.</p>
                 </a>
                 <a href="{{ '/projet/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-projet-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-rocket mr-2"></i>Projets</h3>
-                    <p id="home-card-projet-text" class="text-ink-300">BloomBird, et un déploiement SaaS du besoin à l'adoption.</p>
+                    <h3 id="home-card-projet-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-rocket mr-2"></i>Projet</h3>
+                    <p id="home-card-projet-text" class="text-ink-300">BloomBird, démarré avec Claude et finalisé sur Lovable (SheBuilds).</p>
                 </a>
                 <a href="{{ '/competences/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
                     <h3 id="home-card-competences-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-screwdriver-wrench mr-2"></i>Compétences</h3>
@@ -107,7 +107,7 @@ nav: accueil
             // Anciens liens partagés du type .../#parcours : redirection vers la nouvelle page
             (function () {
                 var map = { 'qui-suis-je': 'qui-suis-je/', 'expertise-care': 'qui-suis-je/', 'expertise': 'qui-suis-je/', 'impact': 'qui-suis-je/',
-                            'a-propos': 'a-propos/', 'parcours': 'parcours/', 'reussite': 'projet/', 'cap-numerique': 'projet/',
+                            'a-propos': 'a-propos/', 'parcours': 'parcours/', 'reussite': 'parcours/', 'cap-numerique': 'projet/',
                             'competences': 'competences/', 'soft-skills': 'personnalite/', 'plus-sur-moi': 'personnalite/', 'contact': 'contact/' };
                 var id = location.hash.slice(1);
                 if (map[id]) location.replace("{{ '/' | relative_url }}" + map[id] + location.hash);
