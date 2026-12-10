@@ -1455,3 +1455,44 @@
         });
     }
 })();
+
+// --- ONGLETS DE LA PAGE PARCOURS ---
+(function () {
+    const tabs = [...document.querySelectorAll('.parcours-tab[data-tab]')];
+    if (!tabs.length) return;
+    const alias = { reussite: 'experiences' };
+    function show(id) {
+        tabs.forEach(function (t) {
+            const on = t.dataset.tab === id;
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            t.classList.toggle('is-active', on);
+            t.tabIndex = on ? 0 : -1;
+            const panel = document.getElementById(t.dataset.tab);
+            if (panel) panel.hidden = !on;
+        });
+    }
+    tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () {
+            show(t.dataset.tab);
+            try { history.replaceState(null, '', '#' + t.dataset.tab); } catch (e) {}
+        });
+        t.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+            show(next.dataset.tab);
+            next.focus();
+            e.preventDefault();
+        });
+    });
+    function fromHash() {
+        const id = alias[location.hash.slice(1)] || location.hash.slice(1);
+        if (!id) return;
+        const el = document.getElementById(id);
+        const panel = el && el.closest('.parcours-block');
+        if (!panel) return;
+        show(panel.id);
+        if (el !== panel) el.scrollIntoView();
+    }
+    fromHash();
+    window.addEventListener('hashchange', fromHash);
+})();

@@ -7,14 +7,14 @@ nav: parcours
         <!-- Section Parcours -->
         <section id="parcours" class="py-24">
             <h2 class="text-3xl font-bold text-center mb-16"><span class="text-gradient" id="parcours-title-1">Mon Parcours</span></h2>
-            <nav class="parcours-tabs" aria-label="Sections du parcours">
-                <a href="#formations" class="parcours-tab"><i class="fas fa-graduation-cap"></i><span id="parcours-nav-formations">Formations</span></a>
-                <a href="#experiences" class="parcours-tab"><i class="fas fa-briefcase"></i><span id="parcours-nav-experiences">Expériences</span></a>
-                <a href="#certifications" class="parcours-tab"><i class="fas fa-certificate"></i><span id="parcours-nav-certifications">Certifications</span></a>
-            </nav>
+            <div class="parcours-tabs" role="tablist" aria-label="Sections du parcours">
+                <button type="button" role="tab" id="tab-formations" data-tab="formations" aria-controls="formations" aria-selected="true" tabindex="0" class="parcours-tab is-active"><i class="fas fa-graduation-cap"></i><span id="parcours-nav-formations">Formations</span></button>
+                <button type="button" role="tab" id="tab-experiences" data-tab="experiences" aria-controls="experiences" aria-selected="false" tabindex="-1" class="parcours-tab"><i class="fas fa-briefcase"></i><span id="parcours-nav-experiences">Expériences</span></button>
+                <button type="button" role="tab" id="tab-certifications" data-tab="certifications" aria-controls="certifications" aria-selected="false" tabindex="-1" class="parcours-tab"><i class="fas fa-certificate"></i><span id="parcours-nav-certifications">Certifications</span></button>
+            </div>
 
             <!-- Formations -->
-            <div id="formations" class="parcours-block">
+            <div id="formations" class="parcours-block" role="tabpanel" aria-labelledby="tab-formations">
                 <h3 id="parcours-education-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-brand-300">
                         <i class="fas fa-graduation-cap"></i> Formations
                     </h3>
@@ -95,7 +95,7 @@ nav: parcours
             </div>
 
             <!-- Expériences -->
-            <div id="experiences" class="parcours-block">
+            <div id="experiences" class="parcours-block" role="tabpanel" aria-labelledby="tab-experiences" hidden>
                 <h3 id="parcours-exp-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-accent-400">
                         <i class="fas fa-briefcase"></i> Expériences
                     </h3>
@@ -250,7 +250,7 @@ nav: parcours
             </div>
 
             <!-- Certifications -->
-            <div id="certifications" class="parcours-block">
+            <div id="certifications" class="parcours-block" role="tabpanel" aria-labelledby="tab-certifications" hidden>
                 <h3 id="parcours-formation-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-brand-300">
                         <i class="fas fa-certificate"></i> Certifications
                     </h3>
