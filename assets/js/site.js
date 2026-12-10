@@ -194,6 +194,7 @@
             if (content && content.classList.contains('details-content')) {
                 trigger.classList.toggle('open');
                 content.classList.toggle('open');
+                trigger.setAttribute('aria-expanded', trigger.classList.contains('open') ? 'true' : 'false');
             }
         });
     });
