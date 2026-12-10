@@ -130,3 +130,27 @@ html body > footer { border-top-color: var(--c-trait); }
 @media (max-width: 640px) {
     html body #accueil-job-title { border-radius: 14px; line-height: 1.45; }
 }
+
+/* ---------- Effets de lecture et de défilement ---------- */
+.reading-progress {
+    position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60;
+    transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--c-violet), var(--c-bleu), var(--c-cyan));
+    pointer-events: none;
+}
+html body > nav { transition: background-color .3s ease, box-shadow .3s ease, top .3s ease; }
+html body > nav.is-scrolled {
+    background: rgba(11, 11, 46, 0.88);
+    box-shadow: 0 12px 30px -18px rgba(0, 0, 0, 0.8);
+}
+/* Les sections ne s'animent plus en bloc : ce sont leurs éléments */
+html.js-reveal body .fade-in { opacity: 1; transform: none; }
+html.js-reveal body .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity .7s cubic-bezier(.2, .7, .2, 1), transform .7s cubic-bezier(.2, .7, .2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+}
+html.js-reveal body .reveal.is-in { opacity: 1; transform: none; }
+/* Le cycle tourne via un attribut SVG : transition douce */
+#accueil svg g { transition: transform .2s linear; }
