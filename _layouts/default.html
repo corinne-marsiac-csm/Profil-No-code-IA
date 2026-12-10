@@ -7,7 +7,7 @@
 
     <!-- Balises META pour le SEO -->
     <meta id="meta-description" name="description" content="{{ page.description | escape }}" />
-    <meta name="keywords" content="reconversion numérique, Product Builder no code, formatrice outils numériques, adoption des outils, conceptrice e-learning, IA générative, Salesforce, SaaS B2B, stage, stage no code, SJT, adoption de l'IA, recette UAT, conduite du changement, Customer Success" />
+    <meta name="keywords" content="reconversion numérique, Product Builder No Code, formatrice outils numériques, adoption des outils, conceptrice e-learning, IA générative, Salesforce, SaaS B2B, stage, stage no code, SJT, adoption de l'IA, recette UAT, conduite du changement, Customer Success" />
     <meta name="author" content="Corinne Marsiac" />
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
 
@@ -61,7 +61,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
     <link rel="stylesheet" href="{{ '/assets/css/modern.css' | relative_url }}" />
 </head>
-<body data-page="{{ page.nav }}" class="bg-ink-900 text-ink-200 transition-colors duration-500">
+<body data-page="{{ page.nav }}" data-title-en="{{ page.title_en | escape }}" data-desc-en="{{ page.description_en | escape }}" class="bg-ink-900 text-ink-200 transition-colors duration-500">
 
     <!-- Barre de Navigation -->
     <nav class="bg-ink-900/70 backdrop-blur-md sticky top-0 z-50 border-b border-ink-700">
@@ -82,7 +82,7 @@
                     <button id="translate-button-mobile" aria-label="Changer de langue" class="w-8 h-8 rounded-full bg-gradient-to-r from-brand-600 to-azure-500 flex items-center justify-center hover:scale-105 transition hover:shadow-lg">
                         <img id="translate-flag-mobile" src="https://flagcdn.com/w20/gb.png" alt="English Flag" class="w-5 h-auto rounded-sm">
                     </button>
-                    <button id="mobile-menu-button" class="focus:outline-none text-ink-200" aria-label="Ouvrir le menu" aria-controls="mobile-menu" aria-expanded="false">
+                    <button id="mobile-menu-button" class="focus:outline-none text-ink-200" aria-label="Ouvrir le menu" data-aria-en="Open menu" aria-controls="mobile-menu" aria-expanded="false">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
@@ -104,19 +104,18 @@
     <footer class="text-center py-8 text-ink-500 text-sm border-t border-ink-800">
         <div class="flex justify-center items-center gap-4">
             <p id="footer-text" class="text-accent-400">© 2026 Corinne MARSIAC. Tous droits réservés. Made with 🩷</p>
-            <a href="#" class="text-ink-400 hover:text-accent-400 transition duration-300 text-xl"><i class="fab fa-github"></i></a>
         </div>
     </footer>
     
     <!-- Scroll to Top Button -->
-    <a href="#" aria-label="Remonter en haut de la page" class="fixed bottom-6 right-6 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-brand-500 to-azure-500 shadow-lg hover:scale-110 transition opacity-0 pointer-events-none md:opacity-75 md:pointer-events-auto">
+    <a href="#" aria-label="Remonter en haut de la page" data-aria-en="Back to top" class="fixed bottom-6 right-6 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-brand-500 to-azure-500 shadow-lg hover:scale-110 transition opacity-0 pointer-events-none md:opacity-75 md:pointer-events-auto">
         <i class="fas fa-arrow-up text-white"></i>
     </a>
 
     <!-- Modal pour la Réussite Clé -->
     <div id="success-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
         <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto p-8 relative">
-            <button id="close-success-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+            <button id="close-success-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre" data-aria-en="Close window">
                 <i class="fas fa-times text-2xl"></i>
             </button>
             <h3 id="modal-reussite-title" class="text-2xl font-bold mb-4 text-gradient">Un déploiement SaaS de bout en bout : 90% des projets livrés dans les délais</h3>
@@ -160,7 +159,7 @@
     <!-- Modal pour les Chiffres Clés -->
     <div id="impact-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
         <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-lg p-8 relative">
-            <button id="close-impact-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+            <button id="close-impact-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre" data-aria-en="Close window">
                 <i class="fas fa-times text-2xl"></i>
             </button>
             <h3 id="impact-modal-title" class="text-2xl font-bold mb-4 text-gradient"></h3>
@@ -171,7 +170,7 @@
     <!-- Modal pour les Soft Skills -->
     <div id="soft-skill-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
         <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-lg p-8 relative">
-            <button id="close-soft-skill-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+            <button id="close-soft-skill-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre" data-aria-en="Close window">
                 <i class="fas fa-times text-2xl"></i>
             </button>
             <h3 id="soft-skill-modal-title" class="text-2xl font-bold mb-4 text-gradient"></h3>
@@ -182,7 +181,7 @@
     <!-- Modal pour le Cycle de Succès Client -->
     <div id="cycle-modal" role="dialog" aria-modal="true" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex justify-center items-center p-4 hidden">
         <div class="bg-ink-800 border border-ink-700 rounded-2xl shadow-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto p-8 relative">
-            <button id="close-cycle-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre">
+            <button id="close-cycle-modal-button" class="absolute top-4 right-4 text-ink-400 hover:text-white" aria-label="Fermer la fenêtre" data-aria-en="Close window">
                 <i class="fas fa-times text-2xl"></i>
             </button>
             <h3 id="cycle-modal-title" class="text-2xl font-bold mb-6 text-gradient text-center">Cycle d'un projet numérique : du besoin à l'adoption</h3>
@@ -197,7 +196,7 @@
                 </div>
                 <div>
                     <h4 id="cycle-step3-title" class="font-semibold text-lg text-accent-400">3. Construire & paramétrer</h4>
-                    <p id="cycle-step3-desc" class="text-ink-400 ml-4">Paramétrer la solution selon les règles métier (SaaS, CRM Salesforce) et, demain, construire avec des outils no-code et d'automatisation que je découvre actuellement. Préparer en parallèle les supports de formation et la documentation (guides, tutoriels).</p>
+                    <p id="cycle-step3-desc" class="text-ink-400 ml-4">Paramétrer la solution selon les règles métier (SaaS, CRM Salesforce) ou la construire avec des outils no-code et d'automatisation. Préparer en parallèle les supports de formation et la documentation (guides, tutoriels).</p>
                 </div>
                 <div>
                     <h4 id="cycle-step4-title" class="font-semibold text-lg text-accent-400">4. Tester & recetter</h4>

@@ -76,13 +76,13 @@
         nps: { title: "NPS de la BU : +35", content: "Contribution à l'amélioration du NPS via la reconquête d'un client détracteur en escalation." },
         projects: { title: "Projets livrés à temps : 90%", content: "Respect des délais de go-live via un Réordonnancement des tâches et l'adaptation du planning pour sécuriser les jalons critiques." },
         csat: { title: "CSAT France : 70%", content: "Retour suite aux enquêtes de satisfaction déployées à chaque étape du processus de déploiement." },
-        finance: { title: "Crédits URSSAF récupérés : +100k€", content: "Mission out-of-scope réalisée pour impacter une cliente détractrice. Récupération de plusieurs crédits URSSAF sur différentes entités du groupe." }
+        finance: { title: "Crédits URSSAF récupérés : +100k€", content: "Mission hors périmètre menée pour reconquérir une cliente détractrice : récupération de plusieurs crédits URSSAF sur différentes entités du groupe." }
       },
       en: {
         nps: { title: "BU NPS: +35", content: "Contributed to improving the NPS by winning back a detractor client in escalation." },
         projects: { title: "Projects delivered on time: 90%", content: "Met go-live deadlines by rescheduling tasks and adapting the schedule to secure critical milestones." },
         csat: { title: "CSAT France: 70%", content: "Feedback from satisfaction surveys deployed at each stage of the deployment process." },
-        finance: { title: "URSSAF credits recovered: +€100k", content: "Out-of-scope mission carried out to impact a detractor client. Recovery of several URSSAF credits for different entities of the group." }
+        finance: { title: "URSSAF credits recovered: +€100k", content: "Out-of-scope mission to win back a detractor client: recovered several URSSAF credits across group entities." }
       }
     };
 
@@ -220,7 +220,7 @@
             "accueil-contact-btn": "Discuss an internship opportunity",
             "quisuisje-title": "My profile",
             "quisuisje-p1": "A B2B SaaS professional with over 10 years of experience, I enjoy working at the crossroads of customer relations, product and technology. This bridging role is where my skills come through best: understanding needs, translating them into functional solutions and supporting users, from configuration all the way to adoption.",
-            "quisuisje-p2": "I am now completing my background with No-Code Product Builder training, to design AI-powered digital solutions that are useful and suited to real-world use.",
+            "quisuisje-p2": "I am now completing my background with No Code Product Builder training, to design AI-powered digital solutions that are useful and suited to real-world use.",
             "quisuisje-conviction": "My conviction: technology only creates value when it meets a real need and its users make it their own.",
             "quisuisje-p3": "<strong class=\"text-ink-100\">My common thread: understanding the need, helping design the solution and supporting its adoption.</strong>",
             "expertise-care-title": "<span class=\"text-gradient\">My foundation: digital project &amp; functional skills</span>",
@@ -229,20 +229,20 @@
             "expertise-care-2-title": "Configuration, testing & go-live",
             "expertise-care-2-desc": "SaaS configuration, functional, regression and UAT testing with expected/actual test cases, defect tracking in Jira and post-deployment follow-up.",
             "expertise-care-3-title": "Steering & coordination",
-            "expertise-care-3-desc": "Leading steering committees, managing risks and coordinating stakeholders: 90% of projects delivered on time.",
+            "expertise-care-3-desc": "Leading steering committees, managing risks and coordinating stakeholders.",
             "expertise-title": "Adoption, customer relations & digital",
             "expertise-1-title": "Onboarding & Adoption",
             "expertise-1-text": "Onboarding, training and support for users, documentation and knowledge bases to speed up adoption and build autonomy.",
             "expertise-2-title": "Expert support & continuous improvement",
             "expertise-2-text": "Handling complex requests, escalating to technical teams, tracking SLAs and analyzing recurring pain points to improve service quality and the product.",
             "expertise-3-title": "AI, no-code & automation",
-            "expertise-3-text": "Self-taught since June 2026: generative AI and prompting, discovering no-code tools and automation, ongoing tech watch.",
+            "expertise-3-text": "No Code Product Builder training at SJT (Dec 2026 – May 2027) and hands-on practice on a real project (BloomBird, built on Lovable): generative AI and prompting, no-code tools, automation.",
             "impact-title-1": "Quantified",
             "impact-title-2": "Impact",
             "impact-nps-label": "BU NPS",
             "impact-projects-label": "Projects delivered on time",
             "impact-csat-label": "CSAT France",
-            "impact-finance-label": "Client financial impact",
+            "impact-finance-label": "URSSAF credits recovered",
             "parcours-title-1": "My Career Path",
             "parcours-exp-title": "<i class=\"fas fa-briefcase\"></i> Experiences",
             "parcours-formation-title": "<i class=\"fas fa-certificate\"></i> Certifications",
@@ -371,7 +371,7 @@
             "cycle-step2-title": "2. Design, scope & prototype",
             "cycle-step2-desc": "Formalize the need in functional descriptions, prioritize, plan and align stakeholders (business, product, technical teams). Validate a mockup or prototype with users before building, and plan training and communication from the start.",
             "cycle-step3-title": "3. Build & configure",
-            "cycle-step3-desc": "Configure the solution according to business rules (SaaS, Salesforce CRM) and, next, build with no-code and automation tools that I am currently discovering. Prepare training materials and documentation (guides, tutorials) in parallel.",
+            "cycle-step3-desc": "Configure the solution according to business rules (SaaS, Salesforce CRM) or build it with no-code and automation tools. Prepare training materials and documentation (guides, tutorials) in parallel.",
             "cycle-step4-title": "4. Test & validate",
             "cycle-step4-desc": "Prepare test cases (expected / actual), run functional, regression and user acceptance (UAT) tests, qualify and track defects in Jira.",
             "cycle-step5-desc": "Train users before launch, plan the go-live, prepare the switchover and handle the first issues to secure the launch.",
@@ -383,7 +383,7 @@
             "cycle-step7-title": "7. Measure & improve",
             "cycle-step7-desc": "Track indicators (SLA, CSAT, NPS, usage), analyze feedback, fix and evolve the solution in a continuous improvement mindset.",
             "kw-1": "Digital culture",
-            "kw-2": "No-code Product Builder",
+            "kw-2": "No Code Product Builder",
             "kw-3": "Digital transformation",
             "kw-4": "Generative AI",
             "kw-6": "B2B SaaS",
@@ -394,7 +394,7 @@
             "exp-new1-org": "Self-directed learning and workshops",
             "exp-new1-li1": "<strong>Generative AI and prompting</strong>: Google AI courses (Coursera)",
             "exp-new1-li2": "Workshops and learning paths: <strong>Social Builder, Edflex, IBM SkillsBuild, Kokoroe</strong>",
-            "exp-new1-li3": "Discovering <strong>no-code tools</strong> (Lovable) and automation",
+            "exp-new1-li3": "Getting hands-on with <strong>no-code tools</strong> (Lovable) and automation",
             "exp-new1-li4": "Ongoing AI and no-code tech watch",
             "exp-new2-date": "01/2024 - 07/2026",
             "exp-new2-title": "Entrepreneurial project: eco-responsible accessories brand for women",
@@ -436,7 +436,7 @@
             "form-m2i-text": "Salesforce functional consultant training: needs analysis and platform configuration, leading to the Platform Administrator and Agentforce Specialist certifications.",
             "tools-g1": "CRM & customer support",
             "tools-g2": "Project management & collaboration",
-            "tools-g3": "AI & no-code (discovery, self-taught)",
+            "tools-g3": "AI & no-code (in training)",
             "tools-g4": "Design & analysis",
             "home-discover-title": "Explore",
                 "home-card-qui-title": "<i class=\"fas fa-user mr-2\"></i>My profile",
@@ -474,11 +474,11 @@
             "nav-competences-mobile": "Compétences",
             "nav-contact-mobile": "Contact",
             "accueil-headline": "Comprendre un <span class=\"text-accent-400\">besoin</span>, concevoir une <span class=\"text-accent-400\">solution numérique</span>, accompagner son <span class=\"text-accent-400\">adoption</span>.",
-            "accueil-subheadline": "<p>Forte de plus de 10 ans d’expérience en SaaS B2B, à l’interface entre clients, produit et équipes techniques, je me forme aujourd’hui au métier de <strong class=\"text-ink-200\">Product Builder No Code chez SJT</strong>.</p><p>Je recherche un <strong class=\"text-ink-200\">stage de 140 heures</strong> pour contribuer à la conception d’applications no code, à l’automatisation de processus ou à l’accompagnement des utilisateurs dans l’appropriation des outils numériques et de l’IA, avec une attention portée à l’accessibilité et à l’écoconception.</p><p>Mon objectif : évoluer vers les métiers de <strong class=\"text-ink-200\">Product Builder no-code</strong> ou de <strong class=\"text-ink-200\">Chargée d’adoption et des usages de l’IA</strong>.</p>",
+            "accueil-subheadline": "<p>Forte de plus de 10 ans d’expérience en SaaS B2B, à l’interface entre clients, produit et équipes techniques, je me forme aujourd’hui au métier de <strong class=\"text-ink-200\">Product Builder No Code chez SJT</strong>.</p><p>Je recherche un <strong class=\"text-ink-200\">stage de 140 heures</strong> pour contribuer à la conception d’applications no code, à l’automatisation de processus ou à l’accompagnement des utilisateurs dans l’appropriation des outils numériques et de l’IA, avec une attention portée à l’accessibilité et à l’écoconception.</p><p>Mon objectif : évoluer vers les métiers de <strong class=\"text-ink-200\">Product Builder No Code</strong> ou de <strong class=\"text-ink-200\">Chargée d’adoption et des usages de l’IA</strong>.</p>",
             "accueil-contact-btn": "Échanger sur une opportunité de stage",
             "quisuisje-title": "Mon profil",
             "quisuisje-p1": "Professionnelle du SaaS B2B avec plus de 10 ans d’expérience, j’aime évoluer à l’interface de la relation client, du produit et de la technologie. C’est dans ce rôle de passerelle que je mobilise le mieux mes compétences : comprendre les besoins, les traduire en solutions fonctionnelles et accompagner les utilisateurs, du paramétrage jusqu’à l’adoption.",
-            "quisuisje-p2": "Je complète aujourd’hui mon parcours par une formation de Product Builder no-code afin de concevoir des solutions numériques intégrant l’IA, utiles et adaptées aux usages.",
+            "quisuisje-p2": "Je complète aujourd’hui mon parcours par une formation de Product Builder No Code afin de concevoir des solutions numériques intégrant l’IA, utiles et adaptées aux usages.",
             "quisuisje-conviction": "Ma conviction : une technologie ne crée de valeur que lorsqu'elle répond à un besoin réel et que ses utilisateurs se l'approprient.",
             "quisuisje-p3": "<strong class=\"text-ink-100\">Mon fil rouge : comprendre le besoin, contribuer à concevoir la solution et accompagner son adoption.</strong>",
             "expertise-care-title": "<span class=\"text-gradient\">Mon socle : projet digital &amp; fonctionnel</span>",
@@ -487,20 +487,20 @@
             "expertise-care-2-title": "Paramétrage, recette & mise en production",
             "expertise-care-2-desc": "Paramétrage SaaS, tests fonctionnels, non-régression et UAT avec jeux d'essai attendu/obtenu, suivi des anomalies dans Jira et suivi post-déploiement.",
             "expertise-care-3-title": "Pilotage & coordination",
-            "expertise-care-3-desc": "Animation des COPIL, gestion des risques et coordination des parties prenantes : 90% des projets livrés dans les délais.",
+            "expertise-care-3-desc": "Animation des COPIL, gestion des risques et coordination des parties prenantes.",
             "expertise-title": "Adoption, relation client & numérique",
             "expertise-1-title": "Onboarding & Adoption",
             "expertise-1-text": "Onboarding, formation et accompagnement des utilisateurs, documentation et bases de connaissances pour accélérer l'adoption et la montée en autonomie.",
             "expertise-2-title": "Support expert & amélioration continue",
             "expertise-2-text": "Traitement de demandes complexes, escalades aux équipes techniques, suivi des SLA et analyse des irritants récurrents pour améliorer la qualité de service et le produit.",
             "expertise-3-title": "IA, no-code & automatisation",
-            "expertise-3-text": "En autoformation depuis juin 2026 : IA générative et prompting, découverte des outils no-code et de l'automatisation, veille technologique.",
+            "expertise-3-text": "Formation Product Builder No Code chez SJT (déc. 2026 – mai 2027) et pratique sur projet réel (BloomBird, sur Lovable) : IA générative et prompting, outils no-code, automatisation.",
             "impact-title-1": "Impact",
             "impact-title-2": "chiffré",
             "impact-nps-label": "NPS de la BU",
             "impact-projects-label": "Projets livrés à temps",
             "impact-csat-label": "CSAT France",
-            "impact-finance-label": "Impact financier client",
+            "impact-finance-label": "Crédits URSSAF récupérés",
             "parcours-title-1": "Mon Parcours",
             "parcours-exp-title": "<i class=\"fas fa-briefcase\"></i> Expériences",
             "parcours-formation-title": "<i class=\"fas fa-certificate\"></i> Certifications",
@@ -629,7 +629,7 @@
             "cycle-step2-title": "2. Concevoir, cadrer & prototyper",
             "cycle-step2-desc": "Formaliser le besoin dans des descriptions fonctionnelles, prioriser, planifier et aligner les parties prenantes (métiers, produit, équipes techniques). Valider une maquette ou un prototype avec les utilisateurs avant de construire, et prévoir dès maintenant la formation et la communication.",
             "cycle-step3-title": "3. Construire & paramétrer",
-            "cycle-step3-desc": "Paramétrer la solution selon les règles métier (SaaS, CRM Salesforce) et, demain, construire avec des outils no-code et d'automatisation que je découvre actuellement. Préparer en parallèle les supports de formation et la documentation (guides, tutoriels).",
+            "cycle-step3-desc": "Paramétrer la solution selon les règles métier (SaaS, CRM Salesforce) ou la construire avec des outils no-code et d'automatisation. Préparer en parallèle les supports de formation et la documentation (guides, tutoriels).",
             "cycle-step4-title": "4. Tester & recetter",
             "cycle-step4-desc": "Préparer des jeux d'essai (attendu / obtenu), réaliser les tests fonctionnels, de non-régression et la recette utilisateur (UAT), qualifier et suivre les anomalies dans Jira.",
             "cycle-step5-desc": "Former les utilisateurs avant le démarrage, planifier la mise en production, préparer le basculement et traiter les premières anomalies pour sécuriser le lancement.",
@@ -641,7 +641,7 @@
             "cycle-step7-title": "7. Mesurer & améliorer",
             "cycle-step7-desc": "Suivre les indicateurs (SLA, CSAT, NPS, usage), analyser les retours, corriger et faire évoluer la solution dans une logique d'amélioration continue.",
             "kw-1": "Culture numérique",
-            "kw-2": "Product Builder no code",
+            "kw-2": "Product Builder No Code",
             "kw-3": "Transformation digitale",
             "kw-4": "IA générative",
             "kw-6": "SaaS B2B",
@@ -652,7 +652,7 @@
             "exp-new1-org": "Autoformation et ateliers",
             "exp-new1-li1": "<strong>IA générative et prompting</strong> : parcours Google AI (Coursera)",
             "exp-new1-li2": "Ateliers et parcours : <strong>Social Builder, Edflex, IBM SkillsBuild, Kokoroe</strong>",
-            "exp-new1-li3": "Découverte des <strong>outils no-code</strong> (Lovable) et de l'automatisation",
+            "exp-new1-li3": "Prise en main des <strong>outils no-code</strong> (Lovable) et de l'automatisation",
             "exp-new1-li4": "Veille technologique IA et no-code",
             "exp-new2-date": "01/2024 - 07/2026",
             "exp-new2-title": "Projet entrepreneurial : marque d'accessoires éco-responsables pour femmes",
@@ -694,7 +694,7 @@
             "form-m2i-text": "Formation de consultant fonctionnel Salesforce : analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.",
             "tools-g1": "CRM & support client",
             "tools-g2": "Gestion de projet & collaboration",
-            "tools-g3": "IA & no-code (découverte, en autoformation)",
+            "tools-g3": "IA & no-code (en formation)",
             "tools-g4": "Création & analyse",
             "home-discover-title": "Explorer",
                 "home-card-qui-title": "<i class=\"fas fa-user mr-2\"></i>Mon profil",
@@ -725,12 +725,30 @@
         document.documentElement.lang = newLang;
         try { localStorage.setItem('lang', newLang); } catch (e) {}
 
-        // Mettre à jour les balises meta de description
+        // Titre et description propres à la page (front matter title_en / description_en)
+        const pageData = document.body.dataset;
+        if (!pageData.titleFr) {
+            pageData.titleFr = document.title;
+            const md = document.getElementById('meta-description');
+            pageData.descFr = md ? md.getAttribute('content') : '';
+        }
+        if (pageData.titleEn) document.title = newLang === 'en' ? pageData.titleEn : pageData.titleFr;
+        const pageDesc = newLang === 'en' ? (pageData.descEn || translations.en['meta-description']) : pageData.descFr;
         const metaDescriptions = {
-            'meta-description': translations[newLang]['meta-description'],
-            'og-description': translations[newLang]['og-description'],
-            'twitter-description': translations[newLang]['twitter-description']
+            'meta-description': pageDesc,
+            'og-description': pageDesc,
+            'twitter-description': pageDesc
         };
+
+        // Libellés lus par les lecteurs d'écran et liens qui dépendent de la langue
+        document.querySelectorAll('[data-aria-en]').forEach(function (el) {
+            if (!el.dataset.ariaFr) el.dataset.ariaFr = el.getAttribute('aria-label') || '';
+            el.setAttribute('aria-label', newLang === 'en' ? el.dataset.ariaEn : el.dataset.ariaFr);
+        });
+        document.querySelectorAll('[data-href-en]').forEach(function (el) {
+            if (!el.dataset.hrefFr) el.dataset.hrefFr = el.getAttribute('href');
+            el.setAttribute('href', newLang === 'en' ? el.dataset.hrefEn : el.dataset.hrefFr);
+        });
 
         for (const id in metaDescriptions) {
             const element = document.getElementById(id);
