@@ -78,22 +78,34 @@ nav: accueil
         <section id="decouvrir" class="py-16 fade-in">
             <h2 id="home-discover-title" class="text-3xl font-bold text-center mb-10">Explorer</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <a href="{{ '/qui-suis-je/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-qui-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-user mr-2"></i>Mon profil</h3>
-                    <p id="home-card-qui-text" class="text-ink-300">Mon profil, mon socle projet et mes résultats chiffrés.</p>
-                </a>
-                <a href="{{ '/parcours/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-parcours-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-route mr-2"></i>Parcours</h3>
-                    <p id="home-card-parcours-text" class="text-ink-300">Expériences, certifications et formations.</p>
-                </a>
-                <a href="{{ '/projet/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-projet-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-rocket mr-2"></i>Projet</h3>
-                    <p id="home-card-projet-text" class="text-ink-300">BloomBird, démarré avec Claude et finalisé sur Lovable (SheBuilds).</p>
-                </a>
-                <a href="{{ '/competences/' | relative_url }}" class="block bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 hover:-translate-y-1 transition duration-300 shadow-lg">
-                    <h3 id="home-card-competences-title" class="text-xl font-bold text-accent-400 mb-2"><i class="fas fa-screwdriver-wrench mr-2"></i>Compétences</h3>
-                    <p id="home-card-competences-text" class="text-ink-300">Langues, savoir-être et outils : CRM, gestion de projet, IA et no-code.</p>
-                </a>
+                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
+                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-qui-title" href="{{ '/qui-suis-je/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-user mr-2"></i>Profil</a></h3>
+                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
+                    <div class="details-content">
+                        <p id="home-card-qui-text" class="text-white pt-3">Mon profil, mon socle projet et mes résultats chiffrés.</p>
+                    </div>
+                </div>
+                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
+                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-parcours-title" href="{{ '/parcours/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-route mr-2"></i>Parcours</a></h3>
+                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
+                    <div class="details-content">
+                        <p id="home-card-parcours-text" class="text-white pt-3">Expériences, certifications et formations.</p>
+                    </div>
+                </div>
+                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
+                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-projet-title" href="{{ '/projet/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-rocket mr-2"></i>Projet</a></h3>
+                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
+                    <div class="details-content">
+                        <p id="home-card-projet-text" class="text-white pt-3">BloomBird, démarré avec Claude et finalisé sur Lovable (SheBuilds).</p>
+                    </div>
+                </div>
+                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
+                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-competences-title" href="{{ '/competences/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-screwdriver-wrench mr-2"></i>Compétences</a></h3>
+                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
+                    <div class="details-content">
+                        <p id="home-card-competences-text" class="text-white pt-3">Langues, savoir-être et outils : CRM, gestion de projet, IA et no-code.</p>
+                    </div>
+                </div>
             </div>
         </section>
 

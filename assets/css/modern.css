@@ -108,7 +108,8 @@ html body .parcours-card:hover { transform: none; box-shadow: none; }
 @media (min-width: 640px) {
     html body #decouvrir .grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 }
-html body #decouvrir a { padding: 1.75rem; }
+html body #decouvrir .explore-card { padding: 1.75rem; align-self: start; }
+html body #decouvrir .explore-toggle { top: 1.5rem; right: 1.25rem; }
 html body #decouvrir h3 { font-size: 1.35rem; }
 
 /* Tuiles d'outils : plus discrètes */
