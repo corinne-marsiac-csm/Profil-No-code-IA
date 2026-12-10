@@ -52,8 +52,8 @@ html body > nav .md\:flex a.btn-primary { margin-left: 0.5rem !important; }
 /* ---------- Accueil : le titre comme élément marquant ---------- */
 html body #accueil h1 {
     animation: none !important;
-    font-size: clamp(2.6rem, 5.6vw, 4.9rem);
-    line-height: 1.02;
+    font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+    line-height: 1.08;
     font-weight: 800;
     margin-top: 1.25rem;
 }
