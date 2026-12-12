@@ -33,4 +33,4 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 
 ## English summary
 
-Corinne Marsiac is a B2B SaaS professional with 10+ years of experience (ADP France, Nibelis) now training as a No-Code Product Builder at SJT. She is looking for a 140-hour internship (with a formal internship agreement) from March 18 to April 15, 2027, in no-code application design, process automation or AI and digital tool adoption. English version of each page: add `?lang=en` to its address.
+Corinne Marsiac is a B2B SaaS professional with 10+ years of experience now training as a No-Code Product Builder at SJT. She is looking for a 140-hour internship (with a formal internship agreement) from March 18 to April 15, 2027, in no-code application design, process automation or AI and digital tool adoption. English version of each page: add `?lang=en` to its address.
