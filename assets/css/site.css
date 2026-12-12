@@ -98,3 +98,9 @@ body { overflow-x: hidden; width: 100%; background-color: #fff; font-family: 'Pl
 .acc-chevron.is-open { transform: rotate(180deg); color: #fff; border-color: transparent; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); }
 .acc-ctl { padding: .5rem 1rem; border-radius: 9999px; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: .15em; color: #64748b; border: 1px solid #e2e8f0; background: #fff; transition: all .2s; }
 .acc-ctl:hover { color: #2563eb; border-color: #2563eb; }
+
+/* FAQ de l'accueil (balises details/summary, sans JavaScript) */
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:focus-visible { outline: 3px solid rgba(99,102,241,.45); outline-offset: 2px; border-radius: 2rem; }
+.faq-item[open] .acc-chevron { transform: rotate(180deg); color: #fff; border-color: transparent; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); }
+.faq-item:hover { border-color: rgba(37,99,235,.35); }

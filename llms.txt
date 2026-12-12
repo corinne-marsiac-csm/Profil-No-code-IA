@@ -1,0 +1,36 @@
+# Corinne Marsiac – Product Builder No-Code & adoption de l'IA
+
+> Portfolio de Corinne Marsiac, professionnelle du SaaS B2B (plus de 10 ans à l'interface entre clients, produit et équipes techniques), en formation Product Builder No-Code chez SJT. Elle recherche un stage conventionné de 140 heures, du 18 mars au 15 avril 2027, en conception d'applications no-code, automatisation de processus ou accompagnement à l'adoption des outils numériques et de l'IA.
+
+Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'une page pour la version anglaise).
+
+## Faits clés
+
+- Recherche : stage conventionné de 140 heures, du 18 mars au 15 avril 2027 (France).
+- Objectif : métiers de Product Builder No-Code ou de Chargée d'adoption et des usages de l'IA.
+- Formation en cours : Product Builder No-Code, SJT (Colombes), décembre 2026 – mai 2027, certification de niveau 6.
+- Formation complémentaire : AI & NoCode Success Program, Alegria.academy (depuis décembre 2026) : cas d'usage IA, prompt engineering, agents IA et MCP, automatisation et API, CRM, UX/UI, accessibilité, RGPD.
+- Expérience : Payroll Implementation Project Manager puis Local Payroll Account Manager chez ADP France (2014–2023), gestionnaire paie chez Nibelis (SaaS RH).
+- Résultats : 90 % des projets de déploiement SaaS livrés dans les délais, CSAT de 70 % (France), NPS de 35 pour sa business unit, 100 k€ de crédits URSSAF récupérés.
+- Certifications : Salesforce Platform Administrator, Salesforce Agentforce Specialist, Google AI Essentials, Customer Success Manager Bootcamp (Kare School), Certified Customer Success Manager Level 1 (SuccessHacker), Digital Customer Success 2.0 (Generation France), Intercom Fundamentals (Agents et Managers), Gestion de projet (UNOW).
+- Outils : Salesforce, HubSpot, Zendesk, Intercom, Jira, Confluence, Notion, Slack, Miro, ChatGPT, Claude, Gemini, Copilot, Perplexity, Mistral Vibe, Lovable, Make, Airtable, Power BI, Canva, Midjourney, DALL·E.
+- Langues : français (langue maternelle), anglais (professionnel, B2).
+- Projet : BloomBird, application d'exploration des métiers du numérique pour les personnes en reconversion, démarrée avec Claude et finalisée sur Lovable (SheBuilds by Lovable, novembre 2026) : https://bloombird.lovable.app/
+
+## Pages
+
+- [Accueil](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/) : présentation, stage recherché, cycle d'un projet numérique en 7 étapes, questions fréquentes.
+- [Profil](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/qui-suis-je/) : parcours, convictions, socle projet digital et adoption, impact chiffré.
+- [Parcours](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/) : formations, expériences, certifications, apprentissages complémentaires, cas détaillé ADP.
+- [Projet BloomBird](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/) : description et lien vers l'application.
+- [Compétences et outils](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/competences/) : langues, savoir-être, stack d'outils.
+- [Contact](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/contact/) : e-mail, LinkedIn, AssessFirst, CV.
+
+## Liens
+
+- LinkedIn : https://www.linkedin.com/in/corinne-care/
+- CV (PDF, en français) : https://corinne-marsiac-csm.github.io/Profil-No-code-IA/assets/cv/CV_Corinne_MARSIAC_PRODUCT_BUILDER_NOCODE_IA.pdf
+
+## English summary
+
+Corinne Marsiac is a B2B SaaS professional with 10+ years of experience (ADP France, Nibelis) now training as a No-Code Product Builder at SJT. She is looking for a 140-hour internship (with a formal internship agreement) from March 18 to April 15, 2027, in no-code application design, process automation or AI and digital tool adoption. English version of each page: add `?lang=en` to its address.
