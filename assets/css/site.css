@@ -109,3 +109,28 @@ body { overflow-x: hidden; width: 100%; background-color: #fff; font-family: 'Pl
 .signature { letter-spacing: .02em; }
 .signature-care { font-variant: small-caps; font-weight: 800; letter-spacing: .06em; background: linear-gradient(to right, #6366f1, #a855f7); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 .signature-care--plain { font-variant: normal; letter-spacing: 0; font-weight: 700; }
+
+/* Signature « Corinne Marsiac · Intelligence Artificielle & Care » */
+.sig { display: inline-flex; align-items: center; gap: .55rem; text-decoration: none; min-width: 0; }
+.sig-bird { object-fit: contain; flex-shrink: 0; filter: drop-shadow(0 6px 10px rgba(37,99,235,.18)); }
+.sig-text { display: inline-flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.sig-name { font-weight: 900; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+.sig-tag { font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; white-space: nowrap; margin-top: .15em; }
+.sig-grad { background: linear-gradient(to right, #2563eb, #6d28d9 55%, #a855f7); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.sig-name .sig-grad { background: linear-gradient(to right, #4f46e5, #a855f7); -webkit-background-clip: text; background-clip: text; }
+.sig-swoosh { display: block; width: 92%; height: .5em; margin: .1em auto 0; overflow: visible; }
+/* tailles : en-tête */
+.sig--nav { gap: .4rem; }
+.sig--nav .sig-bird { width: 2.1rem; height: 2.1rem; }
+.sig--nav .sig-name { font-size: 1rem; }
+.sig--nav .sig-tag { font-size: .6rem; }
+@media (min-width: 640px) {
+  .sig--nav { gap: .55rem; }
+  .sig--nav .sig-bird { width: 3.6rem; height: 3.6rem; }
+  .sig--nav .sig-name { font-size: 1.75rem; }
+  .sig--nav .sig-tag { font-size: 1.02rem; }
+}
+/* tailles : pied de page */
+.sig--footer .sig-bird { width: 4rem; height: 4rem; }
+.sig--footer .sig-name { font-size: 1.9rem; }
+.sig--footer .sig-tag { font-size: 1.1rem; }

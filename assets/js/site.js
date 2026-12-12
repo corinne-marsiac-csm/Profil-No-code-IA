@@ -30,15 +30,23 @@
         { id: 'projet', href: 'projet/index.html', fr: 'Projet', en: 'Project' },
         { id: 'competences', href: 'competences/index.html', fr: 'Compétences', en: 'Skills' }
     ];
-    const careTag = (cls) => `<span class="signature-care ${cls}" translate="no">Care</span>`;
-    const brand = (size) => `
-        <a href="${root}index.html" class="flex items-center gap-2 ${size} font-[900] tracking-tight min-w-0" aria-label="Corinne Marsiac - Accueil" data-en-aria="Corinne Marsiac - Home">
-            <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="w-8 h-8 sm:w-10 sm:h-10 object-contain shrink-0">
-            <span class="flex flex-col leading-tight min-w-0">
-                <span class="whitespace-nowrap"><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
-                <span class="signature whitespace-nowrap text-[10px] sm:text-xs font-semibold text-neutral-500 tracking-normal"${en('Artificial Intelligence &amp; ' + careTag('signature-care--plain'))}>Intelligence Artificielle &amp; ${careTag('signature-care--plain')}</span>
+    // Signature : colibri + « Corinne Mars|iac » + « Intelligence Artificielle & Care » en dégradé + courbe
+    const signature = (variant) => {
+        const id = 'sg' + Math.random().toString(36).slice(2, 8);
+        return `
+        <a href="${root}index.html" class="sig sig--${variant}" aria-label="Corinne Marsiac - Intelligence Artificielle & Care - Accueil" data-en-aria="Corinne Marsiac - Artificial Intelligence & Care - Home">
+            <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="sig-bird">
+            <span class="sig-text">
+                <span class="sig-name"><span class="text-neutral-900">Corinne Mars</span><span class="sig-grad">iac</span></span>
+                <span class="sig-tag sig-grad"${en('Artificial Intelligence &amp; <span translate="no">Care</span>')}>Intelligence Artificielle &amp; <span translate="no">Care</span></span>
+                <svg class="sig-swoosh" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true">
+                    <defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#6d28d9"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+                    <path d="M2 8.5 Q100 -1.5 198 8.5 Q100 3.5 2 8.5Z" fill="url(#${id})"/>
+                </svg>
             </span>
         </a>`;
+    };
+    const brand = () => signature('nav');
     const langToggle = (extra = '') => `
         <button type="button" class="lang-toggle ${extra}" aria-label="Switch the site to English">
             <span data-l="fr" lang="fr">FR</span><span data-l="en" lang="en">EN</span>
@@ -49,8 +57,8 @@
         <div id="scroll-progress"></div>
         <a href="#contenu" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[3000] focus:bg-white focus:px-4 focus:py-2 focus:rounded-full focus:shadow"${en('Skip to content')}>Aller au contenu</a>
         <nav id="site-nav" class="fixed top-0 w-full z-[100] transition-all duration-500 bg-transparent py-6">
-            <div class="container mx-auto px-6 lg:px-12 flex items-center justify-between max-w-[1440px]">
-                ${brand('text-base sm:text-xl md:text-2xl')}
+            <div class="container mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between gap-2 max-w-[1440px]">
+                ${brand()}
                 <div class="hidden lg:flex items-center gap-9">
                     ${links.map(l => `<a href="${root}${l.href}" class="nav-link ${page === l.id ? 'active' : ''}" ${page === l.id ? 'aria-current="page"' : ''}${en(l.en)}>${l.fr}</a>`).join('')}
                 </div>
@@ -76,13 +84,7 @@
     footer.className = 'py-16 bg-white border-t border-neutral-100 px-6';
     footer.innerHTML = `
         <div class="container mx-auto max-w-[1440px] flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-            <a href="${root}index.html" class="flex flex-col items-center lg:items-start gap-1.5" aria-label="Corinne Marsiac - Accueil" data-en-aria="Corinne Marsiac - Home">
-                <span class="flex items-center gap-2 text-2xl font-[900] tracking-tight">
-                    <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="w-10 h-10 object-contain shrink-0">
-                    <span class="whitespace-nowrap"><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
-                </span>
-                <span class="signature text-sm font-semibold text-neutral-500"${en('Artificial Intelligence &amp; <span class="signature-care" translate="no">Care</span>')}>Intelligence Artificielle &amp; <span class="signature-care" translate="no">Care</span></span>
-            </a>
+            ${signature('footer')}
             <div class="flex flex-wrap justify-center gap-6 text-sm font-bold text-neutral-500">
                 ${links.map(l => `<a href="${root}${l.href}" class="hover:text-blue-600 transition-colors"${en(l.en)}>${l.fr}</a>`).join('')}
                 <a href="${root}contact/index.html" class="hover:text-blue-600 transition-colors">Contact</a>
