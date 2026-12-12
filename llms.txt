@@ -7,7 +7,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 ## Faits clés
 
 - Recherche : stage conventionné de 140 heures, du 18 mars au 15 avril 2027 (France).
-- Objectif : métiers de Product Builder No-Code ou de Chargée d'adoption et des usages de l'IA.
+- Objectif : métiers de Product Builder No-Code ou de Chargée Adoption & Usages IA.
 - Formation en cours : Product Builder No-Code, SJT (Colombes), décembre 2026 – mai 2027, certification de niveau 6.
 - Formation complémentaire : AI & NoCode Success Program, Alegria.academy (depuis décembre 2026) : cas d'usage IA, prompt engineering, agents IA et MCP, automatisation et API, CRM, UX/UI, accessibilité, RGPD.
 - Expérience : Payroll Implementation Project Manager puis Local Payroll Account Manager chez ADP France (2014–2023), gestionnaire paie chez Nibelis (SaaS RH).
