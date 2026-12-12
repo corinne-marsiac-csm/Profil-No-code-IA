@@ -1,121 +1,159 @@
----
-layout: default
-title: "Corinne Marsiac - Recherche de stage Product Builder No-Code & adoption de l'IA"
-description: "Corinne Marsiac, plus de 10 ans d'expérience en SaaS B2B, en formation Product Builder No-Code chez SJT. Recherche un stage de 140 heures : conception d'applications no-code, automatisation, adoption des outils numériques et de l'IA."
-title_en: "Corinne Marsiac - No-Code Product Builder & AI adoption internship search"
-description_en: "Corinne Marsiac, 10+ years of experience in B2B SaaS, training as a No-Code Product Builder at SJT. Looking for a 140-hour internship: no-code app design, automation, adoption of digital tools and AI."
-nav: accueil
----
-        <!-- Section Accueil -->
-        <section id="accueil" class="min-h-[90vh] flex items-center">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                <!-- Text Column -->
-                <div>
-                    <span id="accueil-job-title" class="text-2xl font-semibold text-brand-300">RECHERCHE DE STAGE · NO-CODE &amp; ADOPTION IA</span>
-                    <h1 id="accueil-headline" class="text-4xl md:text-6xl font-extrabold text-white leading-tight mt-2 animate-pulse">Comprendre un <span class="text-accent-400">besoin</span>,<br>concevoir une <span class="text-accent-400">solution numérique</span>,<br>accompagner son <span class="text-accent-400">adoption</span>.</h1>
-                    <div id="accueil-subheadline" class="mt-6 text-lg text-ink-400 max-w-2xl space-y-4"><p>Après plus de 10 ans d’expérience en SaaS B2B, à l’interface entre clients, produit et équipes techniques, je me forme aujourd’hui au métier de <strong class="text-ink-200"><span translate="no">Product Builder No-Code</span> chez SJT</strong>.</p><p>Je recherche un <strong class="text-ink-200">stage de 140 heures</strong> pour contribuer à la conception d’applications no-code, à l’automatisation de processus ou à l’accompagnement des utilisateurs dans l’appropriation des outils numériques et de l’IA, avec une attention portée à l’accessibilité et à l’écoconception.</p><p>Mon objectif : évoluer vers les métiers de <strong class="text-ink-200"><span translate="no">Product Builder No-Code</span></strong> ou de <strong class="text-ink-200">Chargée d’adoption et des usages de l’IA</strong>.</p></div>
-                    <div class="mt-8 flex gap-4">
-                        <a href="{{ '/contact/' | relative_url }}" id="accueil-contact-btn" class="btn-primary text-white px-6 py-3 rounded-full hover:opacity-90 transition duration-300 shadow-lg shadow-brand-500/30">Échanger sur une opportunité de stage</a>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corinne Marsiac - Recherche de stage Product Builder No-Code & adoption de l'IA</title>
+    <meta name="title-en" content="Corinne Marsiac - No-Code Product Builder &amp; AI Adoption internship">
+    <meta name="description" content="Plus de 10 ans en SaaS B2B, en formation Product Builder No-Code. Recherche d&#x27;un stage conventionné de 140 heures du 18 mars au 15 avril 2027 en no-code, automatisation et adoption de l&#x27;IA.">
+    <meta name="description-en" content="10+ years in B2B SaaS, now training as a No-Code Product Builder. Looking for a 140-hour internship (March 18 – April 15, 2027) in no-code, automation and AI adoption.">
+    <meta name="keywords" content="reconversion numérique, Product Builder No-Code, adoption des outils, IA générative, Salesforce, SaaS B2B, stage, stage no-code, SJT, adoption de l'IA, recette UAT, conduite du changement, Customer Success">
+    <meta name="author" content="Corinne Marsiac">
+    <link rel="canonical" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/">
+    <meta property="og:title" content="Corinne Marsiac - Recherche de stage Product Builder No-Code &amp; adoption de l&#x27;IA">
+    <meta property="og:description" content="Plus de 10 ans en SaaS B2B, en formation Product Builder No-Code. Recherche d&#x27;un stage conventionné de 140 heures du 18 mars au 15 avril 2027 en no-code, automatisation et adoption de l&#x27;IA.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/">
+    <meta property="og:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Corinne Marsiac - Recherche de stage Product Builder No-Code &amp; adoption de l&#x27;IA">
+    <meta name="twitter:description" content="Plus de 10 ans en SaaS B2B, en formation Product Builder No-Code. Recherche d&#x27;un stage conventionné de 140 heures du 18 mars au 15 avril 2027 en no-code, automatisation et adoption de l&#x27;IA.">
+    <meta name="twitter:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/accueil.js"></script>
+    <script src="assets/js/site.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+</head>
+<body data-page="accueil" data-root="" class="antialiased" x-data="Accueil()" @keydown.escape.window="closeCycle()" @langchange.window="lang = $event.detail">
+<script>window.CYCLE_STEPS = {
+    fr: [
+        { t: 'Comprendre le besoin', p: 'Recueillir et analyser les besoins métier et les règles de gestion auprès des utilisateurs et des décideurs. Identifier les irritants, les contraintes réglementaires et les objectifs à atteindre.', c: '#0ea5e9' },
+        { t: 'Concevoir, cadrer & prototyper', p: 'Formaliser le besoin dans des descriptions fonctionnelles, prioriser, planifier et aligner les parties prenantes (métiers, produit, équipes techniques). Valider une maquette ou un prototype avec les utilisateurs avant de construire, et prévoir dès maintenant la formation et la communication.', c: '#2563eb' },
+        { t: 'Construire & paramétrer', p: 'Paramétrer la solution selon les règles métier (SaaS, CRM Salesforce) ou la construire avec des outils no-code et d\'automatisation. Préparer en parallèle les supports de formation et la documentation (guides, tutoriels).', c: '#3b50e6' },
+        { t: 'Tester & recetter', p: 'Préparer des jeux d\'essai (attendu / obtenu), réaliser les tests fonctionnels, de non-régression et la recette utilisateur (UAT), qualifier et suivre les anomalies dans Jira.', c: '#5157ec' },
+        { t: 'Former & déployer', p: 'Former les utilisateurs avant le démarrage, planifier la mise en production, préparer le basculement et traiter les premières anomalies pour sécuriser le lancement.', c: '#6366f1' },
+        { t: 'Accompagner l\'adoption', p: 'Soutenir les utilisateurs après le démarrage (support, documentation, réponses aux questions), recueillir leurs retours et renforcer l\'usage pour atteindre rapidement la première valeur.', c: '#8b5cf6' },
+        { t: 'Mesurer & améliorer', p: 'Suivre les indicateurs (SLA, CSAT, NPS, usage), analyser les retours, corriger et faire évoluer la solution dans une logique d\'amélioration continue.', c: '#a855f7' }
+    ],
+    en: [
+        { t: 'Understand the need', p: 'Gather and analyze business requirements and business rules with users and decision-makers. Identify pain points, regulatory constraints and target objectives.', c: '#0ea5e9' },
+        { t: 'Design, scope & prototype', p: 'Turn requirements into functional specifications, prioritize, plan and align stakeholders (business, product, technical teams). Validate a mock-up or prototype with users before building, and plan training and communication from day one.', c: '#2563eb' },
+        { t: 'Build & configure', p: 'Configure the solution to match business rules (SaaS, Salesforce CRM) or build it with no-code and automation tools. Prepare training materials and documentation (guides, tutorials) in parallel.', c: '#3b50e6' },
+        { t: 'Test & run UAT', p: 'Prepare test cases (expected vs. actual results), run functional testing, regression testing and user acceptance testing (UAT), then triage and track defects in Jira.', c: '#5157ec' },
+        { t: 'Train & deploy', p: 'Train users before go-live, plan the production release, prepare the cutover and resolve early issues to secure the launch.', c: '#6366f1' },
+        { t: 'Drive adoption', p: 'Support users after go-live (support, documentation, answering questions), collect their feedback and reinforce usage to reach time-to-first-value quickly.', c: '#8b5cf6' },
+        { t: 'Measure & improve', p: 'Track KPIs (SLA, CSAT, NPS, usage), analyze feedback, fix and evolve the solution with a continuous improvement mindset.', c: '#a855f7' }
+    ]
+};</script>
+<main id="contenu">
+    <section class="relative min-h-screen flex items-center px-6 md:px-12 pt-36 pb-20 overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-[620px] h-[620px] rounded-full bg-blue-100/60 blur-[120px] pointer-events-none"></div>
+        <div class="absolute -bottom-40 -right-40 w-[620px] h-[620px] rounded-full bg-violet-100/70 blur-[120px] pointer-events-none"></div>
+        <div class="relative container mx-auto max-w-[1360px] grid lg:grid-cols-[1.15fr_1fr] gap-14 lg:gap-10 items-center">
+            <div class="text-center lg:text-left">
+                <div class="label-partie" data-en="Internship search · No-Code &amp; AI Adoption">Recherche de stage · No-Code & Adoption IA</div>
+                <h1 class="hero-title text-[2.2rem] sm:text-5xl lg:text-[3.1rem] xl:text-[3.6rem] font-[900] text-neutral-900 mb-10" data-en="Understand a &lt;span class=&quot;brand-gradient&quot;&gt;need&lt;/span&gt;,&lt;br class=&quot;hidden sm:block&quot;&gt; design a &lt;span class=&quot;brand-gradient&quot;&gt;digital solution&lt;/span&gt;,&lt;br class=&quot;hidden sm:block&quot;&gt; drive its &lt;span class=&quot;brand-gradient&quot;&gt;adoption&lt;/span&gt;.">
+                    Comprendre un <span class="brand-gradient">besoin</span>,<br class="hidden sm:block">
+                    concevoir une <span class="brand-gradient">solution numérique</span>,<br class="hidden sm:block">
+                    accompagner son <span class="brand-gradient">adoption</span>.
+                </h1>
+                <div class="space-y-5 text-lg text-neutral-500 leading-relaxed font-medium max-w-2xl mx-auto lg:mx-0">
+                    <p data-en="With more than &lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;10 years of experience in B2B SaaS&lt;/span&gt;, working at the interface between customers, product and technical teams, I am now training as a &lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;No-Code Product Builder at SJT&lt;/span&gt;.">Après plus de <span class="text-neutral-900 font-bold">10 ans d’expérience en SaaS B2B</span>, à l’interface entre clients, produit et équipes techniques, je me forme aujourd’hui au métier de <span class="text-neutral-900 font-bold">Product Builder No-Code chez SJT</span>.</p>
+                    <div class="soft-card accent-bar p-6 pl-8 text-left">
+                        <p class="flex items-start gap-3"><i data-lucide="target" class="w-6 h-6 text-blue-600 shrink-0 mt-0.5"></i><span data-en="I am looking for a &lt;span class=&quot;text-blue-600 font-bold&quot;&gt;140-hour internship with a formal internship agreement&lt;/span&gt;, &lt;span class=&quot;text-neutral-900 font-bold whitespace-nowrap&quot;&gt;from March 18 to April 15, 2027&lt;/span&gt;, to contribute to:">Je recherche un <span class="text-blue-600 font-bold">stage conventionné de 140 heures</span>, <span class="text-neutral-900 font-bold whitespace-nowrap">du 18 mars au 15 avril 2027</span>, pour contribuer à :</span></p>
+                        <ul class="mt-4 ml-9 space-y-2 text-base">
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2.5 shrink-0"></span><span data-en="no-code application design;">la conception d’applications no-code ;</span></li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500 mt-2.5 shrink-0"></span><span data-en="process automation;">l’automatisation de processus ;</span></li>
+                            <li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-violet-500 mt-2.5 shrink-0"></span><span data-en="helping users adopt digital tools and AI,">l’accompagnement des utilisateurs dans l’appropriation des outils numériques et de l’IA,</span></li>
+                        </ul>
+                        <p class="mt-4 ml-9 text-base" data-en="with a focus on accessibility and eco-design.">avec une attention portée à l’accessibilité et à l’écoconception.</p>
                     </div>
+                    <p data-en="My goal: move into a &lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;No-Code Product Builder&lt;/span&gt; or &lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;AI Adoption &amp; Enablement Specialist&lt;/span&gt; role.">Mon objectif : évoluer vers les métiers de <span class="text-neutral-900 font-bold">Product Builder No-Code</span> ou de <span class="text-neutral-900 font-bold">Chargée d’adoption et des usages de l’IA</span>.</p>
                 </div>
-                <!-- Graphic Column -->
-                <div class="flex justify-center items-center">
-                    <button id="open-cycle-modal-button" class="group focus:outline-none" aria-label="Ouvrir le détail du cycle d'un projet numérique" data-aria-en="Open the digital project cycle details">
-                        <svg class="w-80 h-80 md:w-96 md:h-96 group-hover:scale-105 transition-transform duration-300" viewBox="0 0 400 400">
-                            <defs>
-                                <!-- Colors for the cycle -->
-                                <linearGradient id="grad1"><stop stop-color="#0E8CB8"/></linearGradient> <!-- Lightest -->
-                                <linearGradient id="grad2"><stop stop-color="#1E6BD6"/></linearGradient>
-                                <linearGradient id="grad3"><stop stop-color="#2A4FD9"/></linearGradient>
-                                <linearGradient id="grad4"><stop stop-color="#3A42D2"/></linearGradient>
-                                <linearGradient id="grad5"><stop stop-color="#4637D0"/></linearGradient>
-                                <linearGradient id="grad6"><stop stop-color="#5113CB"/></linearGradient>
-                                <linearGradient id="grad7"><stop stop-color="#6A2FE6"/></linearGradient> <!-- Darkest -->
-
-                                <!-- Invisible paths for text -->
-                                <path id="textPath1" d="M 200.0,40.0 A 160,160 0 0 1 325.1,100.2" fill="none"/>
-                                <path id="textPath2" d="M 325.1,100.2 A 160,160 0 0 1 356.0,235.6" fill="none"/>
-                                <path id="textPath3" d="M 356.0,235.6 A 160,160 0 0 1 269.4,344.2" fill="none"/>
-                                <path id="textPath4" d="M 269.4,344.2 A 160,160 0 0 1 130.6,344.2" fill="none"/>
-                                <path id="textPath5" d="M 130.6,344.2 A 160,160 0 0 1 44.0,235.6" fill="none"/>
-                                <path id="textPath6" d="M 44.0,235.6 A 160,160 0 0 1 74.9,100.2" fill="none"/>
-                                <path id="textPath7" d="M 74.9,100.2 A 160,160 0 0 1 200.0,40.0" fill="none"/>
-                            </defs>
-                            
-                            <!-- Central Text -->
-                            <circle cx="200" cy="200" r="130" fill="#0B0B2E" opacity="0.88"/>
-                            <text x="200" y="190" text-anchor="middle" class="fill-ink-200 font-bold text-3xl" id="svg-cycle-title1">Cycle projet</text>
-                            <text x="200" y="225" text-anchor="middle" class="fill-ink-200 font-bold text-3xl" id="svg-cycle-title2">numérique</text>
-                            <text x="200" y="250" text-anchor="middle" class="fill-accent-400 text-sm" id="svg-cycle-cta">(Cliquer pour voir)</text>
-                            
-                            <!-- Static Group -->
-                            <g>
-                                <!-- 7 Arc Paths -->
-                                <path d="M 200.0,40.0 A 160,160 0 0 1 325.1,100.2" stroke="url(#grad1)" stroke-width="40" fill="none"/>
-                                <path d="M 325.1,100.2 A 160,160 0 0 1 356.0,235.6" stroke="url(#grad2)" stroke-width="40" fill="none"/>
-                                <path d="M 356.0,235.6 A 160,160 0 0 1 269.4,344.2" stroke="url(#grad3)" stroke-width="40" fill="none"/>
-                                <path d="M 269.4,344.2 A 160,160 0 0 1 130.6,344.2" stroke="url(#grad4)" stroke-width="40" fill="none"/>
-                                <path d="M 130.6,344.2 A 160,160 0 0 1 44.0,235.6" stroke="url(#grad5)" stroke-width="40" fill="none"/>
-                                <path d="M 44.0,235.6 A 160,160 0 0 1 74.9,100.2" stroke="url(#grad6)" stroke-width="40" fill="none"/>
-                                <path d="M 74.9,100.2 A 160,160 0 0 1 200.0,40.0" stroke="url(#grad7)" stroke-width="40" fill="none"/>
-
-                                <!-- 7 Text elements using textPath -->
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-1" href="#textPath1" startOffset="50%" text-anchor="middle">Comprendre</textPath></text>
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-2" href="#textPath2" startOffset="50%" text-anchor="middle">Concevoir</textPath></text>
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-3" href="#textPath3" startOffset="50%" text-anchor="middle">Construire</textPath></text>
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-4" href="#textPath4" startOffset="50%" text-anchor="middle">Tester</textPath></text>
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-5" href="#textPath5" startOffset="50%" text-anchor="middle">Former & déployer</textPath></text>
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-6" href="#textPath6" startOffset="50%" text-anchor="middle">Adopter</textPath></text>
-                                <text fill="white" font-weight="bold" font-size="14"><textPath id="svg-text-7" href="#textPath7" startOffset="50%" text-anchor="middle">Améliorer</textPath></text>
-                            </g>
-                        </svg>
-                    </button>
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                    <a href="contact/index.html" class="w-full sm:w-auto px-9 py-5 bg-brand-gradient text-white rounded-full text-base font-bold hover:scale-105 transition-all duration-300 flex items-center justify-center gap-3 shadow-lg shadow-indigo-500/40" data-en="Discuss an internship opportunity &lt;i data-lucide=&quot;message-circle&quot; class=&quot;w-5 h-5&quot;&gt;&lt;/i&gt;">Échanger sur une opportunité de stage <i data-lucide="message-circle" class="w-5 h-5"></i></a>
+                    <a href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/assets/cv/CV_Corinne_MARSIAC_PRODUCT_BUILDER_NOCODE_IA.pdf" target="_blank" rel="noopener" class="w-full sm:w-auto px-9 py-5 border-2 border-neutral-900 text-neutral-900 rounded-full text-base font-bold hover:bg-neutral-900 hover:text-white transition-all duration-300 flex items-center justify-center gap-3" data-en="My resume (FR) &lt;i data-lucide=&quot;download&quot; class=&quot;w-5 h-5&quot;&gt;&lt;/i&gt;">Mon CV <i data-lucide="download" class="w-5 h-5"></i></a>
                 </div>
             </div>
-        </section>
 
-        <!-- Section Découvrir (accueil) -->
-        <section id="decouvrir" class="py-16 fade-in">
-            <h2 id="home-discover-title" class="text-3xl font-bold text-center mb-10">Explorer</h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
-                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-qui-title" href="{{ '/qui-suis-je/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-user mr-2"></i>Profil</a></h3>
-                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
-                    <div class="details-content">
-                        <p id="home-card-qui-text" class="text-white pt-3">Mon profil, mon socle projet et mes résultats chiffrés.</p>
-                    </div>
+            <div class="relative flex justify-center">
+                <div class="wheel-in">
+                    <svg viewBox="-10 -10 420 420" class="w-[19rem] h-[19rem] sm:w-[24rem] sm:h-[24rem] lg:w-[28rem] lg:h-[28rem] cycle-wheel overflow-visible" role="group" aria-labelledby="wheel-title">
+                <title id="wheel-title" data-en="Digital project lifecycle in 7 steps">Cycle d'un projet numérique en 7 étapes</title>
+                <defs>
+                    <linearGradient id="center-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+                    <path id="tp0" d="M205.3,40.1 A160.0,160.0 0 0 1 321.7,96.1" fill="none"/><path id="tp1" d="M328.3,104.4 A160.0,160.0 0 0 1 357.1,230.4" fill="none"/><path id="tp2" d="M274.2,341.8 A160.0,160.0 0 0 0 354.7,240.8" fill="none"/><path id="tp3" d="M135.4,346.4 A160.0,160.0 0 0 0 264.6,346.4" fill="none"/><path id="tp4" d="M45.3,240.8 A160.0,160.0 0 0 0 125.8,341.8" fill="none"/><path id="tp5" d="M42.9,230.4 A160.0,160.0 0 0 1 71.7,104.4" fill="none"/><path id="tp6" d="M78.3,96.1 A160.0,160.0 0 0 1 194.7,40.1" fill="none"/>
+                </defs>
+                <g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 1 : Comprendre le besoin" data-en-aria="Step 1: Understand the need" @click="openCycle(0)" @keydown.enter.prevent="openCycle(0)" @keydown.space.prevent="openCycle(0)">
+                    <path d="M203.0,8.0 A192,192 0 0 1 348.2,77.9 L298.8,118.6 A128,128 0 0 0 202.0,72.0 Z" fill="#0ea5e9"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp0" startOffset="50%" text-anchor="middle" data-en="Understand">Comprendre</textPath></text>
+                </g><g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 2 : Concevoir, cadrer & prototyper" data-en-aria="Step 2: Design, scope &amp; prototype" @click="openCycle(1)" @keydown.enter.prevent="openCycle(1)" @keydown.space.prevent="openCycle(1)">
+                    <path d="M352.0,82.7 A192,192 0 0 1 387.8,239.8 L325.2,226.5 A128,128 0 0 0 301.3,121.8 Z" fill="#2563eb"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp1" startOffset="50%" text-anchor="middle" data-en="Design">Concevoir</textPath></text>
+                </g><g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 3 : Construire & paramétrer" data-en-aria="Step 3: Build &amp; configure" @click="openCycle(2)" @keydown.enter.prevent="openCycle(2)" @keydown.space.prevent="openCycle(2)">
+                    <path d="M386.5,245.7 A192,192 0 0 1 286.0,371.7 L257.3,314.4 A128,128 0 0 0 324.3,230.4 Z" fill="#3b50e6"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp2" startOffset="50%" text-anchor="middle" data-en="Build">Construire</textPath></text>
+                </g><g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 4 : Tester & recetter" data-en-aria="Step 4: Test &amp; run UAT" @click="openCycle(3)" @keydown.enter.prevent="openCycle(3)" @keydown.space.prevent="openCycle(3)">
+                    <path d="M280.6,374.3 A192,192 0 0 1 119.4,374.3 L146.3,316.2 A128,128 0 0 0 253.7,316.2 Z" fill="#5157ec"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp3" startOffset="50%" text-anchor="middle" data-en="Test">Tester</textPath></text>
+                </g><g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 5 : Former & déployer" data-en-aria="Step 5: Train &amp; deploy" @click="openCycle(4)" @keydown.enter.prevent="openCycle(4)" @keydown.space.prevent="openCycle(4)">
+                    <path d="M114.0,371.7 A192,192 0 0 1 13.5,245.7 L75.7,230.4 A128,128 0 0 0 142.7,314.4 Z" fill="#6366f1"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="12.5" fill="#fff" dy="4.4"><textPath href="#tp4" startOffset="50%" text-anchor="middle" data-en="Train &amp; deploy">Former & déployer</textPath></text>
+                </g><g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 6 : Accompagner l'adoption" data-en-aria="Step 6: Drive adoption" @click="openCycle(5)" @keydown.enter.prevent="openCycle(5)" @keydown.space.prevent="openCycle(5)">
+                    <path d="M12.2,239.8 A192,192 0 0 1 48.0,82.7 L98.7,121.8 A128,128 0 0 0 74.8,226.5 Z" fill="#8b5cf6"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp5" startOffset="50%" text-anchor="middle" data-en="Adopt">Adopter</textPath></text>
+                </g><g class="cycle-seg" role="button" tabindex="0" aria-label="Étape 7 : Mesurer & améliorer" data-en-aria="Step 7: Measure &amp; improve" @click="openCycle(6)" @keydown.enter.prevent="openCycle(6)" @keydown.space.prevent="openCycle(6)">
+                    <path d="M51.8,77.9 A192,192 0 0 1 197.0,8.0 L198.0,72.0 A128,128 0 0 0 101.2,118.6 Z" fill="#a855f7"/>
+                    <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp6" startOffset="50%" text-anchor="middle" data-en="Improve">Améliorer</textPath></text>
+                </g>
+                <g class="cycle-center" role="button" tabindex="0" aria-label="Ouvrir le détail du cycle d'un projet numérique" data-en-aria="Open the digital project lifecycle details" @click="openCycle(0)" @keydown.enter.prevent="openCycle(0)">
+                    <circle cx="200" cy="200" r="118" fill="#fff"/>
+                    <circle cx="200" cy="200" r="118" fill="none" stroke="#e0e7ff" stroke-width="2"/>
+                    <text x="200" y="188" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="30" fill="#171717" letter-spacing="-1" data-en="Digital">Cycle projet</text>
+                    <text x="200" y="224" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="30" fill="url(#center-grad)" letter-spacing="-1" data-en="project cycle">numérique</text>
+                    <text x="200" y="254" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12" fill="#2563eb" data-en="(Click to view)">(Cliquer pour voir)</text>
+                </g>
+            </svg>
                 </div>
-                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
-                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-parcours-title" href="{{ '/parcours/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-route mr-2"></i>Parcours</a></h3>
-                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
-                    <div class="details-content">
-                        <p id="home-card-parcours-text" class="text-white pt-3">Expériences, certifications et formations.</p>
-                    </div>
-                </div>
-                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
-                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-projet-title" href="{{ '/projet/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-rocket mr-2"></i>Projet</a></h3>
-                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
-                    <div class="details-content">
-                        <p id="home-card-projet-text" class="text-white pt-3">BloomBird, démarré avec Claude et finalisé sur Lovable (SheBuilds).</p>
-                    </div>
-                </div>
-                <div class="explore-card relative bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-6 rounded-2xl hover:border-accent-400 transition duration-300 shadow-lg">
-                    <h3 class="text-xl font-bold text-accent-400 pr-12"><a id="home-card-competences-title" href="{{ '/competences/' | relative_url }}" class="hover:text-accent-300 transition"><i class="fas fa-screwdriver-wrench mr-2"></i>Compétences</a></h3>
-                    <button type="button" class="details-trigger explore-toggle absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center hover:bg-ink-700/60 transition" aria-expanded="false" aria-label="Afficher la description" data-aria-en="Show description"><i class="fas fa-chevron-down chevron text-ink-300" aria-hidden="true"></i></button>
-                    <div class="details-content">
-                        <p id="home-card-competences-text" class="text-white pt-3">Langues, savoir-être et outils : CRM, gestion de projet, IA et no-code.</p>
-                    </div>
+                <div class="absolute -top-16 right-0 sm:-top-20 sm:right-4 lg:-top-24 lg:-right-6 w-32 sm:w-40 lg:w-48 pointer-events-none" aria-hidden="true">
+                    <div class="animate-arrival-hero"><div class="animate-float">
+                        <img src="https://lh3.googleusercontent.com/d/1ZKwRL-c7yJCE-H8-ZbH1jt_RStqn-Svq" alt="" onerror="this.style.display='none'" class="w-full h-auto colibri-interaction">
+                    </div></div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
+</main>
 
-        <script>
-            // Anciens liens partagés du type .../#parcours : redirection vers la nouvelle page
-            (function () {
-                var map = { 'qui-suis-je': 'qui-suis-je/', 'expertise-care': 'qui-suis-je/', 'expertise': 'qui-suis-je/', 'impact': 'qui-suis-je/',
-                            'a-propos': 'qui-suis-je/', 'parcours': 'parcours/', 'reussite': 'parcours/', 'cap-numerique': 'projet/',
-                            'competences': 'competences/', 'soft-skills': 'competences/', 'plus-sur-moi': 'qui-suis-je/', 'contact': 'contact/' };
-                var id = location.hash.slice(1);
-                if (map[id]) location.replace("{{ '/' | relative_url }}" + map[id] + location.hash);
-            })();
-        </script>
+<div x-show="cycleOpen" x-cloak class="fixed inset-0 z-[300] flex items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="cycle-title">
+    <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm" @click="closeCycle()" x-transition.opacity></div>
+    <div class="relative bg-white rounded-[2.5rem] shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto" x-transition>
+        <div class="sticky top-0 z-10 bg-white/95 backdrop-blur px-8 md:px-12 pt-8 pb-5 border-b border-slate-100 flex items-start justify-between gap-6">
+            <div>
+                <p class="text-[11px] font-black uppercase tracking-widest text-blue-600 mb-2" data-en="My approach">Ma démarche</p>
+                <h2 id="cycle-title" class="text-2xl md:text-3xl font-[900] tracking-tight leading-tight" data-en="Digital project lifecycle: &lt;span class=&quot;brand-gradient&quot;&gt;from need to adoption&lt;/span&gt;">Cycle d'un projet numérique : <span class="brand-gradient">du besoin à l'adoption</span></h2>
+            </div>
+            <button type="button" x-ref="closeBtn" @click="closeCycle()" class="w-11 h-11 shrink-0 rounded-full border border-slate-200 flex items-center justify-center hover:border-blue-600 hover:text-blue-600" aria-label="Fermer" data-en-aria="Close"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+        <ol class="px-6 md:px-10 py-8 space-y-3">
+            <template x-for="(s, i) in steps" :key="i">
+                <li :id="'step-' + i" @click="step = i" class="flex gap-5 rounded-3xl border p-5 md:p-6 cursor-pointer transition-all"
+                    :class="step === i ? 'border-blue-600 bg-blue-50/70 shadow-[0_10px_25px_-10px_rgba(37,99,235,.35)]' : 'border-slate-100 hover:border-slate-300'">
+                    <span class="w-11 h-11 shrink-0 rounded-2xl flex items-center justify-center text-lg font-black text-white" :style="'background:' + s.c" x-text="i + 1"></span>
+                    <div>
+                        <h3 class="text-lg md:text-xl font-[900] tracking-tight text-neutral-900" x-text="s.t"></h3>
+                        <p class="mt-1 text-slate-600 font-medium leading-relaxed" x-text="s.p"></p>
+                    </div>
+                </li>
+            </template>
+        </ol>
+    </div>
+</div>
+</body>
+</html>

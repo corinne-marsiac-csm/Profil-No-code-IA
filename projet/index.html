@@ -1,33 +1,75 @@
----
-layout: default
-title: "Projet : BloomBird | Corinne Marsiac"
-description: "BloomBird, application d'exploration des métiers du numérique démarrée avec Claude et finalisée sur Lovable dans le cadre de SheBuilds by Lovable (novembre 2026)."
-title_en: "Project: BloomBird | Corinne Marsiac"
-description_en: "BloomBird, an app for exploring digital careers, started with Claude and finished on Lovable as part of SheBuilds by Lovable (November 2026)."
-nav: projet
----
-        <!-- Section BloomBird (ex Cap vers le Numérique) -->
-        <section id="cap-numerique" class="py-24 fade-in">
-            <h2 class="text-3xl font-bold text-center mb-8"><span class="text-gradient" id="cap-title-1">Projet portfolio :</span> <span id="cap-title-2">BloomBird</span></h2>
-            <div class="bg-ink-800/50 backdrop-blur-lg border border-ink-700/50 p-8 md:p-12 rounded-2xl shadow-lg">
-                <div class="flex flex-wrap justify-center items-center gap-3 mb-8">
-                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold border border-brand-400/60 text-accent-300 bg-brand-500/10"><i class="fas fa-wand-magic-sparkles"></i><span id="cap-badge">Démarré avec Claude, finalisé sur Lovable</span></span>
-                    <span class="inline-flex items-center gap-3 pl-4 pr-3 py-1.5 rounded-full bg-white shadow-lg"><span id="cap-shebuilds-label" class="text-sm font-semibold text-gray-700">Projet réalisé dans le cadre de</span><img src="{{ '/shebuilds-logo.webp' | relative_url }}" width="400" height="102" alt="SheBuilds by Lovable" class="h-7 w-auto"></span>
-                </div>
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
-                    <div class="text-ink-300 leading-relaxed text-lg space-y-4">
-                        <p id="cap-text-1"><strong>BloomBird</strong> aide les personnes en reconversion à explorer les métiers du numérique (data, web, cybersécurité, support, cloud, gestion de projet, no-code, médiation numérique...). On décrit son parcours ou on importe son CV, ou on échange avec un conseiller IA, et l'application propose des pistes de métiers à partir des compétences déjà acquises.</p>
-                        <p id="cap-text-2">J'ai démarré le projet avec <strong>Claude</strong> sous le nom <em>Cap vers le Numérique</em>, puis je l'ai finalisé sur <strong>Lovable</strong> dans le cadre de <strong>SheBuilds by Lovable</strong> (Learning Edition, novembre 2026). J'ai défini le besoin, le parcours utilisateur et les règles, puis piloté l'IA pour construire et faire évoluer l'application. Les données sont supprimées à chaque nouvelle recherche, et l'outil oriente vers un conseiller en évolution professionnelle pour aller plus loin.</p>
-                        <p id="cap-text-3"><strong>Objectif :</strong> mettre en pratique le cycle d'un projet numérique, de la compréhension du besoin à l'adoption, avec une application utilisable par tous.</p>
-                        <div class="pt-4">
-                            <a id="cap-btn-access" href="https://bloombird.lovable.app" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex items-center text-white px-8 py-3 rounded-full hover:opacity-90 transition duration-300 shadow-lg shadow-brand-500/30"><i class="fas fa-arrow-up-right-from-square mr-2"></i><span id="cap-btn-access-label">Tester BloomBird</span></a>
-                            <p id="cap-access-note" class="text-sm text-ink-400 mt-3">Accès libre. Pensez à anonymiser votre CV avant de l'importer.</p>
-                        </div>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet : BloomBird | Corinne Marsiac</title>
+    <meta name="title-en" content="Project: BloomBird | Corinne Marsiac">
+    <meta name="description" content="BloomBird : application d&#x27;exploration des métiers du numérique, démarrée avec Claude et finalisée sur Lovable.">
+    <meta name="description-en" content="BloomBird: an app to explore digital careers, started with Claude and completed on Lovable.">
+    <meta name="keywords" content="reconversion numérique, Product Builder No-Code, adoption des outils, IA générative, Salesforce, SaaS B2B, stage, stage no-code, SJT, adoption de l'IA, recette UAT, conduite du changement, Customer Success">
+    <meta name="author" content="Corinne Marsiac">
+    <link rel="canonical" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/">
+    <meta property="og:title" content="Projet : BloomBird | Corinne Marsiac">
+    <meta property="og:description" content="BloomBird : application d&#x27;exploration des métiers du numérique, démarrée avec Claude et finalisée sur Lovable.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/">
+    <meta property="og:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Projet : BloomBird | Corinne Marsiac">
+    <meta name="twitter:description" content="BloomBird : application d&#x27;exploration des métiers du numérique, démarrée avec Claude et finalisée sur Lovable.">
+    <meta name="twitter:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/js/tailwind-config.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../assets/css/site.css">
+    
+    <script src="../assets/js/site.js" defer></script>
+    
+</head>
+<body data-page="projet" data-root="../" class="antialiased">
+<main id="contenu">
+    
+    <section class="relative pt-40 md:pt-48 pb-12 md:pb-16 px-6 text-center overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-[520px] h-[520px] rounded-full bg-blue-100/60 blur-[120px] pointer-events-none"></div>
+        <div class="absolute -top-20 -right-40 w-[520px] h-[520px] rounded-full bg-violet-100/70 blur-[120px] pointer-events-none"></div>
+        <div class="relative max-w-5xl mx-auto reveal">
+            <div class="label-partie" data-en="Portfolio project">Projet portfolio</div>
+            <h1 class="hero-title text-[2.2rem] sm:text-5xl lg:text-[3.1rem] xl:text-[3.6rem] font-[900] text-neutral-900" data-en="&lt;span class=&quot;brand-gradient&quot;&gt;BloomBird&lt;/span&gt;"><span class="brand-gradient">BloomBird</span></h1>
+            <p class="mt-8 text-lg md:text-xl text-neutral-500 font-medium max-w-2xl mx-auto" data-en="Started with Claude, completed on Lovable">Démarré avec Claude, finalisé sur Lovable</p>
+        </div>
+    </section>
+    <section class="px-6 pb-24">
+        <div class="container mx-auto max-w-[1300px]">
+            <div class="reveal soft-card overflow-hidden grid lg:grid-cols-2">
+                <a href="https://bloombird.lovable.app/" target="_blank" rel="noopener" class="relative block overflow-hidden group bg-slate-100 min-h-[280px]" aria-label="Ouvrir l'application BloomBird, en accès libre" data-en-aria="Open the BloomBird app (free access)">
+                    <img src="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/bloombird-shebuilds-fr.webp" data-en-src="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/bloombird-shebuilds-en.webp" alt="Page d'accueil de BloomBird, visuel SheBuilds by Lovable Learning Edition" data-en-alt="BloomBird home page, SheBuilds by Lovable Learning Edition visual" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                    <span class="absolute bottom-5 left-5 px-4 py-2 bg-white/90 backdrop-blur rounded-full text-[11px] font-black uppercase tracking-widest text-neutral-900 flex items-center gap-2" data-en="Open the app &lt;i data-lucide=&quot;external-link&quot; class=&quot;w-3.5 h-3.5&quot;&gt;&lt;/i&gt;">Ouvrir l’application <i data-lucide="external-link" class="w-3.5 h-3.5"></i></span>
+                </a>
+                <div class="p-8 md:p-14 flex flex-col">
+                    <div class="flex flex-wrap items-center gap-3 mb-6">
+                        <span class="text-[11px] font-black uppercase tracking-widest text-violet-600 bg-violet-50 px-4 py-1.5 rounded-full" data-en="Project built as part of">Projet réalisé dans le cadre de</span>
+                        <img src="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/shebuilds-logo.webp" alt="SheBuilds by Lovable" class="h-8 w-auto">
                     </div>
-                    <div>
-                        <a id="cap-visual" href="https://bloombird.lovable.app" target="_blank" rel="noopener noreferrer" class="group block rounded-xl overflow-hidden border border-ink-700/60 hover:border-accent-400 transition duration-300" aria-label="Ouvrir BloomBird dans un nouvel onglet" data-aria-en="Open BloomBird in a new tab"><span id="cap-visual-img" class="block"><img src="{{ '/bloombird-shebuilds-fr.webp' | relative_url }}" width="720" height="720" loading="lazy" alt="Page d'accueil de BloomBird, visuel SheBuilds by Lovable Learning Edition" class="w-full h-auto rounded-xl group-hover:scale-[1.02] transition duration-300"></span></a>
-                        <p id="cap-video-caption" class="text-sm text-ink-400 mt-3 text-center">Cliquez pour ouvrir l'application, en accès libre</p>
+                    <div class="space-y-5 text-slate-600 font-medium leading-relaxed mb-8">
+                        <p data-en="&lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;BloomBird helps career changers explore digital jobs&lt;/span&gt; (data, web, cybersecurity, IT support, cloud, project management, no-code, digital inclusion...). Users describe their background, upload their resume or chat with an AI advisor, and the app suggests career paths based on the skills they already have."><span class="text-neutral-900 font-bold">BloomBird aide les personnes en reconversion à explorer les métiers du numérique</span> (data, web, cybersécurité, support, cloud, gestion de projet, no-code, médiation numérique...). On décrit son parcours ou on importe son CV, ou on échange avec un conseiller IA, et l'application propose des pistes de métiers à partir des compétences déjà acquises.</p>
+                        <p data-en="I started the project with Claude under the name &lt;em&gt;Cap vers le Numérique&lt;/em&gt;, then completed it on Lovable as part of &lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;SheBuilds by Lovable&lt;/span&gt; (Learning Edition, November 2026). I defined the need, the user journey and the business rules, then steered the AI to build and iterate on the app. Data is deleted with every new search, and the tool refers users to a career development advisor to go further.">J'ai démarré le projet avec Claude sous le nom <em>Cap vers le Numérique</em>, puis je l'ai finalisé sur Lovable dans le cadre de <span class="text-neutral-900 font-bold">SheBuilds by Lovable</span> (Learning Edition, novembre 2026). J'ai défini le besoin, le parcours utilisateur et les règles, puis piloté l'IA pour construire et faire évoluer l'application. Les données sont supprimées à chaque nouvelle recherche, et l'outil oriente vers un conseiller en évolution professionnelle pour aller plus loin.</p>
+                    </div>
+                    <div class="accent-bar bg-slate-50 rounded-2xl p-6 pl-8 mb-8">
+                        <p class="text-[11px] font-black uppercase tracking-widest text-blue-600 mb-2" data-en="Objective">Objectif</p>
+                        <p class="text-neutral-800 font-semibold leading-relaxed" data-en="Put the full digital project lifecycle into practice, from understanding the need to user adoption, with an app that everyone can use.">Mettre en pratique le cycle d'un projet numérique, de la compréhension du besoin à l'adoption, avec une application utilisable par tous.</p>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://bloombird.lovable.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-3 px-10 py-5 bg-brand-gradient text-white rounded-full font-bold hover:scale-105 transition-all shadow-lg shadow-indigo-500/30" data-en="Try BloomBird &lt;i data-lucide=&quot;arrow-up-right&quot; class=&quot;w-5 h-5&quot;&gt;&lt;/i&gt;">Tester BloomBird <i data-lucide="arrow-up-right" class="w-5 h-5"></i></a>
+                        <p class="text-sm text-slate-400 font-medium mt-4" data-en="Free access. Remember to anonymize your resume before uploading it.">Accès libre. Pensez à anonymiser votre CV avant de l'importer.</p>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
+</main>
+</body>
+</html>

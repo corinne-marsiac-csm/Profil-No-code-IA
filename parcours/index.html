@@ -1,434 +1,209 @@
----
-layout: default
-title: "Parcours | Corinne Marsiac"
-description: "Parcours professionnel, certifications (Salesforce, Google AI, Customer Success) et formations de Corinne Marsiac."
-title_en: "Career path | Corinne Marsiac"
-description_en: "Career path, certifications (Salesforce, Google AI, Customer Success) and training of Corinne Marsiac."
-nav: parcours
----
-        <!-- Section Parcours -->
-        <section id="parcours" class="py-24">
-            <h2 class="text-3xl font-bold text-center mb-16"><span class="text-gradient" id="parcours-title-1">Mon Parcours</span></h2>
-            <div class="parcours-tabs" role="tablist" aria-label="Sections du parcours" data-aria-en="Career path sections">
-                <button type="button" role="tab" id="tab-formations" data-tab="formations" aria-controls="formations" aria-selected="true" tabindex="0" class="parcours-tab is-active"><i class="fas fa-graduation-cap"></i><span id="parcours-nav-formations">Formations</span></button>
-                <button type="button" role="tab" id="tab-experiences" data-tab="experiences" aria-controls="experiences" aria-selected="false" tabindex="-1" class="parcours-tab"><i class="fas fa-briefcase"></i><span id="parcours-nav-experiences">Expériences</span></button>
-                <button type="button" role="tab" id="tab-certifications" data-tab="certifications" aria-controls="certifications" aria-selected="false" tabindex="-1" class="parcours-tab"><i class="fas fa-certificate"></i><span id="parcours-nav-certifications">Certifications</span></button>
-                <button type="button" role="tab" id="tab-apprentissages" data-tab="apprentissages" aria-controls="apprentissages" aria-selected="false" tabindex="-1" class="parcours-tab"><i class="fas fa-lightbulb"></i><span id="parcours-nav-apprentissages">Apprentissages complémentaires</span></button>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcours | Corinne Marsiac</title>
+    <meta name="title-en" content="Career path | Corinne Marsiac">
+    <meta name="description" content="Formations, expériences, certifications et apprentissages de Corinne Marsiac.">
+    <meta name="description-en" content="Corinne Marsiac&#x27;s education, work experience, certifications and additional learning.">
+    <meta name="keywords" content="reconversion numérique, Product Builder No-Code, adoption des outils, IA générative, Salesforce, SaaS B2B, stage, stage no-code, SJT, adoption de l'IA, recette UAT, conduite du changement, Customer Success">
+    <meta name="author" content="Corinne Marsiac">
+    <link rel="canonical" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/">
+    <meta property="og:title" content="Parcours | Corinne Marsiac">
+    <meta property="og:description" content="Formations, expériences, certifications et apprentissages de Corinne Marsiac.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/">
+    <meta property="og:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Parcours | Corinne Marsiac">
+    <meta name="twitter:description" content="Formations, expériences, certifications et apprentissages de Corinne Marsiac.">
+    <meta name="twitter:image" content="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/photo-partage.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="../assets/js/tailwind-config.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <script src="../assets/js/logos.js"></script>
+    <script src="../assets/js/parcours.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+    <script src="../assets/js/site.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+</head>
+<body data-page="parcours" data-root="../" class="antialiased" x-data="Parcours()" @keydown.escape.window="closeCase()" @langchange.window="lang = $event.detail; $nextTick(() => window.refreshIcons())">
+<main id="contenu">
+    
+    <section class="relative pt-40 md:pt-48 pb-12 md:pb-16 px-6 text-center overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-[520px] h-[520px] rounded-full bg-blue-100/60 blur-[120px] pointer-events-none"></div>
+        <div class="absolute -top-20 -right-40 w-[520px] h-[520px] rounded-full bg-violet-100/70 blur-[120px] pointer-events-none"></div>
+        <div class="relative max-w-5xl mx-auto reveal">
+            <div class="label-partie" data-en="My career path">Mon parcours</div>
+            <h1 class="hero-title text-[2.2rem] sm:text-5xl lg:text-[3.1rem] xl:text-[3.6rem] font-[900] text-neutral-900" data-en="My &lt;span class=&quot;brand-gradient&quot;&gt;career path&lt;/span&gt;">Mon <span class="brand-gradient">parcours</span></h1>
+            
+        </div>
+    </section>
+    <section class="px-6 pb-24">
+        <div class="container mx-auto max-w-[1100px]">
+            <div class="flex flex-wrap justify-center gap-3 mb-10" role="tablist" aria-label="Sections du parcours" data-en-aria="Career path sections">
+                <template x-for="t in tabs" :key="t.id">
+                    <button type="button" role="tab" class="tab-btn" :class="tab === t.id ? 'active' : ''" :aria-selected="tab === t.id" @click="tab = t.id; $nextTick(() => window.refreshIcons())" x-text="t.label"></button>
+                </template>
+            </div>
+            <div class="flex justify-end gap-2 mb-6">
+                <button type="button" class="acc-ctl" @click="setAll(true)"><span x-text="ui.expandAll"></span></button>
+                <button type="button" class="acc-ctl" @click="setAll(false)"><span x-text="ui.collapseAll"></span></button>
             </div>
 
-            <!-- Formations -->
-            <div id="formations" class="parcours-block" role="tabpanel" aria-labelledby="tab-formations">
-                <h3 id="parcours-education-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-brand-300">
-                        <i class="fas fa-graduation-cap"></i> Formations
-                    </h3>
-                <div class="relative parcours-card parcours-featured">
-                            <button class="details-trigger w-full text-left open">
-                                <p id="form-sjt-date" class="text-sm text-ink-400">2026–2027 · En cours</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form-sjt-title" class="text-xl font-bold text-white"><span translate="no">Product Builder No-Code</span></h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form-sjt-org" class="font-medium text-ink-300">SJT, Colombes</p>
-                            </button>
-                            <div class="details-content mt-4 open">
-                                <p id="form-sjt-text" class="text-ink-400">Formation préparant à une certification de niveau 6.<br><br>Conception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.</p>
-                            </div>
-                            <a href="https://www.sjt-formation.com/formations/product-builder-no-code#programme" target="_blank" rel="noopener noreferrer" class="inline-flex items-center mt-3 mb-1 px-3 py-1.5 rounded-lg bg-white shadow hover:scale-105 transition duration-300" aria-label="Voir le programme détaillé de la formation Product Builder No-Code sur le site de SJT (nouvel onglet)" data-aria-en="See the detailed No-Code Product Builder programme on the SJT website (new tab)"><img src="{{ '/sjt-logo.webp' | relative_url }}" width="240" height="122" alt="SJT" class="h-8 w-auto"></a>
-                        </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 items-start">
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p id="form-m2i-date" class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form-m2i-title" class="text-xl font-bold text-white">Consultant Fonctionnel Salesforce</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form-m2i-org" class="font-medium text-ink-300">M2i Formation</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form-m2i-text" class="text-ink-400">Formation assurée par EI-Technologies de Cognizant. Analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.</p>
+            <div x-show="tab === 'formations'" x-transition.opacity class="relative border-l-2 border-slate-200 ml-3 md:ml-6 space-y-6">
+                <template x-for="(f, i) in formations" :key="lang + i">
+                    <div class="relative pl-8 md:pl-12">
+                        <span class="absolute -left-[9px] top-9 w-4 h-4 rounded-full border-4 border-white" :class="f.current ? 'bg-brand-gradient shadow-[0_0_0_4px_rgba(99,102,241,.2)]' : 'bg-slate-300'"></span>
+                        <div class="soft-card acc-card">
+                            <button type="button" class="w-full text-left p-7 md:p-9 flex items-start justify-between gap-6 rounded-[2rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400" @click="toggle('formations-' + i)" :aria-expanded="isOpen('formations-' + i).toString()" :aria-controls="'formations-panel-' + i">
+                                <div class="min-w-0"><p class="text-xs font-black uppercase tracking-widest mb-2" :class="f.current ? 'text-blue-600' : 'text-slate-400'" x-text="f.d"></p>
+                                    <h2 class="text-2xl font-[900] tracking-tight text-neutral-900" x-text="f.t"></h2>
+                                    <p class="text-sm font-bold text-violet-600" x-text="f.o"></p></div>
+                                <span class="acc-chevron" :class="isOpen('formations-' + i) ? 'is-open' : ''" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+                            </button><div x-show="isOpen('formations-' + i)" x-collapse :id="'formations-panel-' + i">
+                                <div class="px-7 md:px-9 pb-7 md:pb-9"><p class="text-slate-600 font-medium leading-relaxed" x-text="f.p"></p>
+                                    <a x-show="f.link" :href="f.link" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-sm font-bold text-blue-600 hover:underline"><span x-text="ui.program"></span> <i data-lucide="external-link" class="w-4 h-4"></i></a></div>
                             </div>
                         </div>
-                <div class="relative parcours-card">
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2024</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form4-title" class="text-xl font-bold text-white">Stratégie digitale</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Online Sales Success</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form4-text" class="text-ink-400">
-                                    Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.
-                                </p>
+                    </div>
+                </template>
+            </div>
+
+            <div x-show="tab === 'experiences'" x-cloak x-transition.opacity class="relative border-l-2 border-slate-200 ml-3 md:ml-6 space-y-6">
+                <template x-for="(e, i) in experiences" :key="lang + i">
+                    <div class="relative pl-8 md:pl-12">
+                        <span class="absolute -left-[9px] top-9 w-4 h-4 rounded-full border-4 border-white bg-blue-600"></span>
+                        <div class="soft-card acc-card">
+                            <button type="button" class="w-full text-left p-7 md:p-9 flex items-start justify-between gap-6 rounded-[2rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400" @click="toggle('experiences-' + i)" :aria-expanded="isOpen('experiences-' + i).toString()" :aria-controls="'experiences-panel-' + i">
+                                <div class="min-w-0"><p class="text-xs font-black uppercase tracking-widest text-slate-400 mb-2" x-text="e.d"></p>
+                                    <h2 class="text-2xl font-[900] tracking-tight text-neutral-900" x-text="e.t"></h2>
+                                    <p x-show="e.o" class="text-sm font-bold text-violet-600" x-text="e.o"></p></div>
+                                <span class="acc-chevron" :class="isOpen('experiences-' + i) ? 'is-open' : ''" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+                            </button><div x-show="isOpen('experiences-' + i)" x-collapse :id="'experiences-panel-' + i">
+                                <div class="px-7 md:px-9 pb-7 md:pb-9"><p x-show="e.ctx" class="text-sm text-slate-400 italic font-medium" x-text="e.ctx"></p>
+                                    <ul class="grid md:grid-cols-2 gap-x-6 gap-y-2 mt-5">
+                                        <template x-for="(it, j) in e.items" :key="j">
+                                            <li class="flex items-start gap-3 text-slate-600 font-medium text-[15px]"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2.5 shrink-0"></span><span x-text="it"></span></li>
+                                        </template>
+                                    </ul>
+                                    <div x-show="e.result" class="mt-6 rounded-2xl bg-blue-50 border border-blue-100 px-5 py-4 text-[15px] font-semibold text-neutral-800">
+                                        <span class="text-blue-600 font-black uppercase text-[11px] tracking-widest mr-2" x-text="ui.results"></span><span x-text="e.result"></span>
+                                    </div>
+                                    <button x-show="e.caseStudy" type="button" @click="openCase()" class="mt-5 inline-flex items-center gap-2 px-6 py-3 bg-black text-white rounded-full text-[11px] font-black uppercase tracking-widest btn-gradient-hover transition-all hover:scale-105 text-left">
+                                        <span x-text="ui.caseBtn"></span> <i data-lucide="arrow-right" class="w-4 h-4 shrink-0"></i>
+                                    </button></div>
                             </div>
                         </div>
-                <div class="relative parcours-card">
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2013</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form6-title" class="text-xl font-bold text-white">Formation de Gestionnaire Paie</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form6-school" class="font-medium text-ink-300">IFOCOP</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form6-text" class="text-ink-400">
-                                    Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.
-                                </p>
+                    </div>
+                </template>
+            </div>
+
+            <div x-show="tab === 'certifications'" x-cloak x-transition.opacity class="space-y-6">
+                <template x-for="(c, i) in certifications" :key="lang + i">
+                    <div class="soft-card acc-card">
+                        <button type="button" class="w-full text-left p-7 md:p-9 flex items-start justify-between gap-6 rounded-[2rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400" @click="toggle('certifications-' + i)" :aria-expanded="isOpen('certifications-' + i).toString()" :aria-controls="'certifications-panel-' + i">
+                                <div class="min-w-0"><div class="flex items-start gap-5">
+                                        <img :src="logo(c.o)" :alt="'Logo ' + c.o" loading="lazy" class="w-14 h-14 shrink-0 rounded-2xl border border-slate-200 bg-white p-2 object-contain">
+                                        <div>
+                                            <span class="inline-block text-[11px] font-black uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full mb-2" x-text="c.d"></span>
+                                            <h2 class="text-xl md:text-2xl font-[900] tracking-tight text-neutral-900 leading-snug" x-text="c.t"></h2>
+                                            <p class="text-sm font-bold text-violet-600" x-text="c.o"></p>
+                                        </div>
+                                    </div></div>
+                                <span class="acc-chevron" :class="isOpen('certifications-' + i) ? 'is-open' : ''" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+                            </button><div x-show="isOpen('certifications-' + i)" x-collapse :id="'certifications-panel-' + i">
+                                <div class="px-7 md:px-9 pb-7 md:pb-9"><ul class="grid md:grid-cols-2 gap-x-6 gap-y-2 md:pl-[4.75rem]">
+                                        <template x-for="(it, j) in c.items" :key="j">
+                                            <li class="flex items-start gap-3 text-slate-600 font-medium text-sm"><i data-lucide="check" class="w-4 h-4 text-blue-600 mt-0.5 shrink-0"></i><span x-text="it"></span></li>
+                                        </template>
+                                    </ul></div>
                             </div>
-                        </div>
-                <div class="relative parcours-card">
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2010</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form7-title" class="text-xl font-bold text-white">Master 2 Management</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="form7-school" class="font-medium text-ink-300">Université de Reims</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="form7-text" class="text-ink-400">
-                                    Marketing, techniques de vente, outils qualité, amélioration continue, Supply chain management, analyse de données.
-                                </p>
+                    </div>
+                </template>
+            </div>
+
+            <div x-show="tab === 'apprentissages'" x-cloak x-transition.opacity class="space-y-6">
+                <template x-for="(a, i) in apprentissages" :key="lang + i">
+                    <div class="soft-card acc-card accent-bar">
+                        <button type="button" class="w-full text-left p-7 md:p-9 flex items-start justify-between gap-6 rounded-[2rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-400" @click="toggle('apprentissages-' + i)" :aria-expanded="isOpen('apprentissages-' + i).toString()" :aria-controls="'apprentissages-panel-' + i">
+                                <div class="min-w-0"><div class="flex items-start gap-5">
+                                        <template x-if="a.orgLogo"><img :src="logo(a.orgLogo)" :alt="'Logo ' + a.orgLogo" class="w-16 h-16 shrink-0 rounded-2xl border border-slate-200 bg-white p-2 object-contain"></template>
+                                        <div>
+                                            <div class="flex flex-wrap items-center gap-3 mb-2">
+                                                <p class="text-xs font-black uppercase tracking-widest text-blue-600" x-text="a.d"></p>
+                                                <span x-show="a.level" class="text-[10px] font-black uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full" x-text="a.level"></span>
+                                            </div>
+                                            <h2 class="text-2xl md:text-3xl font-[900] tracking-tight text-neutral-900" x-text="a.t"></h2>
+                                            <p class="text-sm font-bold text-violet-600" x-text="a.o"></p>
+                                        </div>
+                                    </div></div>
+                                <span class="acc-chevron" :class="isOpen('apprentissages-' + i) ? 'is-open' : ''" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+                            </button><div x-show="isOpen('apprentissages-' + i)" x-collapse :id="'apprentissages-panel-' + i">
+                                <div class="px-7 md:px-9 pb-7 md:pb-9"><p x-show="a.intro" class="text-slate-600 font-medium leading-relaxed mb-6" x-text="a.intro"></p>
+                                    <h3 x-show="a.itemsTitle" class="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400 mb-4" x-text="a.itemsTitle"></h3>
+                                    <ul class="grid md:grid-cols-2 gap-3">
+                                        <template x-for="(it, j) in a.items" :key="j">
+                                            <li class="flex items-center gap-3 bg-slate-50 border border-slate-100 rounded-2xl p-4 text-slate-700 font-semibold text-[15px]"><span class="w-2 h-2 rounded-full bg-brand-gradient shrink-0"></span><span x-text="it"></span></li>
+                                        </template>
+                                    </ul>
+                                    <div x-show="a.orgs" class="mt-8">
+                                        <h3 class="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400 mb-4" x-text="ui.orgs"></h3>
+                                        <div class="flex flex-wrap gap-2.5"><template x-for="n in (a.orgs || [])" :key="n"><span class="inline-flex items-center gap-2 pl-2 pr-4 py-1.5 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-700 hover:border-blue-600 transition-colors"><img :src="logo(n)" alt="" loading="lazy" class="w-6 h-6 object-contain rounded-md"><span x-text="n"></span></span></template></div>
+                                    </div>
+                                    <div x-show="a.tools" class="mt-8">
+                                        <h3 class="text-[11px] font-black uppercase tracking-[0.2em] text-slate-400 mb-4" x-text="ui.tools"></h3>
+                                        <div class="flex flex-wrap gap-2.5"><template x-for="n in (a.tools || [])" :key="n"><span class="inline-flex items-center gap-2 pl-2 pr-4 py-1.5 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-700 hover:border-blue-600 transition-colors"><img :src="logo(n)" alt="" loading="lazy" class="w-6 h-6 object-contain rounded-md"><span x-text="n"></span></span></template></div>
+                                    </div>
+                                    <p x-show="a.outro" class="mt-8 text-slate-500 italic font-medium leading-relaxed" x-text="a.outro"></p></div>
                             </div>
-                        </div>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </section>
+</main>
+
+<div x-show="caseOpen" x-cloak class="fixed inset-0 z-[300] flex items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="case-title">
+    <div class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm" @click="closeCase()" x-transition.opacity></div>
+    <div class="relative bg-white rounded-[2.5rem] shadow-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto" x-transition>
+        <div class="sticky top-0 bg-white/95 backdrop-blur px-8 md:px-12 pt-8 pb-5 border-b border-slate-100 flex items-start justify-between gap-6">
+            <div>
+                <p class="text-[11px] font-black uppercase tracking-widest text-blue-600 mb-2" data-en="Detailed case study · ADP France">Cas détaillé · ADP France</p>
+                <h2 id="case-title" class="text-2xl md:text-3xl font-[900] tracking-tight leading-tight" data-en="An end-to-end SaaS implementation: &lt;span class=&quot;brand-gradient&quot;&gt;90% of projects delivered on time&lt;/span&gt;">Un déploiement SaaS de bout en bout : <span class="brand-gradient">90% des projets livrés dans les délais</span></h2>
+            </div>
+            <button type="button" x-ref="caseClose" @click="closeCase()" class="w-11 h-11 shrink-0 rounded-full border border-slate-200 flex items-center justify-center hover:border-blue-600 hover:text-blue-600" aria-label="Fermer" data-en-aria="Close"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+        <div class="px-8 md:px-12 py-8 space-y-8 text-slate-600 font-medium leading-relaxed">
+            <div>
+                <h3 class="text-sm font-black uppercase tracking-widest text-neutral-900 mb-3" data-en="The context">Le contexte</h3>
+                <p data-en="At ADP France, I led SaaS HR &amp; payroll implementation projects for Mid-Market clients. Functional and regulatory requirements came from HR Directors, CFOs and payroll managers, sometimes with third-party integrations (time &amp; attendance systems) to coordinate across several teams and vendors.">Chez ADP France, j'ai piloté des projets de déploiement de solutions SaaS RH & paie pour des clients Mid-Market. Les besoins fonctionnels et réglementaires étaient exprimés par les DRH, DAF et responsables paie, avec parfois des intégrations tierces (GTA) à coordonner entre plusieurs équipes et prestataires.</p>
+            </div>
+            <div>
+                <h3 class="text-sm font-black uppercase tracking-widest text-neutral-900 mb-3" data-en="My actions">Mes actions</h3>
+                <ul class="space-y-3">
+                    <li class="flex gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2.5 shrink-0"></span><span data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;Scoping:&lt;/strong&gt; requirements analysis, functional specifications with Product teams, running the kick-off and steering committees to track priorities and risks."><strong class="text-neutral-900">Cadrage :</strong> analyse des besoins, descriptions fonctionnelles en lien avec les équipes Produit, animation du kick-off et des COPIL pour suivre les priorités et les risques.</span></li>
+                    <li class="flex gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2.5 shrink-0"></span><span data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;Configuration &amp; testing:&lt;/strong&gt; client environment configuration, test cases (expected vs. actual), regression testing and UAT before go-live, with defects tracked and escalated in Jira."><strong class="text-neutral-900">Paramétrage & recette :</strong> paramétrage de l'environnement client, jeux d'essai (attendu vs obtenu), tests de non-régression et UAT avant la mise en production, anomalies suivies et escaladées via Jira.</span></li>
+                    <li class="flex gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2.5 shrink-0"></span><span data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;Go-live &amp; adoption:&lt;/strong&gt; sign-off of the first payroll run before handover to support, remote user training and best-practice guides for internal teams."><strong class="text-neutral-900">Mise en production & adoption :</strong> validation de la première paie avant passation au support, formation à distance des utilisateurs et création de guides de bonnes pratiques pour les équipes internes.</span></li>
+                    <li class="flex gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-600 mt-2.5 shrink-0"></span><span data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;At-risk account management:&lt;/strong&gt; accelerated migration outside the standard process and reinforced support to stabilize the relationship."><strong class="text-neutral-900">Gestion d'un client à risque :</strong> migration accélérée hors processus standard et prise en charge renforcée pour stabiliser la relation.</span></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-sm font-black uppercase tracking-widest text-neutral-900 mb-4" data-en="The results">Les résultats</h3>
+                <div class="grid sm:grid-cols-2 gap-3">
+                    <div class="bg-blue-50 border border-blue-100 rounded-2xl p-5"><p class="text-3xl font-[900] brand-gradient">90%</p><p class="text-sm mt-1" data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;On-time delivery:&lt;/strong&gt; projects delivered on schedule."><strong class="text-neutral-900">Délais :</strong> projets livrés dans les délais.</p></div>
+                    <div class="bg-violet-50 border border-violet-100 rounded-2xl p-5"><p class="text-3xl font-[900] brand-gradient">70%</p><p class="text-sm mt-1" data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;Satisfaction:&lt;/strong&gt; CSAT (France scope)."><strong class="text-neutral-900">Satisfaction :</strong> CSAT (périmètre France).</p></div>
+                    <div class="bg-slate-50 border border-slate-100 rounded-2xl p-5 text-sm" data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;Retention:&lt;/strong&gt; at-risk account migrated with no churn."><strong class="text-neutral-900">Rétention :</strong> migration d'un client à risque menée sans perte de compte.</div>
+                    <div class="bg-slate-50 border border-slate-100 rounded-2xl p-5 text-sm" data-en="&lt;strong class=&quot;text-neutral-900&quot;&gt;Autonomy:&lt;/strong&gt; best-practice guides shared to boost internal team efficiency."><strong class="text-neutral-900">Autonomie :</strong> guides de bonnes pratiques partagés pour renforcer l'efficacité des équipes internes.</div>
                 </div>
             </div>
-
-            <!-- Expériences -->
-            <div id="experiences" class="parcours-block" role="tabpanel" aria-labelledby="tab-experiences" hidden>
-                <h3 id="parcours-exp-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-accent-400">
-                        <i class="fas fa-briefcase"></i> Expériences
-                    </h3>
-                <div class="space-y-6 border-l-2 border-ink-700 pl-8 ml-2">
-                <div class="relative parcours-card">
-                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p id="exp-new2-date" class="text-sm text-ink-400">01/2024 - 07/2026</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp-new2-title" class="text-xl font-bold text-white">Projet entrepreneurial : marque d'accessoires éco-responsables pour femmes</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp-new2-li1">Analyse de la <strong>faisabilité</strong> du projet et définition de la <strong>stratégie commerciale</strong></li>
-                                    <li id="exp-new2-li2">Conception des designs, choix des matériaux, <strong>recherche de fournisseurs et prototypage</strong></li>
-                                    <li id="exp-new2-li3">Formation en <strong>stratégie digitale</strong> (SEO/SEA, Google Ads, site WordPress) et Online Sales Success (2024)</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">02/2022 - 11/2023</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp1-title" class="text-xl font-bold text-white">Payroll Implementation Project Manager</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">ADP France, Nanterre</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="exp1-desc" class="text-sm text-ink-400 italic mb-2">Leader mondial des solutions de gestion de la paie et des ressources humaines, ADP accompagne plus de 1 million de clients dans plus de 140 pays, de la PME aux grandes entreprises internationales.</p>
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp1-li1"><strong>Analyse des besoins</strong> des clients</li>
-                                    <li id="exp1-li2"><strong>Rédaction des spécifications techniques</strong></li>
-                                    <li id="exp1-li3">Animation de <strong>comités de projet</strong></li>
-                                    <li id="exp1-li4"><strong>Paramétrage</strong> des portails clients</li>
-                                    <li id="exp1-li5"><strong>Testing, mise en production</strong>, suivi post-déploiement</li>
-                                    <li id="exp1-li6"><strong>Onboarding des utilisateurs, formations à distance</strong></li>
-                                    <li id="exp1-li7">Gestion du backlog client suivant le <strong>SLA</strong></li>
-                                    <li id="exp1-res" class="font-semibold text-green-400">Résultats : 90% des projets livrés dans les délais, CSAT de 70% (Périmètre France)</li>
-                                </ul>
-                                <button id="open-modal-button" class="mt-4 inline-flex items-center gap-2 text-accent-400 hover:text-white font-semibold transition duration-300"><i class="fas fa-circle-info"></i><span id="reussite-btn">Voir le cas détaillé : un déploiement SaaS de bout en bout</span></button>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">09/2014 - 01/2022</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp2-title" class="text-xl font-bold text-white">Local Payroll Account Manager</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">ADP France, Nanterre</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="exp2-desc" class="text-sm text-ink-400 italic mb-2">Leader mondial des solutions de gestion de la paie et des ressources humaines, ADP accompagne plus de 1 million de clients dans plus de 140 pays, de la PME aux grandes entreprises internationales.</p>
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp2-li1"><strong>Production mensuelle</strong> de 400 paies multi-conventions</li>
-                                    <li id="exp2-li2"><strong>Onboarding</strong> des utilisateurs</li>
-                                    <li id="exp2-li3"><strong>Support expert et customer care</strong></li>
-                                    <li id="exp2-li4"><strong>Suivi proactif</strong> clients via des monthly review et <strong>QBR</strong></li>
-                                    <li id="exp2-li5"><strong>Upsell/cross-sell</strong> => MRR</li>
-                                    <li id="exp2-li6">Prestations <strong>add-ons/out-of-scope</strong> => <strong>MRR</strong></li>
-                                    <li id="exp2-res" class="font-semibold text-green-400">Résultats : Transformation d'un détracteur en promoteur, 100k€ de crédits URSSAF récupérés.</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">09/2013 - 08/2014</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp3-title" class="text-xl font-bold text-white">Gestionnaire paie</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Nibelis, Levallois-Perret</p>
-                            </button>
-                             <div class="details-content mt-4">
-                                <p id="exp3-desc" class="text-sm text-ink-400 italic mb-2">Éditeur français de solutions SaaS dédiées à la gestion de la paie et des RH, Nibelis accompagne plusieurs milliers d’entreprises dans la digitalisation et la conformité de leurs processus RH.</p>
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp3-li1">Gestion d’un portefeuille de 300 paies</li>
-                                    <li id="exp3-li2"><strong>Customer care et support de premier niveau</strong> auprès des clients</li>
-                                    <li id="exp3-li3"><strong>Vulgarisation des sujets</strong> réglementaires auprès d’interlocuteurs non spécialistes</li>
-                                    <li id="exp3-li4">Suivi proactif des demandes clients</li>
-                                    <li id="exp3-li5"><strong>Remontée des feedbacks</strong></li>
-                                    <li id="exp3-li6"><strong>Paramétrage de base et mise à jour de la solution</strong></li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">04/2013 - 07/2013</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp4-title" class="text-xl font-bold text-white">Assistante RH</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Marchal Levage – Groupe Bovis, Conflans-Sainte-Honorine</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="exp4-desc" class="text-sm text-ink-400 italic mb-2">Entreprise spécialisée dans le levage, la manutention lourde et le transport exceptionnel, intégrée au Groupe Bovis, acteur majeur du déménagement industriel et de la logistique technique en France et en Europe.</p>
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp4-li1">Recueil, fiabilisation et transmission de données sociales</li>
-                                    <li id="exp4-li2"><strong>Suivi individualisé</strong> des collaborateurs</li>
-                                    <li id="exp4-li3">Collaboration transversale avec le Directeur de site, la DAF, la Paie et la Comptabilité</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <div class="absolute -left-[38px] top-7 w-4 h-4 bg-brand-500 rounded-full border-4 border-ink-900"></div>
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">09/2011 - 06/2012</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp5-title" class="text-xl font-bold text-white">Conseillère bancaire à distance</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Crédit Agricole Nord Est, Reims</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <p id="exp5-desc" class="text-sm text-ink-400 italic mb-2">Banque coopérative régionale, filiale du groupe Crédit Agricole, le CANE compte plus de 4000 collaborateurs et accompagne particuliers, professionnels et entreprises sur l’ensemble des besoins bancaires et financiers.</p>
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp5-li1"><strong>Traitement des demandes des clients</strong></li>
-                                    <li id="exp5-li2">Conseil et vente de produits bancaires</li>
-                                    <li id="exp5-li3"><strong>Détection d’opportunités de cross-sell et d’upsell</strong></li>
-                                    <li id="exp5-li4"><strong>Contrôle des pièces pour conformité</strong></li>
-                                    <li id="exp5-li5">Suivi administratif et mise à jour des dossiers clients</li>
-                                </ul>
-                            </div>
-                        </div>
-                </div>
-            </div>
-
-            <!-- Certifications -->
-            <div id="certifications" class="parcours-block" role="tabpanel" aria-labelledby="tab-certifications" hidden>
-                <h3 id="parcours-formation-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-brand-300">
-                        <i class="fas fa-certificate"></i> Certifications
-                    </h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p id="cert-google-date" class="text-sm text-ink-400">2026</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="cert-google-title" class="text-xl font-bold text-white">Google AI Essentials & Google AI</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="cert-google-org" class="font-medium text-ink-300">Google</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="cert-google-li1">IA générative et prompting</li>
-                                    <li id="cert-google-li2">Utilisation responsable de l'IA</li>
-                                    <li id="cert-google-li3">Gains de productivité au quotidien</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p id="cert-sf-admin-date" class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="cert-sf-admin-title" class="text-xl font-bold text-white">Salesforce Certified Platform Administrator</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="cert-sf-admin-org" class="font-medium text-ink-300">Salesforce</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="cert-sf-admin-li1">Configuration et administration de la plateforme CRM</li>
-                                    <li id="cert-sf-admin-li2">Objets, champs, sécurité et accès</li>
-                                    <li id="cert-sf-admin-li3">Automatisation des processus</li>
-                                    <li id="cert-sf-admin-li4">Rapports et tableaux de bord</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p id="cert-sf-agentforce-date" class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="cert-sf-agentforce-title" class="text-xl font-bold text-white">Salesforce Certified Agentforce Specialist</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="cert-sf-agentforce-org" class="font-medium text-ink-300">Salesforce</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="cert-sf-agentforce-li1">Agents IA et IA générative dans Salesforce</li>
-                                    <li id="cert-sf-agentforce-li2">Prompt Builder et cas d'usage</li>
-                                    <li id="cert-sf-agentforce-li3">Confiance et usage responsable de l'IA</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p id="cert-gf-date" class="text-sm text-ink-400">2026</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="cert-gf-title" class="text-xl font-bold text-white">Digital Customer Success 2.0 & Customer Service Management</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="cert-gf-org" class="font-medium text-ink-300">Generation France</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="cert-gf-li1">Customer care digital</li>
-                                    <li id="cert-gf-li2">Customer Success 2.0</li>
-                                    <li id="cert-gf-li3">Management de la relation client</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form1-title" class="text-xl font-bold text-white">Customer Success Manager Bootcamp</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Kare School</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="form1-li1">Stratégies d’onboarding, d’adoption, de rétention et d’expansion</li>
-                                    <li id="form1-li2">Suivi et analyse des KPIs : NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR</li>
-                                    <li id="form1-li3">Identification et activation des leviers de croissance : upsell, cross-sell, renouvellement, parrainage</li>
-                                    <li id="form1-li4">Outils opérationnels : personas, Customer Journey Maps, Health Scores et playbooks</li>
-                                    <li id="form1-li5">Workflows d’automatisation pour améliorer l’efficacité et l’expérience client</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                          <button class="details-trigger w-full text-left">
-                              <p class="text-sm text-ink-400">2025</p>
-                              <div class="flex justify-between items-center">
-                                  <h4 id="form3-title" class="text-xl font-bold text-white">Certified Customer Success Manager Level 1</h4>
-                                  <i class="fas fa-chevron-down chevron"></i>
-                              </div>
-                              <p class="font-medium text-ink-300">SuccessHacker</p>
-                          </button>
-                          <div class="details-content mt-4">
-                              <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                  <li id="form3-li1">Structuration du rôle de CSM dans l'organisation</li>
-                                  <li id="form3-li2">Mise en place d'un onboarding client efficace</li>
-                                  <li id="form3-li3">Prévention du churn & gestion des risques</li>
-                                  <li id="form3-li4">Création de plan de succès client et suivi de l'adoption</li>
-                              </ul>
-                          </div>
-                      </div>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form-intercom-title" class="text-xl font-bold text-white">Intercom Fundamentals for Support Agents</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Intercom Academy</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="form-intercom-li1">Support client</li>
-                                    <li id="form-intercom-li2">Communication Client multicanal</li>
-                                    <li id="form-intercom-li3">Chatbots</li>
-                                    <li id="form-intercom-li4">Automatisation via macros</li>
-                                    <li id="form-intercom-li5">Service Clientèle</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2025</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form-intercom-manager-title" class="text-xl font-bold text-white">Intercom Fundamentals for Support Managers</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">Intercom Academy</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="form-intercom-manager-li1">Support client</li>
-                                    <li id="form-intercom-manager-li2">Hiérarchiser la charge de travail</li>
-                                    <li id="form-intercom-manager-li3">Accords de niveau de service (SLA)</li>
-                                    <li id="form-intercom-manager-li4">Automatisation via macros</li>
-                                    <li id="form-intercom-manager-li5">Efficacité organisationnelle</li>
-                                    <li id="form-intercom-manager-li6">Communication Client multicanal</li>
-                                </ul>
-                            </div>
-                        </div>
-                <div class="relative parcours-card">
-                             <button class="details-trigger w-full text-left">
-                                <p class="text-sm text-ink-400">2022</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="form5-title" class="text-xl font-bold text-white">Certificat de Gestion de projet</h4>
-                                     <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p class="font-medium text-ink-300">UNOW</p>
-                            </button>
-                            <div class="details-content mt-4">
-                                <ul id="form5-text" class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="form5-li1">Planification</li>
-                                    <li id="form5-li2">Gestion des risques</li>
-                                    <li id="form5-li3">Prévisions</li>
-                                    <li id="form5-li4">SWOT</li>
-                                    <li id="form5-li5">PDCA</li>
-                                    <li id="form5-li6">Matrice RACI</li>
-                                </ul>
-                            </div>
-                        </div>
-                </div>
-            </div>
-
-            <!-- Apprentissages complémentaires -->
-            <div id="apprentissages" class="parcours-block" role="tabpanel" aria-labelledby="tab-apprentissages" hidden>
-                <h3 id="parcours-learning-title" class="text-2xl font-semibold mb-6 flex items-center gap-3 text-accent-400">
-                        <i class="fas fa-lightbulb"></i> Apprentissages complémentaires
-                    </h3>
-                <div class="relative parcours-card">
-                            <button class="details-trigger w-full text-left open">
-                                <p id="exp-new1-date" class="text-sm text-ink-400">06/2026 - à ce jour</p>
-                                <div class="flex justify-between items-center">
-                                    <h4 id="exp-new1-title" class="text-xl font-bold text-white">Montée en compétences vers les métiers du numérique</h4>
-                                    <i class="fas fa-chevron-down chevron"></i>
-                                </div>
-                                <p id="exp-new1-org" class="font-medium text-ink-300">Autoformation et ateliers</p>
-                            </button>
-                            <div class="details-content mt-4 open">
-                                <ul class="list-disc list-inside text-ink-400 space-y-2">
-                                    <li id="exp-new1-li1"><strong>IA générative et prompting</strong> : parcours Google AI (Coursera)</li>
-                                    <li id="exp-new1-li2">Ateliers et parcours : <strong>Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds</strong></li>
-                                    <li id="exp-new1-li3">Prise en main des <strong>outils no-code</strong> (Lovable) et de l'automatisation</li>
-                                    <li id="exp-new1-li4">Veille technologique IA et no-code</li>
-                                </ul>
-                            </div>
-                        </div>
-            </div>
-        </section>
+        </div>
+    </div>
+</div>
+</body>
+</html>

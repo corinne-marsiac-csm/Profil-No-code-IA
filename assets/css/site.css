@@ -1,155 +1,100 @@
-    body {
-        font-family: 'Poppins', sans-serif;
-        /* Base sombre en CSS pur : reste lisible même si les utilitaires Tailwind ne sont pas chargés */
-        background-color: #0B0B2E;
-        color: #DADAF6;
-        /* Halos violet et bleu de la bannière LinkedIn */
-        background-image:
-            radial-gradient(900px 520px at 8% -6%, rgba(81, 19, 203, 0.42), transparent 70%),
-            radial-gradient(820px 480px at 98% 0%, rgba(9, 38, 181, 0.46), transparent 70%);
-        background-repeat: no-repeat;
-    }
-    /* Vignettes d'outils : fond lavande clair pour que les logos restent lisibles */
-    .tool-tile { background: #E8E6F8; border: 1px solid rgba(255, 255, 255, 0.25); }
-    .tool-tile .tool-name { color: #2E187D; }
-    /* Pastilles : lavande + texte violet foncé, comme sur la bannière */
-    .keyword-pill {
-        background: #CEC5E7 !important;
-        color: #2E187D !important;
-        font-weight: 600;
-    }
-    /* Icônes: état par défaut pour éviter le flash */
-    #theme-toggle-dark-icon, #theme-toggle-dark-icon-mobile { display: none; }
-    
-    .text-gradient {
-        background: linear-gradient(to right, #47C4ED, #B9A4F5);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-    .btn-primary {
-        background: linear-gradient(90deg, #4837B7 0%, #5113CB 45%, #0926B5 100%);
-        border: 1px solid rgba(255, 255, 255, 0.16);
-    }
-    .btn-secondary {
-        background: rgba(44, 46, 110, 0.5);
-        border: 1px solid #4D5192;
-    }
-    .fade-in {
-        opacity: 0;
-        transform: translateY(20px);
-        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-    }
-    .fade-in.visible {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    /* Styles pour la barre de défilement */
-    ::-webkit-scrollbar { width: 8px; }
-    .dark ::-webkit-scrollbar-track { background: #17174F; }
-    .dark ::-webkit-scrollbar-thumb { background: #5113CB; }
-    .dark ::-webkit-scrollbar-thumb:hover { background: #6A2FE6; }
-    
-    /* Styles pour les menus déroulants */
-    .details-content {
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height 0.5s ease-in-out, opacity 0.3s ease-in-out;
-        opacity: 0;
-    }
-    .details-content.open {
-        max-height: 1200px; /* Hauteur suffisante pour le contenu */
-        opacity: 1;
-    }
-    .details-trigger .chevron {
-        transition: transform 0.3s ease-in-out;
-    }
-    .details-trigger.open .chevron {
-        transform: rotate(180deg);
-    }
+/* Portfolio Corinne Marsiac - style inspiré de Care & Success (version claire) */
+[x-cloak] { display: none !important; }
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; width: 100%; background-color: #fff; font-family: 'Plus Jakarta Sans', sans-serif; color: #171717; }
 
-    /* Animation pour les pastilles de mots-clés */
-    @keyframes float {
-        0% { transform: translateY(0px); }
-        50% { transform: translateY(-8px); }
-        100% { transform: translateY(0px); }
-    }
-    .keyword-pill {
-        animation: float 6s ease-in-out infinite;
-    }
+.brand-gradient {
+    background: linear-gradient(to right, #2563eb, #6366f1, #a855f7);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.bg-brand-gradient { background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); }
+.btn-gradient-hover:hover { background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); border-color: transparent; }
 
-    /* Styles pour le graphique NPS */
-    .nps-circle-progress {
-        transition: stroke-dashoffset 2s ease-out;
-        stroke-linecap: round;
-    }
-    /* Hide scrollbar for carousel */
-    #book-carousel-container::-webkit-scrollbar, #portfolio-carousel-container::-webkit-scrollbar {
-        display: none;
-    }
-    #book-carousel-container, #portfolio-carousel-container {
-        -ms-overflow-style: none;  /* IE and Edge */
-        scrollbar-width: none;  /* Firefox */
-        scroll-snap-type: x mandatory; /* Ajout pour un défilement fluide */
-    }
+#scroll-progress {
+    position: fixed; top: 0; left: 0; height: 5px; width: 0%; z-index: 2000;
+    background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); transition: width .1s ease-out;
+}
+.reveal { opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(.22,1,.36,1); }
+.reveal-visible { opacity: 1; transform: translateY(0); }
+.hero-title { line-height: 1.08; letter-spacing: -0.04em; }
 
-    #portfolio-carousel-container > * {
-        scroll-snap-align: center; /* Aligne chaque élément au centre */
-    }
+.label-partie {
+    display: inline-block; background-color: #2563eb; color: #fff; padding: .6rem 1.75rem; border-radius: 9999px;
+    font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .15em;
+    box-shadow: 0 4px 15px rgba(37,99,235,.25); margin-bottom: 2rem;
+}
 
-    /* Styles pour le template d'onboarding dans la modale */
-    #onboarding-modal-content {
-        font-family: 'Inter', sans-serif;
-    }
-    #onboarding-modal-content .card {
-        background-color: #0F0F3B; /* fond sombre des modales */
-        border-radius: 0.75rem;
-        border: 1px solid #2C2E6E;
-    }
-    #onboarding-modal-content h1, #onboarding-modal-content h2, #onboarding-modal-content h3 {
-        font-weight: 700;
-    }
-    #onboarding-modal-content .nav-link-active {
-        background-color: #2C2E6E;
-        color: #47C4ED; /* accent cyan */
-        font-weight: 600;
-    }
+/* Navigation */
+.nav-link { position: relative; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: .25em; color: #737373; transition: color .2s; padding: .5rem 0; }
+.nav-link:hover { color: #2563eb; }
+.nav-link.active { color: #2563eb; }
+.nav-link.active::after { content: ''; position: absolute; left: 0; right: .25em; bottom: -2px; height: 3px; border-radius: 9999px; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); }
 
-    /* Styles pour les points de navigation du carrousel */
-    .carousel-dot {
-        width: 10px;
-        height: 10px;
-        border-radius: 50%;
-        background-color: #4D5192;
-        transition: background-color 0.3s, transform 0.3s;
-        cursor: pointer;
-    }
-    .carousel-dot:hover {
-        transform: scale(1.2);
-    }
-    .carousel-dot.active {
-        background-color: #47C4ED; /* accent cyan */
-        transform: scale(1.2);
-    }
+/* Colibri */
+@keyframes colibri-arrival-hero {
+    0% { transform: translate(-100vw, -100vh) scale(0.3) rotate(-30deg); opacity: 0; }
+    100% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 1; }
+}
+@keyframes colibri-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+.animate-arrival-hero { animation: colibri-arrival-hero 4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-float { animation: colibri-float 5s ease-in-out infinite; }
+.colibri-interaction { filter: drop-shadow(0 20px 40px rgba(37, 99, 235, 0.2)); }
 
-/* Multipages : entrée de menu de la page en cours */
-.nav-active { color: #47C4ED !important; font-weight: 600; }
+/* Roue du cycle projet */
+.cycle-wheel { filter: drop-shadow(0 30px 50px rgba(99, 102, 241, .25)); }
+.cycle-seg { cursor: pointer; transition: transform .3s cubic-bezier(.2,1,.3,1), filter .3s; transform-origin: 200px 200px; outline: none; }
+.cycle-seg:hover, .cycle-seg:focus-visible { transform: scale(1.04); filter: brightness(1.08); }
+.cycle-center { cursor: pointer; transition: transform .3s ease; transform-origin: 200px 200px; }
+.cycle-center:hover { transform: scale(1.03); }
+@keyframes wheel-in { from { transform: rotate(-60deg) scale(.85); opacity: 0; } to { transform: none; opacity: 1; } }
+.wheel-in { animation: wheel-in 1.4s cubic-bezier(.16,1,.3,1) both; }
 
-/* Page Parcours : onglets, cartes et formation mise en avant */
-.parcours-tabs { position: static; z-index: 40; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin: -2rem 0 1rem; padding: .5rem 0; }
-.parcours-tab { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1.15rem; border-radius: 9999px; border: 1px solid #2C2E6E; background: rgba(11, 11, 46, .85); backdrop-filter: blur(8px); color: #C4C6EA; font-weight: 600; transition: color .3s, border-color .3s, transform .3s; }
-.parcours-tab:hover { color: #fff; border-color: #47C4ED; transform: translateY(-2px); }
-.parcours-block { margin-top: 2.5rem; scroll-margin-top: 6rem; }
-.parcours-card { background: rgba(23, 23, 79, .5); border: 1px solid rgba(44, 46, 110, .6); border-radius: 1rem; padding: 1.25rem 1.5rem; transition: transform .3s, border-color .3s, box-shadow .3s; }
-.parcours-card:hover { transform: translateY(-3px); border-color: rgba(71, 196, 237, .7); box-shadow: 0 12px 30px -12px rgba(71, 196, 237, .35); }
-.parcours-featured { border: 1px solid transparent; background: linear-gradient(#17174F, #17174F) padding-box, linear-gradient(90deg, #6A2FE6, #47C4ED) border-box; border-radius: 1.25rem; padding: 1.75rem 2rem; box-shadow: 0 20px 45px -20px rgba(106, 47, 230, .6); }
-.parcours-featured h4 { font-size: 1.6rem; }
-@media (max-width: 640px) { .parcours-tab { padding: .45rem .85rem; font-size: .9rem; } .parcours-featured { padding: 1.25rem 1.25rem; } }
-.parcours-card .details-content:not(.open) { margin-top: 0; }
-.parcours-tab { font: inherit; font-weight: 600; cursor: pointer; }
-.parcours-tab.is-active { color: #fff; border-color: transparent; background: linear-gradient(90deg, #6A2FE6, #2F5BEA); box-shadow: 0 8px 24px -10px rgba(106, 47, 230, .8); }
-.parcours-tab:focus-visible { outline: 2px solid #47C4ED; outline-offset: 3px; }
-.parcours-block[hidden] { display: none; }
+/* Cartes */
+.soft-card {
+    background: #fff; border: 1px solid #e2e8f0; border-radius: 2rem;
+    box-shadow: 0 20px 40px -24px rgba(15,23,42,.12); transition: all .3s ease;
+}
+.soft-card-hover:hover { transform: translateY(-5px); border-color: rgba(37,99,235,.35); box-shadow: 0 24px 48px -20px rgba(37,99,235,.2); }
+.accent-bar { position: relative; overflow: hidden; }
+.accent-bar::before {
+    content: ''; position: absolute; top: 0; left: 0; width: 6px; height: 100%;
+    background: linear-gradient(to bottom, #2563eb, #6366f1, #a855f7);
+}
 
-/* Compétences : savoir-être sur 4 colonnes seulement quand les libellés tiennent (>= 1280 px) */
-@media (min-width: 1280px) { #soft-skills .soft-skills-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tab-btn {
+    padding: .85rem 1.5rem; border-radius: 9999px; font-size: 11px; font-weight: 900; text-transform: uppercase;
+    letter-spacing: .15em; color: #64748b; background: #fff; border: 1px solid #e2e8f0; transition: all .3s ease;
+}
+.tab-btn:hover { color: #2563eb; border-color: #2563eb; }
+.tab-btn.active { color: #fff; border-color: transparent; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); box-shadow: 0 8px 20px -6px rgba(99,102,241,.45); }
 
+.tool-tile {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem;
+    width: 96px; height: 96px; border-radius: 1.25rem; background: #fff; border: 1px solid #e2e8f0;
+    font-size: 11px; font-weight: 700; color: #475569; text-align: center; line-height: 1.15; padding: .5rem;
+    transition: all .25s ease;
+}
+.tool-tile img { width: 34px; height: 34px; object-fit: contain; }
+.tool-tile:hover { border-color: #2563eb; color: #2563eb; transform: translateY(-4px); box-shadow: 0 12px 24px -12px rgba(37,99,235,.35); }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .animate-arrival-hero, .animate-float, .wheel-in { animation: none; }
+}
+
+/* Bouton de langue FR / EN */
+.lang-toggle { display: inline-flex; align-items: center; padding: 3px; border-radius: 9999px; background: #fff; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px -6px rgba(15,23,42,.15); cursor: pointer; transition: border-color .2s; }
+.lang-toggle:hover { border-color: #6366f1; }
+.lang-toggle:focus-visible { outline: 3px solid rgba(99,102,241,.45); outline-offset: 2px; }
+.lang-toggle span { padding: .4rem .75rem; border-radius: 9999px; font-size: 10px; font-weight: 900; letter-spacing: .15em; color: #64748b; transition: all .25s ease; }
+.lang-toggle span.is-active { color: #fff; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); box-shadow: 0 4px 10px -4px rgba(99,102,241,.6); }
+
+/* Accordéon du parcours */
+.acc-card { transition: border-color .3s ease, box-shadow .3s ease; }
+.acc-card:hover { border-color: rgba(37,99,235,.35); box-shadow: 0 24px 48px -20px rgba(37,99,235,.2); }
+.acc-chevron { width: 2.5rem; height: 2.5rem; flex-shrink: 0; border-radius: 9999px; display: flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0; color: #64748b; background: #fff; transition: all .3s ease; }
+.acc-card:hover .acc-chevron { border-color: #2563eb; color: #2563eb; }
+.acc-chevron.is-open { transform: rotate(180deg); color: #fff; border-color: transparent; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); }
+.acc-ctl { padding: .5rem 1rem; border-radius: 9999px; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: .15em; color: #64748b; border: 1px solid #e2e8f0; background: #fff; transition: all .2s; }
+.acc-ctl:hover { color: #2563eb; border-color: #2563eb; }
