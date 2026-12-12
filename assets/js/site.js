@@ -6,7 +6,7 @@
 // Les traductions sont écrites à la main : pas de traduction automatique, pour garder
 // les termes métier exacts (Customer Success, Onboarding, UAT, go-live, SLA, Churn...).
 (function () {
-    const COLIBRI = 'https://lh3.googleusercontent.com/d/1ZKwRL-c7yJCE-H8-ZbH1jt_RStqn-Svq';
+    const COLIBRI = (document.body.dataset.root || '') + 'icon-192.png';   // colibri hébergé sur le site (plus fiable que Google Drive)
     const CV = 'https://corinne-marsiac-csm.github.io/Profil-No-code-IA/assets/cv/CV_Corinne_MARSIAC_PRODUCT_BUILDER_NOCODE_IA.pdf';
     const LANG_KEY = 'cm-portfolio-lang';
     const body = document.body;
