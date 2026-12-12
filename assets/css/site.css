@@ -104,3 +104,8 @@ body { overflow-x: hidden; width: 100%; background-color: #fff; font-family: 'Pl
 .faq-item summary:focus-visible { outline: 3px solid rgba(99,102,241,.45); outline-offset: 2px; border-radius: 2rem; }
 .faq-item[open] .acc-chevron { transform: rotate(180deg); color: #fff; border-color: transparent; background: linear-gradient(to right, #2563eb, #6366f1, #a855f7); }
 .faq-item:hover { border-color: rgba(37,99,235,.35); }
+
+/* Signature du pied de page : « Intelligence Artificielle & Care » */
+.signature { letter-spacing: .02em; }
+.signature-care { font-variant: small-caps; font-weight: 800; letter-spacing: .06em; background: linear-gradient(to right, #6366f1, #a855f7); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.signature-care--plain { font-variant: normal; letter-spacing: 0; font-weight: 700; }

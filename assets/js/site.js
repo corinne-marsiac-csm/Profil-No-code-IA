@@ -30,10 +30,14 @@
         { id: 'projet', href: 'projet/index.html', fr: 'Projet', en: 'Project' },
         { id: 'competences', href: 'competences/index.html', fr: 'Compétences', en: 'Skills' }
     ];
+    const careTag = (cls) => `<span class="signature-care ${cls}" translate="no">Care</span>`;
     const brand = (size) => `
         <a href="${root}index.html" class="flex items-center gap-2 ${size} font-[900] tracking-tight min-w-0" aria-label="Corinne Marsiac - Accueil" data-en-aria="Corinne Marsiac - Home">
             <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="w-8 h-8 sm:w-10 sm:h-10 object-contain shrink-0">
-            <span class="whitespace-nowrap"><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
+            <span class="flex flex-col leading-tight min-w-0">
+                <span class="whitespace-nowrap"><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
+                <span class="signature whitespace-nowrap text-[10px] sm:text-xs font-semibold text-neutral-500 tracking-normal"${en('Artificial Intelligence &amp; ' + careTag('signature-care--plain'))}>Intelligence Artificielle &amp; ${careTag('signature-care--plain')}</span>
+            </span>
         </a>`;
     const langToggle = (extra = '') => `
         <button type="button" class="lang-toggle ${extra}" aria-label="Switch the site to English">
@@ -72,7 +76,13 @@
     footer.className = 'py-16 bg-white border-t border-neutral-100 px-6';
     footer.innerHTML = `
         <div class="container mx-auto max-w-[1440px] flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left">
-            ${brand('text-2xl')}
+            <a href="${root}index.html" class="flex flex-col items-center lg:items-start gap-1.5" aria-label="Corinne Marsiac - Accueil" data-en-aria="Corinne Marsiac - Home">
+                <span class="flex items-center gap-2 text-2xl font-[900] tracking-tight">
+                    <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="w-10 h-10 object-contain shrink-0">
+                    <span class="whitespace-nowrap"><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
+                </span>
+                <span class="signature text-sm font-semibold text-neutral-500"${en('Artificial Intelligence &amp; <span class="signature-care" translate="no">Care</span>')}>Intelligence Artificielle &amp; <span class="signature-care" translate="no">Care</span></span>
+            </a>
             <div class="flex flex-wrap justify-center gap-6 text-sm font-bold text-neutral-500">
                 ${links.map(l => `<a href="${root}${l.href}" class="hover:text-blue-600 transition-colors"${en(l.en)}>${l.fr}</a>`).join('')}
                 <a href="${root}contact/index.html" class="hover:text-blue-600 transition-colors">Contact</a>
