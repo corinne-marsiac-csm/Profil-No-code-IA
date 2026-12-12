@@ -172,8 +172,18 @@
 
     // Termes métier protégés de la traduction automatique du navigateur (Chrome, Edge...) :
     // ils restent tels quels quel que soit l'outil de traduction utilisé par le visiteur.
-    const PROTECTED = ['Product Builder No-Code', 'No-Code Product Builder', 'Customer Success', 'Customer Care', 'Onboarding'];
-    const termRe = new RegExp('(' + PROTECTED.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
+    const PROTECTED = [
+        // Termes métier
+        'Product Builder No-Code', 'No-Code Product Builder', 'Customer Success', 'Customer Care', 'Onboarding',
+        // Outils, plateformes et projets (noms propres : jamais traduits, ex. Perplexity ≠ « perplexité »)
+        'Salesforce', 'Agentforce', 'HubSpot', 'Zendesk', 'Intercom', 'Siebel', 'Jira', 'Confluence', 'Notion', 'Slack', 'Microsoft Office',
+        'Google Workspace', 'Google Forms', 'Google AI', 'Miro', 'ChatGPT', 'Claude', 'Gemini', 'Copilot', 'Perplexity', 'Mistral Vibe', 'Mistral',
+        'Lovable', 'Make', 'Airtable', 'Softr', 'Chatbase', 'Jotform', 'Figma', 'Webflow', 'Power BI', 'Canva', 'Adobe Express', 'Calendly',
+        'Midjourney', 'DALL·E', 'Kling AI', 'ElevenLabs', 'BloomBird', 'SheBuilds', 'WordPress', 'Google Ads', 'Coursera',
+        // Organismes
+        'Alegria.academy', 'Social Builder', 'Edflex', 'IBM SkillsBuild', 'Kokoroe', 'Kare School', 'SuccessHacker', 'UNOW', 'Generation France', 'SJT'
+    ].sort((a, b) => b.length - a.length);   // les plus longs d'abord (« Mistral Vibe » avant « Mistral »)
+    const termRe = new RegExp('(?<![\\p{L}\\p{N}])(' + PROTECTED.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
     function protectTerms() {
         const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
             acceptNode(n) {
