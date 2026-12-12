@@ -31,9 +31,9 @@
         { id: 'competences', href: 'competences/index.html', fr: 'Compétences', en: 'Skills' }
     ];
     const brand = (size) => `
-        <a href="${root}index.html" class="flex items-center gap-2 ${size} font-[900] tracking-tight" aria-label="Corinne Marsiac - Accueil" data-en-aria="Corinne Marsiac - Home">
-            <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="w-10 h-10 object-contain">
-            <span><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
+        <a href="${root}index.html" class="flex items-center gap-2 ${size} font-[900] tracking-tight min-w-0" aria-label="Corinne Marsiac - Accueil" data-en-aria="Corinne Marsiac - Home">
+            <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="w-8 h-8 sm:w-10 sm:h-10 object-contain shrink-0">
+            <span class="whitespace-nowrap"><span class="text-neutral-900">Corinne</span> <span class="brand-gradient">Marsiac</span></span>
         </a>`;
     const langToggle = (extra = '') => `
         <button type="button" class="lang-toggle ${extra}" aria-label="Switch the site to English">
@@ -46,11 +46,11 @@
         <a href="#contenu" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[3000] focus:bg-white focus:px-4 focus:py-2 focus:rounded-full focus:shadow"${en('Skip to content')}>Aller au contenu</a>
         <nav id="site-nav" class="fixed top-0 w-full z-[100] transition-all duration-500 bg-transparent py-6">
             <div class="container mx-auto px-6 lg:px-12 flex items-center justify-between max-w-[1440px]">
-                ${brand('text-xl md:text-2xl')}
+                ${brand('text-base sm:text-xl md:text-2xl')}
                 <div class="hidden lg:flex items-center gap-9">
                     ${links.map(l => `<a href="${root}${l.href}" class="nav-link ${page === l.id ? 'active' : ''}" ${page === l.id ? 'aria-current="page"' : ''}${en(l.en)}>${l.fr}</a>`).join('')}
                 </div>
-                <div class="flex items-center gap-3">
+                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
                     ${langToggle()}
                     <a href="${root}contact/index.html" class="hidden lg:inline-block btn-gradient-hover px-8 py-3 ${page === 'contact' ? 'bg-brand-gradient' : 'bg-black'} text-white rounded-full text-[10px] font-black uppercase tracking-widest shadow-xl transition-all duration-300 hover:scale-105">Contact</a>
                     <button id="menu-toggle" class="lg:hidden text-neutral-900 p-2 z-[110]" aria-label="Ouvrir le menu" data-en-aria="Open menu" aria-expanded="false">
