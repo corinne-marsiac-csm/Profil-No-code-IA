@@ -131,6 +131,6 @@ body { overflow-x: hidden; width: 100%; background-color: #fff; font-family: 'Pl
   .sig--nav .sig-tag { font-size: 1.02rem; }
 }
 /* tailles : pied de page */
-.sig--footer .sig-bird { width: 4rem; height: 4rem; }
-.sig--footer .sig-name { font-size: 1.9rem; }
-.sig--footer .sig-tag { font-size: 1.1rem; }
+.sig--footer .sig-bird { width: 2.8rem; height: 2.8rem; }
+.sig--footer .sig-name { font-size: 1.3rem; }
+.sig--footer .sig-tag { font-size: .78rem; }
