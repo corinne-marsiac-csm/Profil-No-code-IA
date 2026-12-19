@@ -19,7 +19,7 @@ const PARCOURS = {
             { id: 'apprentissages', label: 'Apprentissages complémentaires' }
         ],
         formations: [
-            { d: '2026–2027 · En cours', t: 'Product Builder No-Code', o: 'SJT, Colombes', current: true, orgLogo: 'SJT', link: SJT_LINK, p: 'Formation préparant à une certification de niveau 6. Conception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.' },
+            { d: '2026–2027 · En cours', t: 'Product Builder No-Code', o: 'SJT, Colombes', current: true, orgLogo: 'SJT', link: SJT_LINK, p: 'Formation préparant à une certification de niveau 6 (Bac+3/Bac+4). Conception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.' },
             { d: '2025', t: 'Consultant Fonctionnel Salesforce', o: 'M2i Formation', p: 'Formation assurée par EI-Technologies de Cognizant. Analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.' },
             { d: '2024', t: 'Stratégie digitale', o: 'Online Sales Success', p: 'Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.' },
             { d: '2013', t: 'Formation de Gestionnaire Paie', o: 'IFOCOP', p: 'Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.' },
