@@ -55,7 +55,7 @@ const PARCOURS = {
             },
             {
                 d: '06/2026 - à ce jour', t: 'Montée en compétences vers les métiers du numérique', o: 'Autoformation et ateliers',
-                items: ['IA générative et prompting : parcours Google AI (Coursera)', 'Ateliers et parcours : Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds', 'Prise en main des outils no-code (Lovable) et de l\'automatisation', 'Veille technologique IA et no-code'],
+                items: ['IA générative et prompting : parcours Google AI (Coursera)', 'Bases en cybersécurité : Google Cybersecurity Certificate (en cours)', 'Ateliers et parcours : Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds', 'Prise en main des outils no-code (Lovable) et de l\'automatisation', 'Veille technologique IA et no-code'],
                 orgs: UPSKILL_ORGS, tools: ['Lovable']
             }
         ]
@@ -105,7 +105,7 @@ const PARCOURS = {
             },
             {
                 d: '06/2026 - present', t: 'Upskilling for digital careers', o: 'Self-directed learning and workshops',
-                items: ['Generative AI and prompting: Google AI learning path (Coursera)', 'Workshops and programs: Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds', 'Getting hands-on with no-code tools (Lovable) and automation', 'AI and no-code technology watch'],
+                items: ['Generative AI and prompting: Google AI learning path (Coursera)', 'Cybersecurity fundamentals: Google Cybersecurity Certificate (in progress)', 'Workshops and programs: Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds', 'Getting hands-on with no-code tools (Lovable) and automation', 'AI and no-code technology watch'],
                 orgs: UPSKILL_ORGS, tools: ['Lovable']
             }
         ]
