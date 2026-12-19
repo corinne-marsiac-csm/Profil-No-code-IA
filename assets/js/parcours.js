@@ -8,10 +8,11 @@ const ADP_CTX = {
 const ALEGRIA_TOOLS = ['Airtable', 'Make', 'Softr', 'Lovable', 'ChatGPT', 'Claude', 'Chatbase', 'Jotform', 'Figma', 'Miro', 'Webflow'];
 const UPSKILL_ORGS = ['Google', 'Coursera', 'Social Builder', 'Edflex', 'IBM SkillsBuild', 'Kokoroe', 'SheBuilds'];
 const SJT_LINK = 'https://www.sjt-formation.com/formations/product-builder-no-code#programme';
+const RNCP_LINK = 'https://www.francecompetences.fr/recherche/rncp/41705/';
 
 const PARCOURS = {
     fr: {
-        ui: { program: 'Voir le programme', results: 'Résultats', caseBtn: 'Voir le cas détaillé : un déploiement SaaS de bout en bout', orgs: 'Organismes', tools: 'Outils', expandAll: 'Tout déplier', collapseAll: 'Tout replier' },
+        ui: { rncp: 'Voir la fiche France Compétences', program: 'Voir le programme', results: 'Résultats', caseBtn: 'Voir le cas détaillé : un déploiement SaaS de bout en bout', orgs: 'Organismes', tools: 'Outils', expandAll: 'Tout déplier', collapseAll: 'Tout replier' },
         tabs: [
             { id: 'formations', label: 'Formations' },
             { id: 'experiences', label: 'Expériences' },
@@ -19,7 +20,7 @@ const PARCOURS = {
             { id: 'apprentissages', label: 'Apprentissages complémentaires' }
         ],
         formations: [
-            { d: '2026–2027 · En cours', t: 'Product Builder No-Code', o: 'SJT, Colombes', current: true, orgLogo: 'SJT', link: SJT_LINK, p: 'Formation préparant à une certification de niveau 6 (Bac+3/Bac+4). Conception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.' },
+            { d: '2026–2027 · En cours', t: 'Product Builder No-Code', o: 'SJT, Colombes', current: true, orgLogo: 'SJT', rncp: RNCP_LINK, link: SJT_LINK, p: 'Formation préparant à une certification de niveau 6 (Bac+3/Bac+4). Conception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.' },
             { d: '2025', t: 'Consultant Fonctionnel Salesforce', o: 'M2i Formation', p: 'Formation assurée par EI-Technologies de Cognizant. Analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.' },
             { d: '2024', t: 'Stratégie digitale', o: 'Online Sales Success', p: 'Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.' },
             { d: '2013', t: 'Formation de Gestionnaire Paie', o: 'IFOCOP', p: 'Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.' },
@@ -61,7 +62,7 @@ const PARCOURS = {
         ]
     },
     en: {
-        ui: { program: 'See the program', results: 'Results', caseBtn: 'See the detailed case study: an end-to-end SaaS implementation', orgs: 'Organizations', tools: 'Tools', expandAll: 'Expand all', collapseAll: 'Collapse all' },
+        ui: { rncp: 'See the France Compétences listing (in French)', program: 'See the program', results: 'Results', caseBtn: 'See the detailed case study: an end-to-end SaaS implementation', orgs: 'Organizations', tools: 'Tools', expandAll: 'Expand all', collapseAll: 'Collapse all' },
         tabs: [
             { id: 'formations', label: 'Education' },
             { id: 'experiences', label: 'Experience' },
@@ -69,7 +70,7 @@ const PARCOURS = {
             { id: 'apprentissages', label: 'Additional learning' }
         ],
         formations: [
-            { d: '2026–2027 · In progress', t: 'Product Builder No-Code', o: 'SJT, Colombes (France)', current: true, orgLogo: 'SJT', link: SJT_LINK, p: 'Training program leading to a French Level 6 certification (bachelor’s degree level). No-code application design, automation and AI integration, from requirements analysis to deployment, with a focus on accessibility and eco-design of digital services.' },
+            { d: '2026–2027 · In progress', t: 'Product Builder No-Code', o: 'SJT, Colombes (France)', current: true, orgLogo: 'SJT', rncp: RNCP_LINK, link: SJT_LINK, p: 'Training program leading to a French Level 6 certification (bachelor’s degree level). No-code application design, automation and AI integration, from requirements analysis to deployment, with a focus on accessibility and eco-design of digital services.' },
             { d: '2025', t: 'Salesforce Functional Consultant', o: 'M2i Formation', p: 'Training delivered by EI-Technologies (Cognizant). Requirements analysis and platform configuration, leading to the Platform Administrator and Agentforce Specialist certifications.' },
             { d: '2024', t: 'Digital Strategy', o: 'Online Sales Success', p: 'Digital marketing, e-commerce, ROI, forecasting, SEO, Google Ads, user experience.' },
             { d: '2013', t: 'Payroll Specialist Training', o: 'IFOCOP', p: 'Payroll, HR administration, French labor law, payroll cost management, strategic workforce planning (GPEC), payroll & HR regulatory monitoring.' },

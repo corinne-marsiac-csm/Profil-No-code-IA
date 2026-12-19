@@ -47,7 +47,7 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="../assets/css/site.css?v=202612152139">
     <script src="../assets/js/logos.js?v=202612152139"></script>
-    <script src="../assets/js/parcours.js?v=202612201000"></script>
+    <script src="../assets/js/parcours.js?v=202612201100"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
     <script src="../assets/js/site.js?v=202612192200" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
@@ -93,7 +93,7 @@
                                 <span class="acc-chevron" :class="isOpen('formations-' + i) ? 'is-open' : ''" aria-hidden="true"><svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
                             </button><div x-show="isOpen('formations-' + i)" x-collapse :id="'formations-panel-' + i">
                                 <div class="px-7 md:px-9 pb-7 md:pb-9"><p class="text-slate-600 font-medium leading-relaxed" x-text="f.p"></p>
-                                    <a x-show="f.link" :href="f.link" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-5 text-sm font-bold text-blue-600 hover:underline"><span x-text="ui.program"></span> <i data-lucide="external-link" class="w-4 h-4"></i></a></div>
+                                    <div x-show="f.rncp || f.link" class="flex flex-wrap gap-x-8 gap-y-3 mt-5"><a x-show="f.rncp" :href="f.rncp" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:underline"><span x-text="ui.rncp"></span> <i data-lucide="external-link" class="w-4 h-4"></i></a><a x-show="f.link" :href="f.link" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:underline"><span x-text="ui.program"></span> <i data-lucide="external-link" class="w-4 h-4"></i></a></div></div>
                             </div>
                         </div>
                     </div>
