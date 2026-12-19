@@ -19,7 +19,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 
 ## Pages
 
-- [Accueil](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/) : présentation, stage recherché, cycle d'un projet numérique en 7 étapes.
+- [Accueil](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/) : présentation, stage recherché, cycle d'un produit numérique en 7 étapes.
 - [Profil](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/qui-suis-je/) : parcours, convictions, socle projet digital et adoption, impact chiffré.
 - [Parcours](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/) : formations, expériences, certifications, apprentissages complémentaires, cas détaillé ADP.
 - [Projet BloomBird](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/) : description et lien vers l'application.

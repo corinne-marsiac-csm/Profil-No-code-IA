@@ -86,7 +86,7 @@
             <div class="relative inline-block my-12 md:my-16">
                 <div class="wheel-in">
                     <svg viewBox="-10 -10 420 420" class="w-[19rem] h-[19rem] sm:w-[24rem] sm:h-[24rem] lg:w-[28rem] lg:h-[28rem] cycle-wheel overflow-visible" role="group" aria-labelledby="wheel-title">
-                <title id="wheel-title" data-en="Digital project lifecycle in 7 steps">Cycle d'un projet numérique en 7 étapes</title>
+                <title id="wheel-title" data-en="Digital product cycle in 7 steps">Cycle d'un produit numérique en 7 étapes</title>
                 <defs>
                     <linearGradient id="center-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
                     <path id="tp0" d="M205.3,40.1 A160.0,160.0 0 0 1 321.7,96.1" fill="none"/><path id="tp1" d="M328.3,104.4 A160.0,160.0 0 0 1 357.1,230.4" fill="none"/><path id="tp2" d="M274.2,341.8 A160.0,160.0 0 0 0 354.7,240.8" fill="none"/><path id="tp3" d="M135.4,346.4 A160.0,160.0 0 0 0 264.6,346.4" fill="none"/><path id="tp4" d="M45.3,240.8 A160.0,160.0 0 0 0 125.8,341.8" fill="none"/><path id="tp5" d="M42.9,230.4 A160.0,160.0 0 0 1 71.7,104.4" fill="none"/><path id="tp6" d="M78.3,96.1 A160.0,160.0 0 0 1 194.7,40.1" fill="none"/>
@@ -113,11 +113,11 @@
                     <path d="M51.8,77.9 A192,192 0 0 1 197.0,8.0 L198.0,72.0 A128,128 0 0 0 101.2,118.6 Z" fill="#a855f7"/>
                     <text font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5" fill="#fff" dy="5.1"><textPath href="#tp6" startOffset="50%" text-anchor="middle" data-en="Improve">Améliorer</textPath></text>
                 </g>
-                <g class="cycle-center" role="button" tabindex="0" aria-label="Ouvrir le détail du cycle d'un projet numérique" data-en-aria="Open the digital project lifecycle details" @click="openCycle(0)" @keydown.enter.prevent="openCycle(0)">
+                <g class="cycle-center" role="button" tabindex="0" aria-label="Ouvrir le détail du cycle d'un produit numérique" data-en-aria="Open the digital product cycle details" @click="openCycle(0)" @keydown.enter.prevent="openCycle(0)">
                     <circle cx="200" cy="200" r="118" fill="#fff"/>
                     <circle cx="200" cy="200" r="118" fill="none" stroke="#e0e7ff" stroke-width="2"/>
-                    <text x="200" y="188" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="30" fill="#171717" letter-spacing="-1" data-en="Digital">Cycle projet</text>
-                    <text x="200" y="224" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="30" fill="url(#center-grad)" letter-spacing="-1" data-en="project cycle">numérique</text>
+                    <text x="200" y="188" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="24" fill="#171717" letter-spacing="-.8" data-en="Digital">Cycle d'un produit</text>
+                    <text x="200" y="224" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="900" font-size="30" fill="url(#center-grad)" letter-spacing="-1" data-en="product cycle">numérique</text>
                     <text x="200" y="254" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12" fill="#2563eb" data-en="(Click to view)">(Cliquer pour voir)</text>
                 </g>
             </svg>
@@ -163,7 +163,7 @@
         <div class="sticky top-0 z-10 bg-white/95 backdrop-blur px-8 md:px-12 pt-8 pb-5 border-b border-slate-100 flex items-start justify-between gap-6">
             <div>
                 <p class="text-[11px] font-black uppercase tracking-widest text-blue-600 mb-2" data-en="My approach">Ma démarche</p>
-                <h2 id="cycle-title" class="text-2xl md:text-3xl font-[900] tracking-tight leading-tight" data-en="Digital project lifecycle: &lt;span class=&quot;brand-gradient&quot;&gt;from need to adoption&lt;/span&gt;">Cycle d'un projet numérique : <span class="brand-gradient">du besoin à l'adoption</span></h2>
+                <h2 id="cycle-title" class="text-2xl md:text-3xl font-[900] tracking-tight leading-tight" data-en="Digital product cycle: &lt;span class=&quot;brand-gradient&quot;&gt;from need to adoption&lt;/span&gt;">Cycle d'un produit numérique : <span class="brand-gradient">du besoin à l'adoption</span></h2>
             </div>
             <button type="button" x-ref="closeBtn" @click="closeCycle()" class="w-11 h-11 shrink-0 rounded-full border border-slate-200 flex items-center justify-center hover:border-blue-600 hover:text-blue-600" aria-label="Fermer" data-en-aria="Close"><i data-lucide="x" class="w-5 h-5"></i></button>
         </div>
