@@ -27,7 +27,7 @@
     const links = [
         { id: 'profil', href: 'qui-suis-je/index.html', fr: 'Profil', en: 'Profile' },
         { id: 'parcours', href: 'parcours/index.html', fr: 'Parcours', en: 'Career path' },
-        { id: 'projet', href: 'projet/index.html', fr: 'Projet', en: 'Project' },
+        { id: 'projet', href: 'projet/index.html', fr: 'Projets', en: 'Projects' },
         { id: 'competences', href: 'competences/index.html', fr: 'Compétences', en: 'Skills' }
     ];
     // Signature : colibri + « Corinne Mars|iac » + « Intelligence Artificielle & Care » en dégradé + courbe
