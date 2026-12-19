@@ -24,7 +24,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 - [Parcours](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/) : formations, expériences, certifications, apprentissages complémentaires, cas détaillé ADP.
 - [Projet BloomBird](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/) : description et lien vers l'application.
 - [Compétences et outils](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/competences/) : langues, savoir-être, stack d'outils.
-- [Contact](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/contact/) : e-mail, LinkedIn, AssessFirst, CV, et questions fréquentes (« Corinne en 6 questions »).
+- [Contact](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/contact/) : e-mail, LinkedIn, AssessFirst, CV, et questions fréquentes (« Corinne en 7 questions »).
 
 ## Liens
 
