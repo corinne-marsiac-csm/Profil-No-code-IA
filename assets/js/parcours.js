@@ -6,8 +6,8 @@ const ADP_CTX = {
     en: 'Global leader in payroll and human capital management solutions, ADP serves more than 1 million clients in over 140 countries, from SMBs to large multinational companies.'
 };
 // Outils déjà pratiqués (en couleur) en premier, puis outils à découvrir (grisés, couleur au survol)
-const ALEGRIA_TOOLS = ['Airtable', 'Make', 'Lovable', 'ChatGPT', 'Claude', 'Softr', 'Chatbase', 'Jotform', 'Figma', 'Miro', 'Webflow'];
-const ALEGRIA_TODO = ['Softr', 'Chatbase', 'Jotform', 'Figma', 'Miro', 'Webflow'];
+const ALEGRIA_TOOLS = ['Airtable', 'Make', 'Lovable', 'ChatGPT', 'Claude', 'Miro', 'Softr', 'Chatbase', 'Jotform', 'Figma', 'Webflow'];
+const ALEGRIA_TODO = ['Softr', 'Chatbase', 'Jotform', 'Figma', 'Webflow'];
 const UPSKILL_ORGS = ['Google', 'Coursera', 'Social Builder', 'Edflex', 'IBM SkillsBuild', 'Kokoroe', 'SheBuilds'];
 const SJT_LINK = 'https://www.sjt-formation.com/formations/product-builder-no-code#programme';
 const RNCP_LINK = 'https://www.francecompetences.fr/recherche/rncp/41705/';
