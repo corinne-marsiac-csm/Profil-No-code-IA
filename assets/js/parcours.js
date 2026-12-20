@@ -15,7 +15,7 @@ const RNCP_LINK = 'https://www.francecompetences.fr/recherche/rncp/41705/';
 
 const PARCOURS = {
     fr: {
-        ui: { trailblazer: 'Voir mon profil Trailblazer', stack: 'Future stack d’outils', rncp: 'Voir la fiche France Compétences', program: 'Voir le programme', results: 'Résultats', caseBtn: 'Voir le cas détaillé : un déploiement SaaS de bout en bout', orgs: 'Organismes', tools: 'Outils', toolsNote: 'En couleur : déjà pratiqués. En gris : à découvrir.', used: '(déjà pratiqué)', expandAll: 'Tout déplier', collapseAll: 'Tout replier' },
+        ui: { trailblazer: 'Voir mon profil Trailblazer', badgeAlt: 'Badge Salesforce Agentblazer Legend 2026', stack: 'Future stack d’outils', rncp: 'Voir la fiche France Compétences', program: 'Voir le programme', results: 'Résultats', caseBtn: 'Voir le cas détaillé : un déploiement SaaS de bout en bout', orgs: 'Organismes', tools: 'Outils', toolsNote: 'En couleur : déjà pratiqués. En gris : à découvrir.', used: '(déjà pratiqué)', expandAll: 'Tout déplier', collapseAll: 'Tout replier' },
         tabs: [
             { id: 'formations', label: 'Formations' },
             { id: 'experiences', label: 'Expériences' },
@@ -39,7 +39,7 @@ const PARCOURS = {
         ],
         certifications: [
             { d: '2026', t: 'Google AI Essentials & Google AI', o: 'Google', items: ['IA générative et prompting', 'Utilisation responsable de l\'IA', 'Gains de productivité au quotidien'] },
-            { d: '2025', t: 'Salesforce Certified Agentforce Specialist', o: 'Salesforce', link: TRAILBLAZER_LINK, items: ['Agents IA et IA générative dans Salesforce', 'Prompt Builder et cas d\'usage', 'Confiance et usage responsable de l\'IA'] },
+            { d: '2025', t: 'Salesforce Certified Agentforce Specialist', o: 'Salesforce', link: TRAILBLAZER_LINK, badge: 'agentblazer-legend-2026.webp', items: ['Agents IA et IA générative dans Salesforce', 'Prompt Builder et cas d\'usage', 'Confiance et usage responsable de l\'IA'] },
             { d: '2025', t: 'Salesforce Certified Platform Administrator', o: 'Salesforce', items: ['Configuration et administration de la plateforme CRM', 'Objets, champs, sécurité et accès', 'Automatisation des processus', 'Rapports et tableaux de bord'] },
             { d: '2026', t: 'Digital Customer Success 2.0 & Customer Service Management', o: 'Generation France', items: ['Customer care digital', 'Customer Success 2.0', 'Management de la relation client'] },
             { d: '2025', t: 'Customer Success Manager Bootcamp', o: 'Kare School', items: ['Stratégies d’onboarding, d’adoption, de rétention et d’expansion', 'Suivi et analyse des KPIs : NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR', 'Identification et activation des leviers de croissance : upsell, cross-sell, renouvellement, parrainage', 'Outils opérationnels : personas, Customer Journey Maps, Health Scores et playbooks', 'Workflows d’automatisation pour améliorer l’efficacité et l’expérience client'] },
@@ -65,7 +65,7 @@ const PARCOURS = {
         ]
     },
     en: {
-        ui: { trailblazer: 'See my Trailblazer profile', stack: 'Future tool stack', rncp: 'See the France Compétences listing (in French)', program: 'See the program', results: 'Results', caseBtn: 'See the detailed case study: an end-to-end SaaS implementation', orgs: 'Organizations', tools: 'Tools', toolsNote: 'In colour: already used. In grey: still to explore.', used: '(already used)', expandAll: 'Expand all', collapseAll: 'Collapse all' },
+        ui: { trailblazer: 'See my Trailblazer profile', badgeAlt: 'Salesforce Agentblazer Legend 2026 badge', stack: 'Future tool stack', rncp: 'See the France Compétences listing (in French)', program: 'See the program', results: 'Results', caseBtn: 'See the detailed case study: an end-to-end SaaS implementation', orgs: 'Organizations', tools: 'Tools', toolsNote: 'In colour: already used. In grey: still to explore.', used: '(already used)', expandAll: 'Expand all', collapseAll: 'Collapse all' },
         tabs: [
             { id: 'formations', label: 'Education' },
             { id: 'experiences', label: 'Experience' },
@@ -89,7 +89,7 @@ const PARCOURS = {
         ],
         certifications: [
             { d: '2026', t: 'Google AI Essentials & Google AI', o: 'Google', items: ['Generative AI and prompting', 'Responsible AI use', 'Everyday productivity gains'] },
-            { d: '2025', t: 'Salesforce Certified Agentforce Specialist', o: 'Salesforce', link: TRAILBLAZER_LINK, items: ['AI agents and generative AI in Salesforce', 'Prompt Builder and use cases', 'Trust and responsible AI use'] },
+            { d: '2025', t: 'Salesforce Certified Agentforce Specialist', o: 'Salesforce', link: TRAILBLAZER_LINK, badge: 'agentblazer-legend-2026.webp', items: ['AI agents and generative AI in Salesforce', 'Prompt Builder and use cases', 'Trust and responsible AI use'] },
             { d: '2025', t: 'Salesforce Certified Platform Administrator', o: 'Salesforce', items: ['CRM platform configuration and administration', 'Objects, fields, security and access', 'Process automation', 'Reports and dashboards'] },
             { d: '2026', t: 'Digital Customer Success 2.0 & Customer Service Management', o: 'Generation France', items: ['Digital customer care', 'Customer Success 2.0', 'Customer relationship management'] },
             { d: '2025', t: 'Customer Success Manager Bootcamp', o: 'Kare School', items: ['Onboarding, adoption, retention and expansion strategies', 'KPI tracking and analysis: NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR', 'Identifying and activating growth levers: upsell, cross-sell, renewals, referrals', 'Operational tools: personas, Customer Journey Maps, Health Scores and playbooks', 'Automation workflows to improve efficiency and customer experience'] },
