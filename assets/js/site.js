@@ -6,7 +6,7 @@
 // Les traductions sont écrites à la main : pas de traduction automatique, pour garder
 // les termes métier exacts (Customer Success, Onboarding, UAT, go-live, SLA, Churn...).
 (function () {
-    const COLIBRI = (document.body.dataset.root || '') + 'icon-192.png';   // colibri hébergé sur le site (plus fiable que Google Drive)
+    const COLIBRI = (document.body.dataset.root || '') + 'colibri-96.webp';   // colibri hébergé sur le site (plus fiable que Google Drive)
     const CV = 'https://corinne-marsiac-csm.github.io/Profil-No-code-IA/assets/cv/CV_Corinne_MARSIAC_PRODUCT_BUILDER_NOCODE_IA.pdf';
     const LANG_KEY = 'cm-portfolio-lang';
     const body = document.body;
@@ -35,7 +35,7 @@
         const id = 'sg' + Math.random().toString(36).slice(2, 8);
         return `
         <a href="${root}index.html" class="sig sig--${variant}" aria-label="Corinne Marsiac - Intelligence Artificielle & Care - Accueil" data-en-aria="Corinne Marsiac - Artificial Intelligence & Care - Home">
-            <img src="${COLIBRI}" alt="" onerror="this.style.display='none'" class="sig-bird">
+            <img src="${COLIBRI}" width="96" height="96" alt="" onerror="this.style.display='none'" class="sig-bird">
             <span class="sig-text">
                 <span class="sig-name"><span class="text-neutral-900">Corinne Mars</span><span class="sig-grad">iac</span></span>
                 <span class="sig-tag sig-grad"${en('Artificial Intelligence &amp; <span translate="no">Care</span>')}>Intelligence Artificielle &amp; <span translate="no">Care</span></span>
@@ -90,7 +90,7 @@
                 <a href="${root}contact/index.html" class="hover:text-blue-600 transition-colors">Contact</a>
                 <a href="${CV}" target="_blank" rel="noopener" class="hover:text-blue-600 transition-colors"${en('Resume (PDF, in French)')}>CV (PDF)</a>
             </div>
-            <p class="text-[11px] font-black uppercase tracking-widest text-neutral-400"${en('© 2026-2027 Corinne Marsiac · All rights reserved · Made with 🩷')}>© 2026-2027 Corinne Marsiac · Tous droits réservés · Réalisé avec 🩷</p>
+            <p class="text-[11px] font-black uppercase tracking-widest text-slate-500"${en('© 2026-2027 Corinne Marsiac · All rights reserved · Made with 🩷')}>© 2026-2027 Corinne Marsiac · Tous droits réservés · Réalisé avec 🩷</p>
         </div>`;
     body.append(footer);
 

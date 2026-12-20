@@ -127,11 +127,15 @@ function Parcours() {
         lastFocus: null,
         // Accordéon : seule la formation en cours (SJT) est ouverte au chargement
         open: { 'formations-0': true },
+        // Écoconception : le contenu d'une carte n'est créé qu'à sa première ouverture
+        seen: { 'formations-0': true },
         isOpen(key) { return !!this.open[key]; },
-        toggle(key) { this.open[key] = !this.open[key]; },
+        wasOpened(key) { return !!this.seen[key]; },
+        toggle(key) { if (!this.open[key]) this.seen[key] = true; this.open[key] = !this.open[key]; this.$nextTick(() => window.refreshIcons && window.refreshIcons()); },
         setAll(value) {
             const list = this[this.tab] || [];
-            list.forEach((_, i) => { this.open[this.tab + '-' + i] = value; });
+            list.forEach((_, i) => { this.open[this.tab + '-' + i] = value; if (value) this.seen[this.tab + '-' + i] = true; });
+            this.$nextTick(() => window.refreshIcons && window.refreshIcons());
         },
         lang: window.siteLang ? window.siteLang() : 'fr',
         get d() { return PARCOURS[this.lang] || PARCOURS.fr; },
@@ -151,6 +155,7 @@ function Parcours() {
             if (name === 'Generation France') return '../assets/logos/generation.svg';
             if (name === 'SheBuilds') return 'https://corinne-marsiac-csm.github.io/Profil-No-code-IA/shebuilds-logo.webp';
             if (name === 'SJT') return 'https://corinne-marsiac-csm.github.io/Profil-No-code-IA/sjt-logo.webp';
+            if (name === 'Alegria.academy') return '../assets/logos/fav-alegria.png';
             const domains = { 'Alegria.academy': 'alegria.academy', 'Google': 'google.com', 'Coursera': 'coursera.org', 'Social Builder': 'socialbuilder.org', 'Edflex': 'edflex.com', 'IBM SkillsBuild': 'skillsbuild.org', 'Kokoroe': 'kokoroe.co', 'Softr': 'softr.io', 'Chatbase': 'chatbase.co', 'Jotform': 'jotform.com', 'Figma': 'figma.com', 'Webflow': 'webflow.com', 'Generation France': 'generation.org', 'Kare School': 'kare.school', 'SuccessHacker': 'successhacker.co', 'UNOW': 'unow.fr' };
             return domains[name] ? 'https://www.google.com/s2/favicons?domain=' + domains[name] + '&sz=128' : '';
         },
