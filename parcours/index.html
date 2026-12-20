@@ -47,7 +47,7 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="../assets/css/site.css?v=202612152139">
     <script src="../assets/js/logos.js?v=202612201900"></script>
-    <script src="../assets/js/parcours.js?v=202612201800"></script>
+    <script src="../assets/js/parcours.js?v=202612202000"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
     <script src="../assets/js/site.js?v=202612192200" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
@@ -152,7 +152,8 @@
                                         <template x-for="(it, j) in c.items" :key="j">
                                             <li class="flex items-start gap-3 text-slate-600 font-medium text-sm"><i data-lucide="check" class="w-4 h-4 text-blue-600 mt-0.5 shrink-0"></i><span x-text="it"></span></li>
                                         </template>
-                                    </ul></div>
+                                    </ul>
+                                    <a x-show="c.link" :href="c.link" target="_blank" rel="noopener" class="mt-5 md:ml-[4.75rem] inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:underline"><span x-text="ui.trailblazer"></span> <i data-lucide="external-link" class="w-4 h-4"></i></a></div>
                             </div>
                     </div>
                 </template>

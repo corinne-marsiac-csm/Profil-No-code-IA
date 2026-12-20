@@ -12,7 +12,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 - Formation complémentaire : AI & NoCode Success Program, Alegria.academy (depuis décembre 2026) : cas d'usage IA, prompt engineering, agents IA et MCP, automatisation et API, CRM, UX/UI, accessibilité, RGPD.
 - Expérience : Payroll Implementation Project Manager puis Local Payroll Account Manager chez ADP France (2014–2023), gestionnaire paie chez Nibelis (SaaS RH).
 - Résultats : 90 % des projets de déploiement SaaS livrés dans les délais, CSAT de 70 % (France), NPS de 35 pour sa business unit, 100 k€ de crédits URSSAF récupérés.
-- Certifications : Salesforce Platform Administrator, Salesforce Agentforce Specialist, Google AI Essentials, Customer Success Manager Bootcamp (Kare School), Certified Customer Success Manager Level 1 (SuccessHacker), Digital Customer Success 2.0 (Generation France), Intercom Fundamentals (Agents et Managers), Gestion de projet (UNOW).
+- Certifications : Salesforce Agentforce Specialist, Salesforce Platform Administrator (profil : https://www.salesforce.com/trailblazer/corinne-marsiac), Google AI Essentials, Customer Success Manager Bootcamp (Kare School), Certified Customer Success Manager Level 1 (SuccessHacker), Digital Customer Success 2.0 (Generation France), Intercom Fundamentals (Agents et Managers), Gestion de projet (UNOW).
 - Outils : Salesforce, HubSpot, Zendesk, Intercom, Jira, Confluence, Notion, Slack, Miro, ChatGPT, Claude, Gemini, Copilot, Perplexity, Mistral Vibe, Lovable, Make, Airtable, Power BI, Canva, Midjourney, DALL·E, Suno.
 - Engagements : membre de FIA – Femmes dans l'IA et de l'ANIA – Association Nationale de l'Intelligence Artificielle.
 - Langues : français (langue maternelle), anglais (professionnel, B2).
