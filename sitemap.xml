@@ -27,6 +27,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/"/>
   </url>
   <url>
+    <loc>https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/future-stack/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/future-stack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/future-stack/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/future-stack/"/>
+  </url>
+  <url>
     <loc>https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
