@@ -43,7 +43,7 @@
     <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <script src="../assets/js/icons.js?v=202612202200"></script>
     <link rel="stylesheet" href="../assets/css/site.css?v=202612202200">
-    <link rel="stylesheet" href="../assets/css/tailwind.css?v=202612202200">
+    <link rel="stylesheet" href="../assets/css/tailwind.css?v=202612202330">
     
     <script src="../assets/js/site.js?v=202612202200" defer></script>
     <script src="../assets/js/projets.js?v=202612192200" defer></script>
@@ -72,6 +72,17 @@
                             <span class="block text-[11px] font-black uppercase tracking-widest text-violet-600 mb-2" data-en="No-code app · 2026">Application no-code · 2026</span>
                             <span class="block text-2xl font-[900] tracking-tight text-neutral-900 mb-2">BloomBird</span>
                             <span class="block text-slate-600 font-medium leading-relaxed" data-en="Explore digital careers based on the skills you already have.">Explorer les métiers du numérique à partir de ses compétences.</span>
+                            <span class="projet-voir mt-5 inline-flex items-center gap-2 text-sm font-bold text-blue-600"><span class="projet-voir-ouvrir" data-en="See details">Voir le détail</span><span class="projet-voir-fermer" data-en="Hide details">Masquer le détail</span><i data-lucide="chevron-down" class="projet-chevron w-4 h-4"></i></span>
+                        </span>
+                    </button>
+                </li>
+                <li class="projet-item">
+                    <button type="button" class="projet-card soft-card soft-card-hover" data-projet="ecoconception" aria-expanded="false" aria-controls="detail-ecoconception">
+                        <span class="h-60 w-full flex flex-col items-center justify-center bg-gradient-to-br from-blue-50 via-indigo-50 to-violet-100" aria-hidden="true"><span class="text-6xl font-[900] tracking-tight brand-gradient">−78 %</span><span class="mt-2 text-sm font-bold text-slate-600" data-en="523 KB → 114 KB">523 Ko → 114 Ko</span></span>
+                        <span class="block p-7">
+                            <span class="block text-[11px] font-black uppercase tracking-widest text-violet-600 mb-2" data-en="Eco-design · 2026">Écoconception · 2026</span>
+                            <span class="block text-2xl font-[900] tracking-tight text-neutral-900 mb-2" data-en="Eco-designing my portfolio">Écoconcevoir mon portfolio</span>
+                            <span class="block text-slate-600 font-medium leading-relaxed" data-en="Measure, lighten and prove it: a lighter, faster site with no visible change.">Mesurer, alléger et le prouver : un site plus léger et plus rapide, sans changement visible.</span>
                             <span class="projet-voir mt-5 inline-flex items-center gap-2 text-sm font-bold text-blue-600"><span class="projet-voir-ouvrir" data-en="See details">Voir le détail</span><span class="projet-voir-fermer" data-en="Hide details">Masquer le détail</span><i data-lucide="chevron-down" class="projet-chevron w-4 h-4"></i></span>
                         </span>
                     </button>
@@ -113,6 +124,20 @@
                     <a href="https://bloombird.lovable.app/" target="_blank" rel="noopener" class="inline-flex items-center gap-3 px-8 py-5 bg-white text-neutral-900 border border-slate-300 rounded-full font-bold hover:border-blue-600 hover:text-blue-600 transition-colors" data-en="Open the app &lt;i data-lucide=&quot;external-link&quot; class=&quot;w-4 h-4&quot;&gt;&lt;/i&gt;">Ouvrir l’application <i data-lucide="external-link" class="w-4 h-4"></i></a>
                 </div>
                 <p class="text-sm text-slate-500 font-medium mt-4" data-en="Free access. Remember to anonymize your resume before uploading it.">Accès libre. Pensez à anonymiser votre CV avant de l'importer.</p>
+            </div>
+            <div id="detail-ecoconception" class="projet-detail soft-card p-8 md:p-14 mt-10" role="region" aria-labelledby="titre-ecoconception">
+                <h2 id="titre-ecoconception" class="text-3xl md:text-4xl font-[900] tracking-tight mb-6" data-en="&lt;span class=&quot;brand-gradient&quot;&gt;Eco-designing&lt;/span&gt; my portfolio"><span class="brand-gradient">Écoconcevoir</span> mon portfolio</h2>
+                    <div class="space-y-5 text-slate-600 font-medium leading-relaxed mb-8">
+                        <p data-en="&lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;I measured my own portfolio with four tools&lt;/span&gt; (EcoIndex, Website Carbon, Lighthouse and WAVE), on three pages, before and after. I then chose the most useful actions and steered the AI to carry them out, checking every change before publishing it."><span class="text-neutral-900 font-bold">J'ai mesuré mon propre portfolio avec quatre outils</span> (EcoIndex, Website Carbon, Lighthouse et WAVE), sur trois pages, avant et après. J'ai ensuite choisi les actions les plus utiles et piloté l'IA pour les réaliser, en vérifiant chaque changement avant de le publier.</p>
+                        <p data-en="Result: pages &lt;span class=&quot;text-neutral-900 font-bold&quot;&gt;3 to 5 times lighter&lt;/span&gt;, all rated A, a Lighthouse mobile score of 100 and no more contrast errors. All with no visible change for visitors.">Résultat : des pages <span class="text-neutral-900 font-bold">3 à 5 fois plus légères</span>, toutes notées A, un score Lighthouse mobile de 100 et plus aucune erreur de contraste. Le tout sans changement visible pour le visiteur.</p>
+                    </div>
+                    <div class="accent-bar bg-slate-50 rounded-2xl p-6 pl-8 mb-8">
+                        <p class="text-[11px] font-black uppercase tracking-widest text-blue-600 mb-2" data-en="Objective">Objectif</p>
+                        <p class="text-neutral-800 font-semibold leading-relaxed" data-en="Make my portfolio live up to what it claims: attention to accessibility and eco-design, proven by measurements.">Mettre mon portfolio en accord avec ce qu'il annonce : une attention à l'accessibilité et à l'écoconception, prouvée par des mesures.</p>
+                    </div>
+                <div class="flex flex-wrap gap-4">
+                    <a href="ecoconception/index.html" class="inline-flex items-center gap-3 px-10 py-5 bg-brand-gradient text-white rounded-full font-bold hover:scale-105 transition-all shadow-lg shadow-indigo-500/30" data-en="Read the case study &lt;i data-lucide=&quot;arrow-right&quot; class=&quot;w-5 h-5&quot;&gt;&lt;/i&gt;">Lire l'étude de cas <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
+                </div>
             </div>
         </div>
     </section>

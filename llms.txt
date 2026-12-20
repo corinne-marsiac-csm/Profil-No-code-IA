@@ -17,6 +17,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 - Engagements : membre de FIA – Femmes dans l'IA et de l'ANIA – Association Nationale de l'Intelligence Artificielle.
 - Langues : français (langue maternelle), anglais (professionnel, B2).
 - Projet : BloomBird, application d'exploration des métiers du numérique pour les personnes en reconversion, démarrée avec Claude et finalisée sur Lovable (SheBuilds by Lovable, novembre 2026) : https://bloombird.lovable.app/
+- Projet : écoconception de ce portfolio, mesuré avec EcoIndex, Website Carbon, Lighthouse et WAVE avant et après allègement (accueil 523 → 114 Ko, toutes les pages en A, Lighthouse mobile 100, aucune erreur de contraste, sans changement visible) : https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/ecoconception/
 
 ## Pages
 
