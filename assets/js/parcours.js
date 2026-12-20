@@ -44,6 +44,7 @@ const PARCOURS = {
             { d: '2026', t: 'Digital Customer Success 2.0 & Customer Service Management', o: 'Generation France', items: ['Customer care digital', 'Customer Success 2.0', 'Management de la relation client'] },
             { d: '2025', t: 'Customer Success Manager Bootcamp', o: 'Kare School', items: ['Stratégies d’onboarding, d’adoption, de rétention et d’expansion', 'Suivi et analyse des KPIs : NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR', 'Identification et activation des leviers de croissance : upsell, cross-sell, renouvellement, parrainage', 'Outils opérationnels : personas, Customer Journey Maps, Health Scores et playbooks', 'Workflows d’automatisation pour améliorer l’efficacité et l’expérience client'] },
             { d: '2025', t: 'Certified Customer Success Manager Level 1', o: 'SuccessHacker', items: ['Structuration du rôle de CSM dans l\'organisation', 'Mise en place d\'un onboarding client efficace', 'Prévention du churn & gestion des risques', 'Création de plan de succès client et suivi de l\'adoption'] },
+            { d: '2025', t: 'Certification au logiciel Service Hub', o: 'HubSpot Academy', items: ['Utilisation du logiciel Service Hub pour le service client', 'Gestion des pipelines', 'Mesure de la satisfaction client (CSAT)', 'Obtenue en août 2025, valable jusqu’en septembre 2026'] },
             { d: '2025', t: 'Intercom Fundamentals for Support Agents', o: 'Intercom Academy', items: ['Support client', 'Communication Client multicanal', 'Chatbots', 'Automatisation via macros', 'Service Clientèle'] },
             { d: '2025', t: 'Intercom Fundamentals for Support Managers', o: 'Intercom Academy', items: ['Support client', 'Hiérarchiser la charge de travail', 'Accords de niveau de service (SLA)', 'Automatisation via macros', 'Efficacité organisationnelle', 'Communication Client multicanal'] },
             { d: '2022', t: 'Certificat de Gestion de projet', o: 'UNOW', items: ['Planification', 'Gestion des risques', 'Prévisions', 'SWOT', 'PDCA', 'Matrice RACI'] }
@@ -94,6 +95,7 @@ const PARCOURS = {
             { d: '2026', t: 'Digital Customer Success 2.0 & Customer Service Management', o: 'Generation France', items: ['Digital customer care', 'Customer Success 2.0', 'Customer relationship management'] },
             { d: '2025', t: 'Customer Success Manager Bootcamp', o: 'Kare School', items: ['Onboarding, adoption, retention and expansion strategies', 'KPI tracking and analysis: NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR', 'Identifying and activating growth levers: upsell, cross-sell, renewals, referrals', 'Operational tools: personas, Customer Journey Maps, Health Scores and playbooks', 'Automation workflows to improve efficiency and customer experience'] },
             { d: '2025', t: 'Certified Customer Success Manager Level 1', o: 'SuccessHacker', items: ['Structuring the CSM role within the organization', 'Setting up effective customer onboarding', 'Churn prevention & risk management', 'Building customer success plans and tracking adoption'] },
+            { d: '2025', t: 'Service Hub Software Certification', o: 'HubSpot Academy', items: ['Using Service Hub software for customer service', 'Pipeline management', 'Measuring customer satisfaction (CSAT)', 'Earned in August 2025, valid until September 2026'] },
             { d: '2025', t: 'Intercom Fundamentals for Support Agents', o: 'Intercom Academy', items: ['Customer support', 'Omnichannel customer communication', 'Chatbots', 'Automation with macros', 'Customer service'] },
             { d: '2025', t: 'Intercom Fundamentals for Support Managers', o: 'Intercom Academy', items: ['Customer support', 'Workload prioritization', 'Service Level Agreements (SLA)', 'Automation with macros', 'Operational efficiency', 'Omnichannel customer communication'] },
             { d: '2022', t: 'Project Management Certificate', o: 'UNOW', items: ['Planning', 'Risk management', 'Forecasting', 'SWOT', 'PDCA', 'RACI matrix'] }
@@ -139,7 +141,7 @@ function Parcours() {
         get apprentissages() { return this.d.apprentissages; },
         // Logos : ceux de la page Compétences, sinon l'icône officielle du site de l'organisme ou de l'outil
         logo(name) {
-            const alias = { 'Intercom Academy': 'Intercom', 'Claude Code': 'Claude' };
+            const alias = { 'Intercom Academy': 'Intercom', 'HubSpot Academy': 'HubSpot', 'Claude Code': 'Claude' };
             name = alias[name] || name;
             const own = (window.TOOL_LOGOS || {})[name];
             if (own) return own;
