@@ -25,7 +25,7 @@ const PARCOURS = {
         formations: [
             { d: '2026–2027 · En cours', t: 'Product Builder No-Code', o: 'SJT, Colombes', current: true, orgLogo: 'SJT', rncp: RNCP_LINK, link: SJT_LINK, stack: 'future-stack/index.html', p: 'Formation préparant à une certification de niveau 6 (Bac+3/Bac+4).\nConception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.' },
             { d: '2025', t: 'Consultant Fonctionnel Salesforce', o: 'M2i Formation, La Défense', p: 'Formation assurée par EI-Technologies de Cognizant. Analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.' },
-            { d: '2024', t: 'Stratégie digitale', o: 'Online Sales Success', p: 'Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.' },
+            { d: '2024', t: 'Stratégie digitale', o: 'Online Sales Success', p: 'Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateur.' },
             { d: '2013', t: 'Formation de Gestionnaire Paie', o: 'IFOCOP, Cergy-Pontoise', p: 'Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.' },
             { d: '2010', t: 'Master 2 Management', o: 'Université de Reims', p: 'Marketing, techniques de vente, outils qualité, amélioration continue, Supply chain management, analyse de données.' }
         ],
