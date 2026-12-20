@@ -5,14 +5,16 @@ const ADP_CTX = {
     fr: 'Leader mondial des solutions de gestion de la paie et des ressources humaines, ADP accompagne plus de 1 million de clients dans plus de 140 pays, de la PME aux grandes entreprises internationales.',
     en: 'Global leader in payroll and human capital management solutions, ADP serves more than 1 million clients in over 140 countries, from SMBs to large multinational companies.'
 };
-const ALEGRIA_TOOLS = ['Airtable', 'Make', 'Softr', 'Lovable', 'ChatGPT', 'Claude', 'Chatbase', 'Jotform', 'Figma', 'Miro', 'Webflow'];
+// Outils déjà pratiqués (en couleur) en premier, puis outils à découvrir (grisés, couleur au survol)
+const ALEGRIA_TOOLS = ['Airtable', 'Make', 'Lovable', 'ChatGPT', 'Claude', 'Softr', 'Chatbase', 'Jotform', 'Figma', 'Miro', 'Webflow'];
+const ALEGRIA_TODO = ['Softr', 'Chatbase', 'Jotform', 'Figma', 'Miro', 'Webflow'];
 const UPSKILL_ORGS = ['Google', 'Coursera', 'Social Builder', 'Edflex', 'IBM SkillsBuild', 'Kokoroe', 'SheBuilds'];
 const SJT_LINK = 'https://www.sjt-formation.com/formations/product-builder-no-code#programme';
 const RNCP_LINK = 'https://www.francecompetences.fr/recherche/rncp/41705/';
 
 const PARCOURS = {
     fr: {
-        ui: { stack: 'Future stack d’outils', rncp: 'Voir la fiche France Compétences', program: 'Voir le programme', results: 'Résultats', caseBtn: 'Voir le cas détaillé : un déploiement SaaS de bout en bout', orgs: 'Organismes', tools: 'Outils', expandAll: 'Tout déplier', collapseAll: 'Tout replier' },
+        ui: { stack: 'Future stack d’outils', rncp: 'Voir la fiche France Compétences', program: 'Voir le programme', results: 'Résultats', caseBtn: 'Voir le cas détaillé : un déploiement SaaS de bout en bout', orgs: 'Organismes', tools: 'Outils', toolsNote: 'En couleur : déjà pratiqués. En gris : à découvrir.', used: '(déjà pratiqué)', expandAll: 'Tout déplier', collapseAll: 'Tout replier' },
         tabs: [
             { id: 'formations', label: 'Formations' },
             { id: 'experiences', label: 'Expériences' },
@@ -51,18 +53,18 @@ const PARCOURS = {
                 intro: 'Formation pratique à la conception de solutions No-Code, à l’intelligence artificielle générative et à l’automatisation des processus métier.',
                 itemsTitle: 'Principaux domaines abordés',
                 items: ['Identification et priorisation des cas d’usage IA en entreprise', 'Prompt engineering et conception d’assistants IA', 'Modélisation de bases de données et création de CRM', 'Automatisation de workflows et intégration d’API', 'Conception d’agents IA autonomes, orchestration multi-agents et MCP', 'Product Building, Design Thinking, UX/UI et accessibilité numérique', 'Sécurité des données, RGPD et usages responsables de l’IA', 'Création et déploiement d’applications web'],
-                tools: ALEGRIA_TOOLS,
+                tools: ALEGRIA_TOOLS, todo: ALEGRIA_TODO,
                 outro: 'Approche pédagogique fondée sur des mises en pratique et des projets fil rouge répondant à des problématiques métier.'
             },
             {
                 d: '06/2026 - à ce jour', t: 'Montée en compétences vers les métiers du numérique', o: 'Autoformation et ateliers',
                 items: ['IA générative et prompting : parcours Google AI (Coursera)', 'Bases en cybersécurité : Google Cybersecurity Certificate (en cours)', 'Ateliers et parcours : Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds', 'Prise en main des outils no-code (Lovable) et de l\'automatisation', 'Veille technologique IA et no-code'],
-                orgs: UPSKILL_ORGS, tools: ['Lovable']
+                orgs: UPSKILL_ORGS, tools: ['Lovable', 'Claude Code']
             }
         ]
     },
     en: {
-        ui: { stack: 'Future tool stack', rncp: 'See the France Compétences listing (in French)', program: 'See the program', results: 'Results', caseBtn: 'See the detailed case study: an end-to-end SaaS implementation', orgs: 'Organizations', tools: 'Tools', expandAll: 'Expand all', collapseAll: 'Collapse all' },
+        ui: { stack: 'Future tool stack', rncp: 'See the France Compétences listing (in French)', program: 'See the program', results: 'Results', caseBtn: 'See the detailed case study: an end-to-end SaaS implementation', orgs: 'Organizations', tools: 'Tools', toolsNote: 'In colour: already used. In grey: still to explore.', used: '(already used)', expandAll: 'Expand all', collapseAll: 'Collapse all' },
         tabs: [
             { id: 'formations', label: 'Education' },
             { id: 'experiences', label: 'Experience' },
@@ -101,13 +103,13 @@ const PARCOURS = {
                 intro: 'Hands-on training in No-Code solution design, generative artificial intelligence and business process automation.',
                 itemsTitle: 'Key topics covered',
                 items: ['Identifying and prioritizing AI use cases in the enterprise', 'Prompt engineering and AI assistant design', 'Database modeling and CRM building', 'Workflow automation and API integration', 'Autonomous AI agent design, multi-agent orchestration and MCP', 'Product Building, Design Thinking, UX/UI and digital accessibility', 'Data security, GDPR and responsible AI use', 'Building and deploying web applications'],
-                tools: ALEGRIA_TOOLS,
+                tools: ALEGRIA_TOOLS, todo: ALEGRIA_TODO,
                 outro: 'Learning approach based on hands-on practice and capstone projects addressing real business challenges.'
             },
             {
                 d: '06/2026 - present', t: 'Upskilling for digital careers', o: 'Self-directed learning and workshops',
                 items: ['Generative AI and prompting: Google AI learning path (Coursera)', 'Cybersecurity fundamentals: Google Cybersecurity Certificate (in progress)', 'Workshops and programs: Social Builder, Edflex, IBM SkillsBuild, Kokoroe, SheBuilds', 'Getting hands-on with no-code tools (Lovable) and automation', 'AI and no-code technology watch'],
-                orgs: UPSKILL_ORGS, tools: ['Lovable']
+                orgs: UPSKILL_ORGS, tools: ['Lovable', 'Claude Code']
             }
         ]
     }
@@ -136,7 +138,7 @@ function Parcours() {
         get apprentissages() { return this.d.apprentissages; },
         // Logos : ceux de la page Compétences, sinon l'icône officielle du site de l'organisme ou de l'outil
         logo(name) {
-            const alias = { 'Intercom Academy': 'Intercom' };
+            const alias = { 'Intercom Academy': 'Intercom', 'Claude Code': 'Claude' };
             name = alias[name] || name;
             const own = (window.TOOL_LOGOS || {})[name];
             if (own) return own;
