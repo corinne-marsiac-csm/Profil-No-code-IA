@@ -26,7 +26,7 @@ const PARCOURS = {
             { d: '2026–2027 · En cours', t: 'Product Builder No-Code', o: 'SJT, Colombes', current: true, orgLogo: 'SJT', rncp: RNCP_LINK, link: SJT_LINK, stack: 'future-stack/index.html', p: 'Formation préparant à une certification de niveau 6 (Bac+3/Bac+4). Conception d’applications no-code, automatisation et intégration de l’IA, de l’analyse du besoin au déploiement, avec une attention portée à l’accessibilité et à l’écoconception des services numériques.' },
             { d: '2025', t: 'Consultant Fonctionnel Salesforce', o: 'M2i Formation, La Défense', p: 'Formation assurée par EI-Technologies de Cognizant. Analyse des besoins et configuration de la plateforme, avec obtention des certifications Platform Administrator et Agentforce Specialist.' },
             { d: '2024', t: 'Stratégie digitale', o: 'Online Sales Success', p: 'Marketing digital, E-commerce, ROI, forecast, SEO, Google Ads, Expérience utilisateurs.' },
-            { d: '2013', t: 'Formation de Gestionnaire Paie', o: 'IFOCOP', p: 'Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.' },
+            { d: '2013', t: 'Formation de Gestionnaire Paie', o: 'IFOCOP, Cergy-Pontoise', p: 'Paie, administration du personnel, Droit social, masse salariale, GPEC, veille paie/RH.' },
             { d: '2010', t: 'Master 2 Management', o: 'Université de Reims', p: 'Marketing, techniques de vente, outils qualité, amélioration continue, Supply chain management, analyse de données.' }
         ],
         experiences: [
@@ -78,7 +78,7 @@ const PARCOURS = {
             { d: '2026–2027 · In progress', t: 'Product Builder No-Code', o: 'SJT, Colombes (France)', current: true, orgLogo: 'SJT', rncp: RNCP_LINK, link: SJT_LINK, stack: 'future-stack/index.html', p: 'Training program leading to a French Level 6 certification (bachelor’s degree level). No-code application design, automation and AI integration, from requirements analysis to deployment, with a focus on accessibility and eco-design of digital services.' },
             { d: '2025', t: 'Salesforce Functional Consultant', o: 'M2i Formation, La Défense', p: 'Training delivered by EI-Technologies (Cognizant). Requirements analysis and platform configuration, leading to the Platform Administrator and Agentforce Specialist certifications.' },
             { d: '2024', t: 'Digital Strategy', o: 'Online Sales Success', p: 'Digital marketing, e-commerce, ROI, forecasting, SEO, Google Ads, user experience.' },
-            { d: '2013', t: 'Payroll Specialist Training', o: 'IFOCOP', p: 'Payroll, HR administration, French labor law, payroll cost management, strategic workforce planning (GPEC), payroll & HR regulatory monitoring.' },
+            { d: '2013', t: 'Payroll Specialist Training', o: 'IFOCOP, Cergy-Pontoise', p: 'Payroll, HR administration, French labor law, payroll cost management, strategic workforce planning (GPEC), payroll & HR regulatory monitoring.' },
             { d: '2010', t: 'Master’s Degree in Management', o: 'University of Reims (France)', p: 'Marketing, sales techniques, quality tools, continuous improvement, supply chain management, data analysis.' }
         ],
         experiences: [
