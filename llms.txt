@@ -26,7 +26,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 - [Future stack d'outils](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/future-stack/) : outils que Corinne veut apprendre ou approfondir (gestion de projet, no-code, données, automatisation et IA, analyse, accessibilité, écoconception).
 - [Projet BloomBird](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/) : description et lien vers l'application.
 - [Compétences et outils](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/competences/) : langues, savoir-être, stack d'outils.
-- [Contact](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/contact/) : e-mail, LinkedIn, AssessFirst, CV, et questions fréquentes (« Corinne en 10 questions »).
+- [Contact](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/contact/) : e-mail, LinkedIn, AssessFirst, CV, et questions fréquentes (« Tout savoir sur mon profil et mon métier »).
 
 ## Liens
 
