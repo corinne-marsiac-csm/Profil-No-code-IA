@@ -39,9 +39,8 @@ const PARCOURS = {
         ],
         certifications: [
             { d: '2026', t: 'Google AI Essentials & Google AI', o: 'Google', items: ['IA générative et prompting', 'Utilisation responsable de l\'IA', 'Gains de productivité au quotidien'] },
-            { d: '2026', t: 'Généraliste en IA : l’IA au travail', o: 'Generation', items: ['Utilisation de l’IA en contexte professionnel', 'Obtenue en septembre 2026'] },
-            { d: '2026', t: 'Digital Customer Success 2.0 & Customer Service Management', o: 'Generation France', items: ['Customer care digital', 'Customer Success 2.0', 'Management de la relation client'] },
-            { d: '2026', t: 'Le RGPD et ses notions clés', o: 'CNIL', items: ['Évolution de la protection des données personnelles', 'Traitement des données à caractère personnel', 'Champ d’application du RGPD', 'Attestation de suivi du MOOC L’Atelier RGPD (avril 2026)'] },
+            { d: '2026', t: 'Digital Customer Success & AI Generalist', o: 'Generation France', items: ['Customer care digital', 'Customer Success 2.0', 'Management de la relation client', 'Utilisation de l’IA en contexte professionnel'] },
+            { d: '2026', t: 'Le RGPD et ses notions clés', o: 'CNIL', items: ['Évolution de la protection des données personnelles', 'Traitement des données à caractère personnel', 'Champ d’application du RGPD', 'Attestation de suivi du MOOC L’Atelier RGPD'] },
             { d: '2025', t: 'Salesforce Certified Agentforce Specialist', o: 'Salesforce', link: TRAILBLAZER_LINK, badge: 'agentblazer-legend-2026.webp', items: ['Agents IA et IA générative dans Salesforce', 'Prompt Builder et cas d\'usage', 'Confiance et usage responsable de l\'IA'] },
             { d: '2025', t: 'Salesforce Certified Platform Administrator', o: 'Salesforce', items: ['Configuration et administration de la plateforme CRM', 'Objets, champs, sécurité et accès', 'Automatisation des processus', 'Rapports et tableaux de bord'] },
             { d: '2025', t: 'Customer Success Manager Bootcamp', o: 'Kare School', items: ['Stratégies d’onboarding, d’adoption, de rétention et d’expansion', 'Suivi et analyse des KPIs : NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR', 'Identification et activation des leviers de croissance : upsell, cross-sell, renouvellement, parrainage', 'Outils opérationnels : personas, Customer Journey Maps, Health Scores et playbooks', 'Workflows d’automatisation pour améliorer l’efficacité et l’expérience client'] },
@@ -92,9 +91,8 @@ const PARCOURS = {
         ],
         certifications: [
             { d: '2026', t: 'Google AI Essentials & Google AI', o: 'Google', items: ['Generative AI and prompting', 'Responsible AI use', 'Everyday productivity gains'] },
-            { d: '2026', t: 'AI Generalist: AI at Work', o: 'Generation', items: ['Using AI in a professional context', 'Earned in September 2026'] },
-            { d: '2026', t: 'Digital Customer Success 2.0 & Customer Service Management', o: 'Generation France', items: ['Digital customer care', 'Customer Success 2.0', 'Customer relationship management'] },
-            { d: '2026', t: 'GDPR and its key concepts', o: 'CNIL', items: ['Evolution of personal data protection', 'Processing of personal data', 'Scope of the GDPR', 'Certificate of completion, L’Atelier RGPD MOOC (April 2026)'] },
+            { d: '2026', t: 'Digital Customer Success & AI Generalist', o: 'Generation France', items: ['Digital customer care', 'Customer Success 2.0', 'Customer relationship management', 'Using AI in a professional context'] },
+            { d: '2026', t: 'GDPR and its key concepts', o: 'CNIL', items: ['Evolution of personal data protection', 'Processing of personal data', 'Scope of the GDPR', 'Certificate of completion, L’Atelier RGPD MOOC'] },
             { d: '2025', t: 'Salesforce Certified Agentforce Specialist', o: 'Salesforce', link: TRAILBLAZER_LINK, badge: 'agentblazer-legend-2026.webp', items: ['AI agents and generative AI in Salesforce', 'Prompt Builder and use cases', 'Trust and responsible AI use'] },
             { d: '2025', t: 'Salesforce Certified Platform Administrator', o: 'Salesforce', items: ['CRM platform configuration and administration', 'Objects, fields, security and access', 'Process automation', 'Reports and dashboards'] },
             { d: '2025', t: 'Customer Success Manager Bootcamp', o: 'Kare School', items: ['Onboarding, adoption, retention and expansion strategies', 'KPI tracking and analysis: NPS, CSAT, TTV, DAU/WAU, Churn, MRR/ARR, NRR', 'Identifying and activating growth levers: upsell, cross-sell, renewals, referrals', 'Operational tools: personas, Customer Journey Maps, Health Scores and playbooks', 'Automation workflows to improve efficiency and customer experience'] },
@@ -145,7 +143,7 @@ function Parcours() {
         get apprentissages() { return this.d.apprentissages; },
         // Logos : ceux de la page Compétences, sinon l'icône officielle du site de l'organisme ou de l'outil
         logo(name) {
-            const alias = { 'Intercom Academy': 'Intercom', 'HubSpot Academy': 'HubSpot', 'Generation': 'Generation France', 'Claude Code': 'Claude' };
+            const alias = { 'Intercom Academy': 'Intercom', 'HubSpot Academy': 'HubSpot', 'Claude Code': 'Claude' };
             name = alias[name] || name;
             const own = (window.TOOL_LOGOS || {})[name];
             if (own) return own;
