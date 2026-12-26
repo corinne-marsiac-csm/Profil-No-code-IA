@@ -497,3 +497,24 @@ details.menu nav a{display:block;padding:13px 0;border-top:1px solid var(--line)
 .nav .sig img{width:32px;height:32px}}
 @media(max-width:860px){.hero .path{display:block;left:auto;right:0;top:16px;width:828px;height:168px;max-width:none;clip-path:inset(-60px 121px -60px -10px)}.hero .path>path{stroke-width:4.4}}
 @media(min-width:600px) and (max-width:860px){.head .fly{display:block;width:200px;height:88px;top:18px}.head h1{max-width:calc(100% - 220px)}}
+/* ---------- Mode hiver : actif quand <html class="hiver"> */
+.hv{position:relative;flex:none;display:flex;align-items:center;gap:9px;height:40px;padding:0;border:0;background:none;color:var(--ink);font:inherit;font-size:.9375rem;font-weight:700;cursor:pointer;margin-right:-14px}
+.hv .pi{position:relative;width:62px;height:34px;border-radius:99px;background:#fff;box-shadow:inset 0 0 0 1.5px #8a84b0;transition:background .25s}
+.hv svg{position:absolute;left:4px;top:4px;width:26px;height:26px;padding:4px;border-radius:50%;background:#5f5c80;color:#fff;transition:transform .3s cubic-bezier(.3,1.2,.5,1),background .25s}
+.hv:hover .pi{box-shadow:inset 0 0 0 2px var(--ink)}
+.hv:focus-visible{outline:3px solid var(--g2);outline-offset:4px;border-radius:99px}
+.hv[aria-checked=true] .pi{background:#0e52bc;box-shadow:none}
+.hv[aria-checked=true] svg{transform:translateX(28px) rotate(180deg);background:#fff;color:#0e52bc}
+@media(min-width:1001px) and (max-width:1100px){.nav{gap:15px}.hv{margin-right:0}.tx-hv{display:none}}
+@media(max-width:1000px){header.nav{position:relative;padding-top:56px}.hv{position:absolute;top:8px;right:0;margin:0}details.menu nav{top:116px}}
+@media(prefers-reduced-motion:reduce){.hv .pi,.hv svg{transition:none}}
+.flocons{position:fixed;inset:0;width:100%;height:100%;z-index:40;pointer-events:none}
+.hiver{--mist:#dcebf9;--line:#c3d8ee}
+.hiver body{background:#eff6fd linear-gradient(#d3e7fa,#eff6fd 720px) no-repeat}
+.hiver .cal i:not(.on){background:#dcebf9}
+.hiver .big,.hiver .cyc,.hiver .soc,.hiver .sC{background:#dcebf9}
+/* neige posée en haut des grands aplats de couleur */
+.hiver :is(.r1,.r2,.figs,.end,.quo,.pf,.ct,.now){background-image:var(--neige);background-repeat:repeat-x;background-position:0 -1px;background-size:480px 30px}
+.hiver{--neige:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 30' preserveAspectRatio='none'%3E%3Cpath fill='%23b9d3ee' d='M0 0H480V14C452 14 446 26 420 25S384 12 356 13 318 29 288 28 250 13 222 14 190 24 164 23 128 10 100 12 66 27 40 25 20 14 0 14Z'/%3E%3Cpath fill='%23fff' d='M0 0H480V10C452 10 446 21 420 20S384 8 356 9 318 24 288 23 250 9 222 10 190 19 164 18 128 6 100 8 66 22 40 20 20 10 0 10Z'/%3E%3C/svg%3E")}
+.hiver .r1+.r2,.hiver .r2+.r1{background-image:none}
+@media print{.hv,.flocons{display:none}}

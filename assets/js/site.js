@@ -34,7 +34,7 @@
     voulu = l;
     const en = l == 'en';
     if (en && !EN) {
-      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262200`)).json(); }
+      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262300`)).json(); }
       catch (x) { D.classList.remove('attente'); return; }
       if (voulu != l) return;
     }
@@ -183,4 +183,51 @@
   }
 
   if (D.dataset.l == 'en') langue('en');
+})();
+
+// Mode hiver, éteint par défaut : bouton flocon, neige légère et colibri au bonnet. Le choix est mémorisé.
+(() => {
+  const D = document.documentElement, CLE = 'cm-portfolio-hiver';
+  const calme = matchMedia('(prefers-reduced-motion:reduce)');
+  const b = document.querySelector('.hv');
+  const nom = () => { const en = D.lang == 'en', n = en ? 'Winter mode' : 'Mode hiver'; b.setAttribute('aria-label', n); b.title = n; b.firstChild.textContent = en ? 'Winter' : 'Hiver'; };
+  nom(); new MutationObserver(nom).observe(D, { attributes: true, attributeFilter: ['lang'] });
+
+  const oiseaux = [...document.querySelectorAll('img[src*="colibri-"],image[href*="colibri-"]')].map(e => {
+    const a = e.tagName == 'image' ? 'href' : 'src'; return { e, a, v: e.getAttribute(a) };
+  });
+  let toile, x, F = [], tour = 0, avant = 0;
+  const taille = () => {
+    const d = Math.min(2, devicePixelRatio || 1);
+    toile.width = innerWidth * d; toile.height = innerHeight * d; x.setTransform(d, 0, 0, d, 0, 0);
+    const n = innerWidth < 861 ? 28 : 64;
+    F = Array.from({ length: n }, () => ({ x: Math.random() * innerWidth, y: Math.random() * innerHeight, r: 1.4 + Math.random() * 3, v: 16 + Math.random() * 30, p: Math.random() * 6.3 }));
+  };
+  const dessine = t => {
+    const dt = Math.min(.05, (t - avant) / 1000 || 0); avant = t;
+    x.clearRect(0, 0, innerWidth, innerHeight);
+    x.fillStyle = '#fff'; x.strokeStyle = 'rgba(96,146,205,.55)'; x.lineWidth = 1;
+    for (const f of F) {
+      f.y += f.v * dt; f.p += dt * .8; f.x += Math.sin(f.p) * 10 * dt;
+      if (f.y > innerHeight + 6) { f.y = -6; f.x = Math.random() * innerWidth; }
+      x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.3); x.fill(); x.stroke();
+    }
+    tour = requestAnimationFrame(dessine);
+  };
+  const neige = oui => {
+    cancelAnimationFrame(tour); tour = 0;
+    if (!oui || calme.matches) { toile?.remove(); toile = null; return; }
+    if (!toile) { toile = document.createElement('canvas'); toile.className = 'flocons'; toile.setAttribute('aria-hidden', 'true'); x = toile.getContext('2d'); document.body.append(toile); taille(); }
+    if (!document.hidden) tour = requestAnimationFrame(dessine);
+  };
+  const regle = oui => {
+    D.classList.toggle('hiver', oui); b.setAttribute('aria-checked', oui);
+    oiseaux.forEach(o => o.e.setAttribute(o.a, oui ? o.v.replace('colibri-', 'colibri-hiver-') : o.v));
+    neige(oui);
+  };
+  b.onclick = () => { const oui = !D.classList.contains('hiver'); regle(oui); try { localStorage.setItem(CLE, oui ? 1 : 0); } catch (e) {} };
+  addEventListener('resize', () => toile && toile.width != innerWidth * Math.min(2, devicePixelRatio || 1) && taille());
+  document.addEventListener('visibilitychange', () => neige(D.classList.contains('hiver')));
+  calme.addEventListener('change', () => neige(D.classList.contains('hiver')));
+  regle(D.classList.contains('hiver'));
 })();
