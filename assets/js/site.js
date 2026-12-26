@@ -15,7 +15,7 @@
   const textes = [];
   const lire = e => {
     if (/^(SCRIPT|STYLE)$/.test(e.tagName) || e.matches('.sw')) return;
-    if (/\p{L}{2}/u.test(e.textContent) && (e.namespaceURI.endsWith('svg') ? !e.children.length : simple(e)))
+    if ((/\p{L}{2}/u.test(e.textContent) || e.tagName == 'TD') && (e.namespaceURI.endsWith('svg') ? !e.children.length : simple(e)))
       textes.push({ e, k: cle(e.textContent), fr: e.innerHTML });
     else for (const c of e.children) lire(c);
   };
@@ -34,7 +34,7 @@
     voulu = l;
     const en = l == 'en';
     if (en && !EN) {
-      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262000`)).json(); }
+      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262100`)).json(); }
       catch (x) { D.classList.remove('attente'); return; }
       if (voulu != l) return;
     }
