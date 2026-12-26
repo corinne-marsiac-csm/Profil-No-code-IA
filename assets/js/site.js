@@ -34,7 +34,7 @@
     voulu = l;
     const en = l == 'en';
     if (en && !EN) {
-      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262100`)).json(); }
+      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262200`)).json(); }
       catch (x) { D.classList.remove('attente'); return; }
       if (voulu != l) return;
     }
