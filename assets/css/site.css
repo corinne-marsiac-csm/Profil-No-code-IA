@@ -493,3 +493,5 @@ details.menu nav a{display:block;padding:13px 0;border-top:1px solid var(--line)
 .nav .sig{gap:6px;font-size:1rem}
 .nav .sig small{font-size:.65rem}
 .nav .sig img{width:32px;height:32px}}
+@media(max-width:860px){.hero .path{display:block;left:auto;right:0;top:16px;width:828px;height:168px;max-width:none;clip-path:inset(-60px 121px -60px -10px)}.hero .path>path{stroke-width:4.4}}
+@media(min-width:600px) and (max-width:860px){.head .fly{display:block;width:200px;height:88px;top:18px}.head h1{max-width:calc(100% - 220px)}}
