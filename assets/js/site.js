@@ -13,14 +13,16 @@
   const simple = e => [...e.children].every(c => enLigne.test(c.tagName) && simple(c));
   const cle = s => s.replace(/[\s\u00a0\u202f]+/g, ' ').replace(/[’‘]/g, "'").replace(/ ([.,;])/g, '$1').trim();
   const textes = [];
-  (function lire(e) {
+  const lire = e => {
     if (/^(SCRIPT|STYLE)$/.test(e.tagName) || e.matches('.sw')) return;
     if (/\p{L}{2}/u.test(e.textContent) && (e.namespaceURI.endsWith('svg') ? !e.children.length : simple(e)))
       textes.push({ e, k: cle(e.textContent), fr: e.innerHTML });
     else for (const c of e.children) lire(c);
-  })(document.body);
-  const attributs = $$('[alt],[aria-label],[title]').flatMap(e => ['alt', 'aria-label', 'title']
+  };
+  lire(document.body);
+  const lireAttributs = z => [...z.querySelectorAll('[alt],[aria-label],[title]')].flatMap(e => ['alt', 'aria-label', 'title']
     .filter(a => e.getAttribute(a)).map(a => ({ e, a, fr: e.getAttribute(a) })));
+  const attributs = lireAttributs(document);
   $$('[data-en-href]').forEach(e => attributs.push({ e, a: 'href', fr: e.getAttribute('href'), en: e.dataset.enHref }));
   $$('[data-en-src]').forEach(e => attributs.push({ e, a: 'src', fr: e.getAttribute('src'), en: e.dataset.enSrc }));
   const meta = n => document.querySelector(`meta[name="${n}"]`);
@@ -32,7 +34,7 @@
     voulu = l;
     const en = l == 'en';
     if (en && !EN) {
-      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612261600`)).json(); }
+      try { EN = await (await fetch(`${racine}assets/en/${page}.json?v=202612262000`)).json(); }
       catch (x) { D.classList.remove('attente'); return; }
       if (voulu != l) return;
     }
@@ -53,6 +55,18 @@
     scrollTo(0, y);
     D.classList.remove('attente');
   }
+  // ---------- Onglets (parcours) : le contenu d'un onglet n'est créé qu'à sa première ouverture ----------
+  $$('.tabs>input').forEach((x, i) => {
+    const ouvre = () => {
+      const p = document.querySelector('.p' + (i + 1)), t = p.querySelector(':scope>template');
+      if (!x.checked || !t) return;
+      t.replaceWith(t.content);
+      lire(p); attributs.push(...lireAttributs(p));
+      if (D.lang == 'en') langue('en');
+    };
+    x.addEventListener('change', ouvre); ouvre(); addEventListener('pageshow', ouvre);
+  });
+
   bouton.onclick = () => {
     const l = D.lang == 'en' ? 'fr' : 'en';
     try { localStorage.setItem('cm-portfolio-lang', l); } catch (x) {}
