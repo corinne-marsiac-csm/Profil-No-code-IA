@@ -1,0 +1,42 @@
+{
+"t": {
+"Profil": "Profile",
+"Parcours": "Career path",
+"Product Builder No-Code": "<span class=\"nb\">No-Code</span> Product Builder",
+"Future stack d'outils": "Future <em class=\"grad\">tool stack</em>",
+"En couleur : déjà pratiqués. En gris : à découvrir.": "In colour: already used. In grey: still to explore.",
+"Gestion de projet": "Project management",
+"Retour au parcours": "Back to career path",
+"Formation Product Builder No-Code": "<span class=\"nb\">No-Code</span> Product Builder training",
+"Les outils que je veux apprendre ou approfondir.": "The tools I want to learn or master further.",
+"Conception & interfaces": "Design &amp; interfaces",
+"Applications no-code": "No-code apps",
+"Données": "Data",
+"Automatisation & IA": "Automation &amp; AI",
+"Analyse des usages": "Usage analytics",
+"Accessibilité & performance": "Accessibility &amp; performance",
+"Écoconception": "Eco-design",
+"Projets": "Projects",
+"Compétences": "Skills",
+"Tous droits réservés": "All rights reserved",
+"CV (PDF)": "Resume (PDF)",
+"Corinne MarsiacIntelligence Artificielle & Care": "Corinne Marsiac<small>Artificial Intelligence &amp; Care</small>",
+"Airtable (déjà pratiqué)": "Airtable <small class=\"vh\">(already used)</small>",
+"Make (déjà pratiqué)": "Make <small class=\"vh\">(already used)</small>",
+"Lovable (déjà pratiqué)": "Lovable <small class=\"vh\">(already used)</small>",
+"Jira (déjà pratiqué)": "Jira <small class=\"vh\">(already used)</small>",
+"Slack (déjà pratiqué)": "Slack <small class=\"vh\">(already used)</small>",
+"Notion (déjà pratiqué)": "Notion <small class=\"vh\">(already used)</small>",
+"Google Sheets (déjà pratiqué)": "Google Sheets <small class=\"vh\">(already used)</small>",
+"Claude Code (déjà pratiqué)": "Claude Code <small class=\"vh\">(already used)</small>",
+"Lighthouse (déjà pratiqué)": "Lighthouse <small class=\"vh\">(already used)</small>",
+"WAVE (déjà pratiqué)": "WAVE <small class=\"vh\">(already used)</small>",
+"PageSpeed Insights (déjà pratiqué)": "PageSpeed Insights <small class=\"vh\">(already used)</small>",
+"EcoIndex (déjà pratiqué)": "EcoIndex <small class=\"vh\">(already used)</small>",
+"Website Carbon (déjà pratiqué)": "Website Carbon <small class=\"vh\">(already used)</small>",
+"Aller au contenu": "Skip to content"
+},
+"a": {
+"Navigation principale": "Main navigation"
+}
+}
