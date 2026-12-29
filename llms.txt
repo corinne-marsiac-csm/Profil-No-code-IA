@@ -13,7 +13,7 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 - Expérience : Payroll Implementation Project Manager puis Local Payroll Account Manager chez ADP France (2014–2023), gestionnaire paie chez Nibelis (SaaS RH).
 - Résultats : 90 % des projets de déploiement SaaS livrés dans les délais, CSAT de 70 % (France), NPS de 35 pour sa business unit, 100 k€ de crédits URSSAF récupérés.
 - Certifications : Salesforce Agentforce Specialist (statut Agentblazer Legend 2026), Salesforce Platform Administrator (profil : https://www.salesforce.com/trailblazer/corinne-marsiac), Google AI Essentials, Customer Success Manager Bootcamp (Kare School), Certified Customer Success Manager Level 1 (SuccessHacker), Digital Customer Success & AI Generalist (Generation France), Le RGPD et ses notions clés (attestation CNIL), HubSpot Service Hub (août 2025 – septembre 2026), Intercom Fundamentals (Agents et Managers), Gestion de projet (UNOW).
-- Outils : Salesforce, HubSpot, Zendesk, Intercom, Jira, Confluence, Notion, Slack, Loom, Miro, ChatGPT, Claude, Gemini, Copilot, Perplexity, Mistral Vibe, Lovable, Make, Airtable, Power BI, Canva, Midjourney, DALL·E, Suno.
+- Outils : Salesforce, HubSpot, Zendesk, Intercom, Jira, Confluence, Notion, Slack, Loom, Miro, ChatGPT, Claude, Gemini, Copilot, Perplexity, Mistral Vibe, Lovable, Make, Airtable, Power BI, Canva, Midjourney, DALL·E, Suno, Gemini Notebook. IA locale : Ollama, Qwen, Ministral.
 - Engagements : membre de FIA – Femmes dans l'IA et de l'ANIA – Association Nationale de l'Intelligence Artificielle.
 - Langues : français (langue maternelle), anglais (professionnel, B2).
 - Projet : BloomBird, application d'exploration des métiers du numérique pour les personnes en reconversion, démarrée avec Claude et finalisée sur Lovable (SheBuilds by Lovable, novembre 2026) : https://bloombird.lovable.app/
@@ -25,7 +25,9 @@ Site disponible en français et en anglais (ajouter `?lang=en` à l'adresse d'un
 - [Profil](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/qui-suis-je/) : parcours, convictions, socle projet digital et adoption, impact chiffré.
 - [Parcours](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/) : formations, expériences, certifications, apprentissages complémentaires, cas détaillé ADP.
 - [Future stack d'outils](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/parcours/future-stack/) : outils que Corinne veut apprendre ou approfondir (gestion de projet, no-code, données, automatisation, IA générative, IA locale, environnement technique, analyse, accessibilité, écoconception).
-- [Projet BloomBird](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/) : description et lien vers l'application.
+- [Projets](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/) : BloomBird, écoconception du portfolio, simulateur de conversations clients.
+- [Étude de cas BloomBird](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/bloombird/) : besoin, choix de conception, difficultés et enseignements.
+- [Étude de cas écoconception](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/projet/ecoconception/) : méthode, mesures avant et après, limites.
 - [Compétences et outils](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/competences/) : langues, savoir-être, stack d'outils.
 - [Contact](https://corinne-marsiac-csm.github.io/Profil-No-code-IA/contact/) : e-mail, LinkedIn, CV, et questions fréquentes (« Tout savoir sur mon profil et mon métier »).
 
